@@ -23,32 +23,71 @@ suppressPackageStartupMessages({
 })
 
 reconstruct_transactions <- function(season,
-                                     player_path = file.path("data", "fantasy_player_data.csv")) {
+                                     player_path = file.path("data", "fantasy_player_data.csv"),
+                                     manager_path = file.path("data", "fantasy_manager_data.csv")) {
+  # Teams are identified by manager (ESPN ID), not by team name, because
+  # managers rename their teams during a season. Each manager row gives the
+  # team name used between a start and an end week.
+  managers <- read_csv(manager_path, show_col_types = FALSE) |>
+    transmute(
+      espn_id = `ESPN ID`,
+      team_name = `Team Name`,
+      start = as.integer(`Start Year`) * 100L + as.integer(`Start Week`),
+      end = as.integer(`End Year`) * 100L + as.integer(`End Week`)
+    ) |>
+    filter(!is.na(espn_id), nzchar(espn_id))
+
   players <- read_csv(player_path, show_col_types = FALSE) |>
     filter(Year == season) |>
-    transmute(week = as.integer(Week), team = `Fantasy Team`, player = `Player Name`) |>
+    transmute(
+      season_week = as.integer(Year) * 100L + as.integer(Week),
+      week = as.integer(Week),
+      team_name = `Fantasy Team`,
+      player = `Player Name`
+    ) |>
+    distinct() |>
+    inner_join(managers, by = "team_name", relationship = "many-to-many") |>
+    filter(season_week >= start, season_week <= end) |>
+    transmute(week, team = espn_id, player) |>
     distinct()
 
-  # Playoff weeks only list the teams still alive, so comparing them with
-  # the regular season would read every eliminated roster as dropped.
-  # Keep only weeks where every team has a roster.
+  # Playoff weeks list only the teams still alive. The league has no
+  # trades in the playoffs, so for those weeks we compare only teams that
+  # have rosters in both weeks, and record any team change as a drop plus
+  # a pickup, never as a trade.
   teams_per_week <- players |> group_by(week) |> summarise(teams = n_distinct(team), .groups = "drop")
   full_team_count <- max(teams_per_week$teams)
-  weeks <- teams_per_week |> filter(teams == full_team_count) |> pull(week) |> sort()
-
-  players <- players |> filter(week %in% weeks)
+  weeks <- sort(unique(players$week))
+  full_weeks <- teams_per_week |> filter(teams == full_team_count) |> pull(week)
 
   events <- list()
 
   for (i in seq_along(weeks)[-1]) {
-    prev <- players |> filter(week == weeks[i - 1])
-    cur <- players |> filter(week == weeks[i])
+    prev_all <- players |> filter(week == weeks[i - 1])
+    cur_all <- players |> filter(week == weeks[i])
+
+    playoff_week <- !(weeks[i] %in% full_weeks)
+
+    shared_teams <- intersect(unique(prev_all$team), unique(cur_all$team))
+    prev <- prev_all |> filter(team %in% shared_teams)
+    cur <- cur_all |> filter(team %in% shared_teams)
 
     prev_rostered <- unique(prev$player)
     cur_rostered <- unique(cur$player)
 
     left <- anti_join(prev, cur, by = c("team", "player"))
     joined <- anti_join(cur, prev, by = c("team", "player"))
+
+    if (playoff_week) {
+      # No trades in the playoffs: a team change is a drop plus a pickup.
+      events[[i]] <- bind_rows(
+        left |> transmute(week = weeks[i], move = "drop",
+                          player, from_team = team, to_team = NA_character_),
+        joined |> transmute(week = weeks[i], move = "add_or_waiver",
+                            player, from_team = NA_character_, to_team = team)
+      )
+      next
+    }
 
     # Players who switched teams this week.
     switched <- inner_join(

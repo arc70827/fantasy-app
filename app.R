@@ -3149,6 +3149,18 @@ ui <- navbarPage(
           class = "hub-nav-item",
           onclick = "document.getElementById('hub_nav').classList.remove('is-open'); document.getElementById('hub_menu_toggle').setAttribute('aria-expanded','false');"
         ),
+        if (feature_enabled("trades")) actionButton(
+          "hub_nav_trades",
+          "Trades",
+          class = "hub-nav-item",
+          onclick = "document.getElementById('hub_nav').classList.remove('is-open'); document.getElementById('hub_menu_toggle').setAttribute('aria-expanded','false');"
+        ),
+        if (feature_enabled("transaction_log")) actionButton(
+          "hub_nav_transaction_log",
+          "Transaction Log",
+          class = "hub-nav-item",
+          onclick = "document.getElementById('hub_nav').classList.remove('is-open'); document.getElementById('hub_menu_toggle').setAttribute('aria-expanded','false');"
+        ),
         actionButton(
           "hub_nav_history",
           "Matchup Archive",
@@ -3610,6 +3622,16 @@ server <- function(input, output, session) {
     reset_tab_state()
     updateNavbarPage(session, "main_tabs", selected = "History")
     session$sendCustomMessage("recalculate_tables", list())
+  }, ignoreInit = TRUE)
+
+  observeEvent(input$hub_nav_trades, {
+    reset_tab_state()
+    updateNavbarPage(session, "main_tabs", selected = "Trades")
+  }, ignoreInit = TRUE)
+
+  observeEvent(input$hub_nav_transaction_log, {
+    reset_tab_state()
+    updateNavbarPage(session, "main_tabs", selected = "Transaction Log")
   }, ignoreInit = TRUE)
 
   observeEvent(input$whats_new_button, {

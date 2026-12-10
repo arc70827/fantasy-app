@@ -45,9 +45,9 @@ jobs:
 
           if (
             is.null(cache$cache_schema_version) ||
-            as.integer(cache$cache_schema_version) != 2L
+            as.integer(cache$cache_schema_version) != 3L
           ) {
-            stop("Expected cache schema version 2.")
+            stop("Expected cache schema version 3.")
           }
 
           required <- c(

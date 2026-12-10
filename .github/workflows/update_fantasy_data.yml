@@ -68,11 +68,24 @@ jobs:
         run: |
           source("scripts/update_weekly.R")
 
+      - name: Update trade and transaction data
+        # Trade data is secondary to the weekly stats: a failure here is
+        # reported but does not block the weekly update or deploy.
+        continue-on-error: true
+        shell: Rscript {0}
+        env:
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          TRADE_SEASON: ${{ inputs.target_year || '2026' }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+        run: |
+          source("scripts/update_trades.R")
+
       - name: Check whether production data changed
         id: changes
         shell: bash
         run: |
-          if git diff --quiet --             data/fantasy_matchup_data.csv             data/fantasy_player_data.csv             data/fantasy_manager_data.csv
+          if git diff --quiet --             data/fantasy_matchup_data.csv             data/fantasy_player_data.csv             data/fantasy_manager_data.csv             data/fantasy_trade_data.csv             data/fantasy_transactions.csv
           then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "No production CSV changes detected."
@@ -101,9 +114,9 @@ jobs:
 
           if (
             is.null(cache$cache_schema_version) ||
-            as.integer(cache$cache_schema_version) != 2L
+            as.integer(cache$cache_schema_version) != 3L
           ) {
-            stop("Expected cache schema version 2.")
+            stop("Expected cache schema version 3.")
           }
 
           required <- c(
@@ -136,7 +149,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add             data/fantasy_matchup_data.csv             data/fantasy_player_data.csv             data/fantasy_manager_data.csv
+          git add             data/fantasy_matchup_data.csv             data/fantasy_player_data.csv             data/fantasy_manager_data.csv             data/fantasy_trade_data.csv             data/fantasy_transactions.csv
 
           git commit -m "Update fantasy data"
           git push origin HEAD:main

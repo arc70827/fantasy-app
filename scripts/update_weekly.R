@@ -712,6 +712,24 @@ build_team_snapshot <- function(data) {
       )
     )
   ) {
+    # Show which teams are incomplete, without printing owner IDs.
+    problem_teams <- team_snapshot |>
+      mutate(
+        missing = paste0(
+          ifelse(is.na(team_id), "team_id ", ""),
+          ifelse(is.na(team_name) | !nzchar(team_name), "team_name ", ""),
+          ifelse(is.na(owner_id) | !nzchar(owner_id), "owner_id", "")
+        )
+      ) |>
+      filter(nzchar(trimws(missing))) |>
+      select(team_id, team_name, missing)
+
+    message(
+      "ESPN returned ", nrow(team_snapshot), " teams; ",
+      nrow(problem_teams), " are incomplete:"
+    )
+    print(as.data.frame(problem_teams), row.names = FALSE)
+
     stop(
       "ESPN returned a team with a missing team ID, team name, or owner ID."
     )

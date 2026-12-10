@@ -49,7 +49,7 @@ is_staging <- identical(app_mode, "staging")
 feature_flags <- list(
   # Trades are in testing: visible in staging only.
   trades = list(public = FALSE, staging = TRUE),
-  transaction_log = list(public = FALSE, staging = TRUE)
+  transaction_log = list(public = TRUE, staging = TRUE)
 )
 
 feature_enabled <- function(feature) {

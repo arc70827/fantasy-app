@@ -542,6 +542,37 @@ espn_get <- function(
 # 7. ESPN TEAM SNAPSHOT
 # ============================================================
 
+# Returns the owner ID and manager name on record for a team name, taken
+# from the most recent manager file row with that team name. NULL if none.
+manager_on_record_for_team <- function(team_name) {
+  if (is.na(team_name) || !nzchar(team_name) || !file.exists(manager_file)) {
+    return(NULL)
+  }
+
+  on_record <- read_csv(manager_file, show_col_types = FALSE) |>
+    transmute(
+      owner_handle = Manager,
+      owner_id = `ESPN ID`,
+      team = `Team Name`,
+      last_seen = as.integer(`End Year`) * 100L + as.integer(`End Week`)
+    ) |>
+    filter(
+      team == team_name,
+      !is.na(owner_id),
+      nzchar(owner_id)
+    ) |>
+    arrange(desc(last_seen))
+
+  if (nrow(on_record) == 0) {
+    return(NULL)
+  }
+
+  list(
+    owner_id = on_record$owner_id[[1]],
+    owner_handle = on_record$owner_handle[[1]]
+  )
+}
+
 build_team_snapshot <- function(data) {
 
   members <- safe_list(
@@ -646,6 +677,21 @@ build_team_snapshot <- function(data) {
         owner_handle <- NA_character_
       } else {
         owner_handle <- owner_handle[[1]]
+      }
+
+      # A team whose manager has left the league can lose its owner in
+      # ESPN. Use the manager on record for that team name instead.
+      if (is.na(owner_id) || !nzchar(owner_id)) {
+        on_record <- manager_on_record_for_team(team_name)
+
+        if (!is.null(on_record)) {
+          message(
+            "Team '", team_name, "' has no owner in ESPN; using ",
+            on_record$owner_handle, " from the manager file."
+          )
+          owner_id <- on_record$owner_id
+          owner_handle <- on_record$owner_handle
+        }
       }
 
       tibble(

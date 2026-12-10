@@ -542,14 +542,19 @@ espn_get <- function(
 # 7. ESPN TEAM SNAPSHOT
 # ============================================================
 
-# Returns the owner ID and manager name on record for a team name, taken
-# from the most recent manager file row with that team name. NULL if none.
-manager_on_record_for_team <- function(team_name) {
-  if (is.na(team_name) || !nzchar(team_name) || !file.exists(manager_file)) {
+# Returns the owner ID and manager name on record for a team that ESPN
+# no longer shows an owner for. NULL if none can be found.
+#
+# 1. Match the team name against the manager file (most recent row).
+# 2. If ESPN renamed the team (for example "CPU Team 1"), find the manager
+#    who last moved players for this ESPN team number in the trade data,
+#    then take that manager's ID from the manager file.
+manager_on_record_for_team <- function(team_name, team_id) {
+  if (!file.exists(manager_file)) {
     return(NULL)
   }
 
-  on_record <- read_csv(manager_file, show_col_types = FALSE) |>
+  managers_on_record <- read_csv(manager_file, show_col_types = FALSE) |>
     transmute(
       owner_handle = Manager,
       owner_id = `ESPN ID`,
@@ -557,19 +562,68 @@ manager_on_record_for_team <- function(team_name) {
       last_seen = as.integer(`End Year`) * 100L + as.integer(`End Week`)
     ) |>
     filter(
-      team == team_name,
       !is.na(owner_id),
       nzchar(owner_id)
     ) |>
     arrange(desc(last_seen))
 
-  if (nrow(on_record) == 0) {
+  pick_manager <- function(rows) {
+    if (nrow(rows) == 0) {
+      return(NULL)
+    }
+
+    list(
+      owner_id = rows$owner_id[[1]],
+      owner_handle = rows$owner_handle[[1]]
+    )
+  }
+
+  if (!is.na(team_name) && nzchar(team_name)) {
+    by_name <- pick_manager(
+      managers_on_record |> filter(team == team_name)
+    )
+
+    if (!is.null(by_name)) {
+      return(by_name)
+    }
+  }
+
+  trade_path <- file.path(data_dir, "fantasy_trade_data.csv")
+
+  if (is.na(team_id) || !file.exists(trade_path)) {
     return(NULL)
   }
 
-  list(
-    owner_id = on_record$owner_id[[1]],
-    owner_handle = on_record$owner_handle[[1]]
+  trades <- read_csv(trade_path, show_col_types = FALSE)
+
+  last_manager <- bind_rows(
+    trades |>
+      transmute(
+        ts = timestamp,
+        team = from_team,
+        manager = from_manager
+      ),
+    trades |>
+      transmute(
+        ts = timestamp,
+        team = to_team,
+        manager = to_manager
+      )
+  ) |>
+    filter(
+      team == team_id,
+      !is.na(manager),
+      !manager %in% c("Waivers", "Free agent")
+    ) |>
+    arrange(desc(ts)) |>
+    slice_head(n = 1)
+
+  if (nrow(last_manager) == 0) {
+    return(NULL)
+  }
+
+  pick_manager(
+    managers_on_record |> filter(owner_handle == last_manager$manager[[1]])
   )
 }
 
@@ -680,9 +734,12 @@ build_team_snapshot <- function(data) {
       }
 
       # A team whose manager has left the league can lose its owner in
-      # ESPN. Use the manager on record for that team name instead.
+      # ESPN. Use the manager on record for that team instead.
       if (is.na(owner_id) || !nzchar(owner_id)) {
-        on_record <- manager_on_record_for_team(team_name)
+        on_record <- manager_on_record_for_team(
+          team_name,
+          as.integer(safe_num(team$id))
+        )
 
         if (!is.null(on_record)) {
           message(

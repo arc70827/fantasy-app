@@ -5164,6 +5164,12 @@ server <- function(input, output, session) {
               h3("Unluckiest Seasons*"),
               p(class = "muted", "Actual wins minus expected wins, worst first."),
               DTOutput("record_unlucky")
+            ),
+            div(
+              class = "record-table-card",
+              h3("Luckiest Seasons*"),
+              p(class = "muted", "Actual wins minus expected wins, best first."),
+              DTOutput("record_lucky")
             )
           )
         ),
@@ -5220,6 +5226,12 @@ server <- function(input, output, session) {
               h3("Unluckiest Seasons*"),
               p(class = "muted", "Actual wins minus expected wins, worst first."),
               DTOutput("record_unlucky")
+            ),
+            div(
+              class = "record-table-card",
+              h3("Luckiest Seasons*"),
+              p(class = "muted", "Actual wins minus expected wins, best first."),
+              DTOutput("record_lucky")
             )
           )
         )
@@ -5648,6 +5660,48 @@ server <- function(input, output, session) {
       ) |>
       DT::formatStyle(
         columns = "XW",
+        color = "#BE1C30",
+        fontWeight = "bold"
+      )
+  }, server = FALSE)
+
+  output$record_lucky <- renderDT({
+    ranked <- season_fantasy_analytics |>
+      filter(!is.na(xw_delta))
+
+    if (!is.na(record_scope_year())) {
+      ranked <- ranked |>
+        filter(year == record_scope_year())
+    }
+
+    # Most positive first: the luckiest seasons.
+    ranked <- ranked |>
+      arrange(desc(xw_delta), desc(year), team_name, manager) |>
+      mutate(
+        leader_value = xw_delta
+      ) |>
+      record_rows_with_leader_ties("leader_value", record_limit())
+
+    leader_rows <- leader_tie_count(ranked$leader_value)
+
+    display <- ranked |>
+      transmute(
+        Season = year,
+        Team = coalesce(team_name, manager),
+        Manager = manager,
+        Wins = round(actual_wins, 1),
+        XW = round(expected_wins, 2),
+        Luck = sprintf("%+.2f", xw_delta)
+      ) |>
+      record_scope_columns(record_scope_year())
+
+    display |>
+      datatable_record(
+        page_length = max(record_limit(), nrow(display)),
+        leader_rows = leader_rows
+      ) |>
+      DT::formatStyle(
+        columns = "Luck",
         color = "#BE1C30",
         fontWeight = "bold"
       )

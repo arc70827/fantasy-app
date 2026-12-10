@@ -26,7 +26,7 @@ suppressPackageStartupMessages({
   library(janitor)
 })
 
-cache_schema_version <- 2L
+cache_schema_version <- 3L
 cache_path <- file.path("data", "app_cache.rds")
 
 safe_read <- function(path) {
@@ -1209,6 +1209,16 @@ trade_moves <- if (file.exists(trade_moves_path)) {
   tibble::tibble()
 }
 
+# Transaction log comes from scripts/build_transaction_log.R, one row per
+# player movement for 2022 on. Empty is allowed here; the tab shows a message.
+transaction_log_path <- file.path("data", "fantasy_transactions.csv")
+
+transaction_log <- if (file.exists(transaction_log_path)) {
+  readr::read_csv(transaction_log_path, show_col_types = FALSE)
+} else {
+  tibble::tibble()
+}
+
 app_cache <- list(
   cache_schema_version = cache_schema_version,
   generated_at_utc = format(
@@ -1238,7 +1248,8 @@ app_cache <- list(
   career_fantasy_analytics = career_fantasy_analytics,
   win_streaks = win_streaks,
   home_dashboard = home_dashboard,
-  trade_moves = trade_moves
+  trade_moves = trade_moves,
+  transaction_log = transaction_log
 )
 
 required_cache_objects <- c(
@@ -1263,7 +1274,8 @@ required_cache_objects <- c(
   "season_fantasy_analytics",
   "career_fantasy_analytics",
   "win_streaks",
-  "home_dashboard"
+  "home_dashboard",
+  "transaction_log"
 )
 
 missing_cache_objects <- setdiff(

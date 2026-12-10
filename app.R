@@ -48,7 +48,8 @@ is_staging <- identical(app_mode, "staging")
 
 feature_flags <- list(
   # Trades are in testing: visible in staging only.
-  trades = list(public = FALSE, staging = TRUE)
+  trades = list(public = FALSE, staging = TRUE),
+  transaction_log = list(public = FALSE, staging = TRUE)
 )
 
 feature_enabled <- function(feature) {
@@ -396,7 +397,7 @@ app_cache <- readRDS(cache_path)
 
 if (
   is.null(app_cache$cache_schema_version) ||
-  as.integer(app_cache$cache_schema_version) != 2L
+  as.integer(app_cache$cache_schema_version) != 3L
 ) {
   stop(
     "The prepared app cache has an unsupported schema version. Rebuild it before starting the app.",
@@ -426,7 +427,8 @@ required_cache_objects <- c(
   "season_fantasy_analytics",
   "career_fantasy_analytics",
   "win_streaks",
-  "home_dashboard"
+  "home_dashboard",
+  "transaction_log"
 )
 
 missing_cache_objects <- setdiff(
@@ -466,6 +468,7 @@ career_fantasy_analytics <- app_cache$career_fantasy_analytics
 win_streaks <- app_cache$win_streaks
 home_dashboard <- app_cache$home_dashboard
 trade_moves <- app_cache$trade_moves
+transaction_log <- app_cache$transaction_log
 
 rm(app_cache)
 
@@ -906,6 +909,103 @@ trades_tab <- if (feature_enabled("trades")) {
         "Every player trade and forced drop recorded this season, from ESPN."
       ),
       DTOutput("trade_table")
+    )
+  )
+}
+
+# ---- Transaction log helpers ----
+
+# Counts values for a leaderboard. Empty values and the free agent and
+# waiver pool labels are not players or managers, so they are dropped.
+txn_count_values <- function(values) {
+  values <- values[!is.na(values) & !values %in% c("Free agent", "Waivers")]
+  counts <- as.data.frame(table(values), stringsAsFactors = FALSE)
+  names(counts) <- c("name", "value")
+  counts$value <- as.integer(counts$value)
+  counts
+}
+
+# The leader or leaders (ties share the top spot) for a count table.
+txn_top_counts <- function(counts, unit) {
+  if (is.null(counts) || nrow(counts) == 0) {
+    return(list(names = "None recorded", detail = ""))
+  }
+
+  top <- max(counts$value)
+  winners <- sort(counts$name[counts$value == top])
+
+  list(
+    names = paste(winners, collapse = ", "),
+    detail = paste(top, unit)
+  )
+}
+
+txn_stat_tile <- function(title, counts, unit) {
+  top <- txn_top_counts(counts, unit)
+
+  div(
+    class = "txn-stat-tile",
+    div(class = "txn-stat-title", title),
+    div(class = "txn-stat-leader", top$names),
+    div(class = "txn-stat-value", top$detail)
+  )
+}
+
+txn_season_choices <- if (nrow(transaction_log) > 0) {
+  as.character(sort(unique(transaction_log$season), decreasing = TRUE))
+} else {
+  character(0)
+}
+
+txn_manager_choices <- if (nrow(transaction_log) > 0) {
+  sort(unique(c(transaction_log$from_manager, transaction_log$to_manager)))
+} else {
+  character(0)
+}
+
+txn_manager_choices <- setdiff(txn_manager_choices, c("Free agent", "Waivers"))
+
+txn_type_choices <- c("Add", "Waiver add", "Drop", "Trade", "Dropped after trade")
+
+# Transaction log tab: included only when the feature is enabled.
+transaction_log_tab <- if (feature_enabled("transaction_log")) {
+  tabPanel(
+    "Transaction Log",
+    value = "Transaction Log",
+    div(
+      class = "page-wrap",
+      div(
+        class = "section-card hero-card",
+        h2("Transaction Log"),
+        p(
+          class = "muted",
+          "Every add, drop, waiver claim, and trade since 2022. 2026 comes from ESPN's exact feed. Earlier seasons are rebuilt from weekly rosters, so they show weekly net changes: moves made and undone within the same week are missing, and trades are inferred."
+        )
+      ),
+      div(
+        class = "section-card",
+        div(
+          class = "control-row",
+          selectInput("txn_season", "Season", choices = c("All Seasons", txn_season_choices), selected = "All Seasons", selectize = FALSE),
+          selectInput("txn_manager", "Manager", choices = c("All Managers", txn_manager_choices), selected = "All Managers", selectize = FALSE),
+          selectInput("txn_type", "Type", choices = c("All Types", txn_type_choices), selected = "All Types", selectize = FALSE),
+          textInput("txn_player", "Player", value = "", placeholder = "Search by name")
+        )
+      ),
+      div(
+        class = "section-card",
+        h3("Summary Stats"),
+        p(
+          class = "muted",
+          "Stats follow the season filter. Counts for reconstructed seasons are approximate."
+        ),
+        uiOutput("txn_stats")
+      ),
+      div(
+        class = "section-card",
+        h3("Transactions"),
+        DTOutput("txn_table")
+      )
     )
   )
 }
@@ -1914,6 +2014,38 @@ ui <- navbarPage(
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
         gap: 10px;
+      }
+
+      .txn-stat-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 10px;
+      }
+
+      .txn-stat-tile {
+        padding: 11px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        background: #ffffff;
+        box-shadow: 0 4px 12px rgba(43, 30, 30, 0.07);
+      }
+
+      .txn-stat-title {
+        font-size: 0.8em;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: #665A5B;
+      }
+
+      .txn-stat-leader {
+        font-weight: 700;
+        margin-top: 4px;
+        word-wrap: break-word;
+      }
+
+      .txn-stat-value {
+        color: #BE1C30;
+        font-weight: 600;
       }
 
       .record-table-card {
@@ -3044,6 +3176,7 @@ ui <- navbarPage(
   ),
 
   trades_tab,
+  transaction_log_tab,
 
   tabPanel(
     "Home",
@@ -3277,6 +3410,131 @@ server <- function(input, output, session) {
     datatable_simple(trade_table_data, page_length = 25)
   })
 
+  # ---- Transaction log ----
+
+  txn_season_scope <- reactive({
+    data <- transaction_log
+
+    if (!is.null(input$txn_season) && input$txn_season != "All Seasons") {
+      data <- data[data$season == as.integer(input$txn_season), , drop = FALSE]
+    }
+
+    data
+  })
+
+  txn_filtered <- reactive({
+    data <- txn_season_scope()
+
+    if (!is.null(input$txn_manager) && input$txn_manager != "All Managers") {
+      data <- data[
+        data$from_manager %in% input$txn_manager |
+          data$to_manager %in% input$txn_manager,
+        ,
+        drop = FALSE
+      ]
+    }
+
+    if (!is.null(input$txn_type) && input$txn_type != "All Types") {
+      data <- data[data$type %in% input$txn_type, , drop = FALSE]
+    }
+
+    search_text <- trimws(input$txn_player %||% "")
+
+    if (nzchar(search_text)) {
+      data <- data[
+        grepl(tolower(search_text), tolower(data$player_name), fixed = TRUE),
+        ,
+        drop = FALSE
+      ]
+    }
+
+    data
+  })
+
+  output$txn_table <- renderDT({
+    data <- txn_filtered()
+
+    if (nrow(data) == 0) {
+      return(datatable_simple(
+        data.frame(Message = "No transactions match these filters."),
+        page_length = 5
+      ))
+    }
+
+    txn_table_data <- data |>
+      arrange(desc(season), desc(date), desc(week)) |>
+      transmute(
+        When = if_else(
+          !is.na(date),
+          format(as.Date(date), "%b %d, %Y"),
+          paste0(season, ", week ", week)
+        ),
+        Type = type,
+        Player = player_name,
+        From = from_manager,
+        To = to_manager,
+        Source = source
+      )
+
+    datatable_simple(txn_table_data, page_length = 25)
+  })
+
+  output$txn_stats <- renderUI({
+    data <- txn_season_scope()
+
+    if (nrow(data) == 0) {
+      return(p(class = "muted", "No transactions recorded yet."))
+    }
+
+    adds <- data[data$type %in% c("Add", "Waiver add"), , drop = FALSE]
+    waiver_adds <- data[data$type == "Waiver add", , drop = FALSE]
+    drops <- data[data$type == "Drop", , drop = FALSE]
+    trade_rows <- data[data$type == "Trade", , drop = FALSE]
+    trade_drops <- data[data$type == "Dropped after trade", , drop = FALSE]
+
+    # A manager is involved in any move where they gain or lose a player.
+    involvement <- bind_rows(
+      txn_count_values(data$from_manager),
+      txn_count_values(data$to_manager)
+    ) |>
+      group_by(name) |>
+      summarise(value = sum(value), .groups = "drop")
+
+    period <- if_else(
+      !is.na(as.character(data$date)),
+      as.character(data$date),
+      paste("Week", data$week)
+    )
+
+    busiest_period <- txn_count_values(paste(data$season, period))
+
+    trade_partners <- trade_rows |>
+      filter(!is.na(from_manager), !is.na(to_manager)) |>
+      transmute(pair = paste(pmin(from_manager, to_manager), "&", pmax(from_manager, to_manager))) |>
+      pull(pair) |>
+      txn_count_values()
+
+    trade_days <- txn_count_values(as.character(trade_rows$date))
+
+    div(
+      class = "txn-stat-grid",
+      txn_stat_tile("Total transactions", data.frame(name = "All moves", value = nrow(data)), "moves"),
+      txn_stat_tile("Most pickups", txn_count_values(adds$to_manager), "adds"),
+      txn_stat_tile("Most waiver claims", txn_count_values(waiver_adds$to_manager), "waiver adds"),
+      txn_stat_tile("Most drops", txn_count_values(drops$from_manager), "drops"),
+      txn_stat_tile("Most dropped after a trade", txn_count_values(trade_drops$from_manager), "drops"),
+      txn_stat_tile("Most players acquired by trade", txn_count_values(trade_rows$to_manager), "players"),
+      txn_stat_tile("Most players traded away", txn_count_values(trade_rows$from_manager), "players"),
+      txn_stat_tile("Most total transactions", involvement, "moves"),
+      txn_stat_tile("Most traded player", txn_count_values(trade_rows$player_name), "trades"),
+      txn_stat_tile("Most added player", txn_count_values(adds$player_name), "adds"),
+      txn_stat_tile("Most dropped player", txn_count_values(c(drops$player_name, trade_drops$player_name)), "drops"),
+      txn_stat_tile("Busiest week or date", busiest_period, "moves"),
+      txn_stat_tile("Busiest trade day", trade_days, "trades"),
+      txn_stat_tile("Most common trade partners", trade_partners, "trades")
+    )
+  })
+
   show_all_power_rankings <- reactiveVal(FALSE)
   show_all_league_analytics <- reactiveVal(FALSE)
 
@@ -3310,6 +3568,11 @@ server <- function(input, output, session) {
     updateTextInput(session, "player_search", value = "")
 
     updateSelectInput(session, "record_scope", selected = "All Time")
+
+    updateSelectInput(session, "txn_season", selected = "All Seasons")
+    updateSelectInput(session, "txn_manager", selected = "All Managers")
+    updateSelectInput(session, "txn_type", selected = "All Types")
+    updateTextInput(session, "txn_player", value = "")
     updateSelectInput(session, "playoffs_year", selected = as.character(latest_playoff_year))
 
     updateSelectInput(session, "history_year", selected = "All Seasons")
@@ -4850,6 +5113,12 @@ server <- function(input, output, session) {
               h3("Projection Performance (PP)"),
               p(class = "muted", "Best single-season performance versus projection."),
               DTOutput("record_pp")
+            ),
+            div(
+              class = "record-table-card",
+              h3("Unluckiest Seasons*"),
+              p(class = "muted", "Actual wins minus expected wins, worst first."),
+              DTOutput("record_unlucky")
             )
           )
         ),
@@ -4900,6 +5169,12 @@ server <- function(input, output, session) {
               class = "record-table-card",
               h3("Projection Performance (PP)"),
               DTOutput("record_pp")
+            ),
+            div(
+              class = "record-table-card",
+              h3("Unluckiest Seasons*"),
+              p(class = "muted", "Actual wins minus expected wins, worst first."),
+              DTOutput("record_unlucky")
             )
           )
         )
@@ -5328,6 +5603,48 @@ server <- function(input, output, session) {
       ) |>
       DT::formatStyle(
         columns = "XW",
+        color = "#BE1C30",
+        fontWeight = "bold"
+      )
+  }, server = FALSE)
+
+  output$record_unlucky <- renderDT({
+    ranked <- season_fantasy_analytics |>
+      filter(!is.na(xw_delta))
+
+    if (!is.na(record_scope_year())) {
+      ranked <- ranked |>
+        filter(year == record_scope_year())
+    }
+
+    # Most negative first: the most unlucky seasons.
+    ranked <- ranked |>
+      arrange(xw_delta, desc(year), team_name, manager) |>
+      mutate(
+        leader_value = xw_delta
+      ) |>
+      record_rows_with_leader_ties("leader_value", record_limit())
+
+    leader_rows <- leader_tie_count(ranked$leader_value)
+
+    display <- ranked |>
+      transmute(
+        Season = year,
+        Team = coalesce(team_name, manager),
+        Manager = manager,
+        Wins = round(actual_wins, 1),
+        XW = round(expected_wins, 2),
+        Luck = sprintf("%+.2f", xw_delta)
+      ) |>
+      record_scope_columns(record_scope_year())
+
+    display |>
+      datatable_record(
+        page_length = max(record_limit(), nrow(display)),
+        leader_rows = leader_rows
+      ) |>
+      DT::formatStyle(
+        columns = "Luck",
         color = "#BE1C30",
         fontWeight = "bold"
       )

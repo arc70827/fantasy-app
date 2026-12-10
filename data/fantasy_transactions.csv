@@ -1,0 +1,2594 @@
+season,date,week,type,player_name,from_manager,to_manager,source
+2022,NA,2,Add,Broncos,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,2,Add,Carson Wentz,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,2,Add,Curtis Samuel,Free agent,Cole Graver,Weekly rosters
+2022,NA,2,Add,Darrell Henderson Jr.,Free agent,Cole Graver,Weekly rosters
+2022,NA,2,Add,DeAndre Carter,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,2,Add,Dontrell Hilliard,Free agent,Adam Chasse,Weekly rosters
+2022,NA,2,Add,Gerald Everett,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,2,Add,Hayden Hurst,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,2,Add,Jake Elliott,Free agent,Cole Graver,Weekly rosters
+2022,NA,2,Add,Jakobi Meyers,Free agent,David Loomis,Weekly rosters
+2022,NA,2,Add,Jeff Wilson Jr.,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,2,Add,Mark Ingram II,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,2,Add,Rams,Free agent,Cole Graver,Weekly rosters
+2022,NA,2,Add,Rex Burkhead,Free agent,Cole Graver,Weekly rosters
+2022,NA,2,Add,Rondale Moore,Free agent,David Loomis,Weekly rosters
+2022,NA,2,Add,Tony Jones Jr.,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,2,Add,Tyler Higbee,Free agent,Rob Miller,Weekly rosters
+2022,NA,2,Drop,Alec Pierce,Rob Miller,Free agent,Weekly rosters
+2022,NA,2,Drop,Dallas Goedert,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,2,Drop,Dawson Knox,Cole Graver,Free agent,Weekly rosters
+2022,NA,2,Drop,Evan Engram,Rob Miller,Free agent,Weekly rosters
+2022,NA,2,Drop,Harrison Butker,Cole Graver,Free agent,Weekly rosters
+2022,NA,2,Drop,Justin Fields,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,2,Drop,Kenneth Walker III,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,2,Drop,Kenny Golladay,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,2,Drop,Mike Gesicki,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,2,Drop,Robert Woods,Cole Graver,Free agent,Weekly rosters
+2022,NA,2,Drop,Saints,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,2,Drop,Skyy Moore,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,2,Drop,Titans,Cole Graver,Free agent,Weekly rosters
+2022,NA,2,Drop,Treylon Burks,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,2,Drop,Tua Tagovailoa,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,2,Trade,Aaron Jones,Cole Graver,Anthony Perrotti,Weekly rosters
+2022,NA,2,Trade,Amon-Ra St. Brown,Adam Chasse,Aidan Shamas,Weekly rosters
+2022,NA,2,Trade,Bengals,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,2,Trade,CeeDee Lamb,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,2,Trade,D'Andre Swift,Dylan Dupre,Justin Acquarulo,Weekly rosters
+2022,NA,2,Trade,Darren Waller,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2022,NA,2,Trade,Deebo Samuel,Anthony Perrotti,Cole Graver,Weekly rosters
+2022,NA,2,Trade,Drake London,Cole Graver,Anthony Perrotti,Weekly rosters
+2022,NA,2,Trade,Gabe Davis,Dylan Dupre,Cole Graver,Weekly rosters
+2022,NA,2,Trade,George Pickens,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,2,Trade,Jahan Dotson,Aidan Shamas,Adam Chasse,Weekly rosters
+2022,NA,2,Trade,Javonte Williams,Adam Chasse,Aidan Shamas,Weekly rosters
+2022,NA,2,Trade,Josh Jacobs,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2022,NA,2,Trade,JuJu Smith-Schuster,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,2,Trade,Kyle Pitts,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2022,NA,2,Trade,Marquise Brown,Cole Graver,Dylan Dupre,Weekly rosters
+2022,NA,2,Trade,Najee Harris,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2022,NA,2,Trade,Travis Kelce,Aidan Shamas,Adam Chasse,Weekly rosters
+2022,NA,2,Trade,Tyler Boyd,Dylan Dupre,Justin Acquarulo,Weekly rosters
+2022,NA,2,Trade,Zach Ertz,Adam Chasse,Aidan Shamas,Weekly rosters
+2022,NA,3,Add,Buccaneers,Free agent,Cole Graver,Weekly rosters
+2022,NA,3,Add,Cowboys,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,3,Add,DJ Chark,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,3,Add,Dallas Goedert,Free agent,Adam Chasse,Weekly rosters
+2022,NA,3,Add,Evan Engram,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,3,Add,Jamaal Williams,Free agent,Adam Chasse,Weekly rosters
+2022,NA,3,Add,Marcus Mariota,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,3,Add,Nelson Agholor,Free agent,Adam Chasse,Weekly rosters
+2022,NA,3,Add,Panthers,Free agent,Adam Chasse,Weekly rosters
+2022,NA,3,Add,Saints,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,3,Add,Sterling Shepard,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,3,Add,Texans,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,3,Add,Treylon Burks,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,3,Add,Tua Tagovailoa,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,3,Add,Zay Jones,Free agent,Rob Miller,Weekly rosters
+2022,NA,3,Drop,Bengals,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,3,Drop,DeAndre Carter,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,3,Drop,Dontrell Hilliard,Adam Chasse,Free agent,Weekly rosters
+2022,NA,3,Drop,Hayden Hurst,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,3,Drop,James Cook,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,3,Drop,KaVontae Turpin,Adam Chasse,Free agent,Weekly rosters
+2022,NA,3,Drop,Mark Ingram II,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,3,Drop,Odell Beckham Jr.,Adam Chasse,Free agent,Weekly rosters
+2022,NA,3,Drop,Packers,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,3,Drop,Patriots,Adam Chasse,Free agent,Weekly rosters
+2022,NA,3,Drop,Ravens,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,3,Drop,Tony Jones Jr.,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,3,Drop,Trey Lance,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,3,Drop,Tyler Higbee,Rob Miller,Free agent,Weekly rosters
+2022,NA,3,Trade,Brandin Cooks,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,3,Trade,CeeDee Lamb,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,3,Trade,Kyle Pitts,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,3,Trade,Rashaad Penny,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,3,Trade,Travis Etienne Jr.,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,3,Trade,Zach Ertz,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,4,Add,Chargers,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,4,Add,David Njoku,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,4,Add,Eagles,Free agent,Adam Chasse,Weekly rosters
+2022,NA,4,Add,Giants,Free agent,Cole Graver,Weekly rosters
+2022,NA,4,Add,Greg Dortch,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,4,Add,Jared Goff,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,4,Add,Khalil Herbert,Free agent,David Loomis,Weekly rosters
+2022,NA,4,Add,Marquez Valdes-Scantling,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,4,Add,Packers,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,4,Add,Romeo Doubs,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,4,Add,Trevor Lawrence,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,4,Add,Tyler Conklin,Free agent,Adam Chasse,Weekly rosters
+2022,NA,4,Add,Tyler Higbee,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,4,Add,Younghoe Koo,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,4,Drop,Carson Wentz,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,4,Drop,DJ Chark,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,4,Drop,George Pickens,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,4,Drop,Isiah Pacheco,Rob Miller,Free agent,Weekly rosters
+2022,NA,4,Drop,Jakobi Meyers,David Loomis,Free agent,Weekly rosters
+2022,NA,4,Drop,Nelson Agholor,Adam Chasse,Free agent,Weekly rosters
+2022,NA,4,Drop,Nyheim Hines,Rob Miller,Free agent,Weekly rosters
+2022,NA,4,Drop,Panthers,Adam Chasse,Free agent,Weekly rosters
+2022,NA,4,Drop,Rams,Cole Graver,Free agent,Weekly rosters
+2022,NA,4,Drop,Sterling Shepard,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,4,Drop,Texans,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,4,Drop,Tom Brady,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,4,Drop,Tua Tagovailoa,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,4,Drop,Tyler Bass,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,4,Trade,A.J. Brown,Aidan Shamas,Dylan Dupre,Weekly rosters
+2022,NA,4,Trade,Adam Thielen,Aidan Shamas,Dylan Dupre,Weekly rosters
+2022,NA,4,Trade,Amari Cooper,Rob Miller,Justin Acquarulo,Weekly rosters
+2022,NA,4,Trade,Austin Ekeler,Aidan Shamas,Dylan Dupre,Weekly rosters
+2022,NA,4,Trade,Breece Hall,Dylan Dupre,Adam Chasse,Weekly rosters
+2022,NA,4,Trade,Clyde Edwards-Helaire,Justin Acquarulo,Rob Miller,Weekly rosters
+2022,NA,4,Trade,Courtland Sutton,Rob Miller,Justin Acquarulo,Weekly rosters
+2022,NA,4,Trade,D'Andre Swift,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2022,NA,4,Trade,DK Metcalf,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2022,NA,4,Trade,Davante Adams,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2022,NA,4,Trade,DeAndre Hopkins,Justin Acquarulo,Adam Chasse,Weekly rosters
+2022,NA,4,Trade,Deebo Samuel,Cole Graver,Adam Chasse,Weekly rosters
+2022,NA,4,Trade,Jonathan Taylor,Rob Miller,Justin Acquarulo,Weekly rosters
+2022,NA,4,Trade,JuJu Smith-Schuster,Justin Acquarulo,Rob Miller,Weekly rosters
+2022,NA,4,Trade,Justin Herbert,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,4,Trade,Kareem Hunt,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2022,NA,4,Trade,Leonard Fournette,Adam Chasse,Cole Graver,Weekly rosters
+2022,NA,4,Trade,Marquise Brown,Dylan Dupre,Aidan Shamas,Weekly rosters
+2022,NA,4,Trade,Michael Carter,Adam Chasse,Aidan Shamas,Weekly rosters
+2022,NA,4,Trade,Michael Thomas,Justin Acquarulo,Rob Miller,Weekly rosters
+2022,NA,4,Trade,Najee Harris,Dylan Dupre,Aidan Shamas,Weekly rosters
+2022,NA,4,Trade,Patrick Mahomes,Adam Chasse,Aidan Shamas,Weekly rosters
+2022,NA,4,Trade,Saquon Barkley,Justin Acquarulo,Rob Miller,Weekly rosters
+2022,NA,4,Trade,Tee Higgins,Dylan Dupre,Aidan Shamas,Weekly rosters
+2022,NA,4,Trade,Travis Etienne Jr.,Aidan Shamas,Dylan Dupre,Weekly rosters
+2022,NA,4,Trade,Tyler Boyd,Justin Acquarulo,Rob Miller,Weekly rosters
+2022,NA,5,Add,Dolphins,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,5,Add,George Pickens,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,5,Add,Greg Joseph,Free agent,Cole Graver,Weekly rosters
+2022,NA,5,Add,Isaiah McKenzie,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,5,Add,Jaguars,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,5,Add,Jakobi Meyers,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,5,Add,Nyheim Hines,Free agent,Adam Chasse,Weekly rosters
+2022,NA,5,Add,Robert Woods,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,5,Add,Titans,Free agent,David Loomis,Weekly rosters
+2022,NA,5,Add,Tom Brady,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,5,Add,Tyler Allgeier,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,5,Drop,Chargers,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,5,Drop,Giants,Cole Graver,Free agent,Weekly rosters
+2022,NA,5,Drop,Greg Dortch,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,5,Drop,Jake Elliott,Cole Graver,Free agent,Weekly rosters
+2022,NA,5,Drop,Javonte Williams,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,5,Drop,Julio Jones,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,5,Drop,Kirk Cousins,Cole Graver,Free agent,Weekly rosters
+2022,NA,5,Drop,Packers,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,5,Drop,Rondale Moore,David Loomis,Free agent,Weekly rosters
+2022,NA,5,Drop,Steelers,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,5,Drop,Treylon Burks,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,5,Trade,Amon-Ra St. Brown,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,5,Trade,Courtland Sutton,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,5,Trade,Darren Waller,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,5,Trade,Jared Goff,Ethan Piazza,Cole Graver,Weekly rosters
+2022,NA,5,Trade,Jonathan Taylor,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,5,Trade,Kareem Hunt,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,5,Trade,Kyle Pitts,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,5,Trade,Michael Carter,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,5,Trade,Najee Harris,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,6,Add,Bengals,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,6,Add,Brian Robinson Jr.,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,6,Add,Deon Jackson,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,6,Add,Devin Duvernay,Free agent,David Loomis,Weekly rosters
+2022,NA,6,Add,Eno Benjamin,Free agent,Adam Chasse,Weekly rosters
+2022,NA,6,Add,Geno Smith,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,6,Add,Harrison Butker,Free agent,Dylan Dupre,Weekly rosters
+2022,NA,6,Add,Hayden Hurst,Free agent,David Loomis,Weekly rosters
+2022,NA,6,Add,Jason Myers,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,6,Add,Kenneth Walker III,Free agent,Dylan Dupre,Weekly rosters
+2022,NA,6,Add,Kirk Cousins,Free agent,David Loomis,Weekly rosters
+2022,NA,6,Add,Mike Boone,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,6,Add,Rams,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,6,Add,Ravens,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,6,Add,Rondale Moore,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,6,Add,Taysom Hill,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,6,Add,Tua Tagovailoa,Free agent,Adam Chasse,Weekly rosters
+2022,NA,6,Add,Tyler Bass,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,6,Drop,Brandon Aiyuk,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,6,Drop,Darnell Mooney,Adam Chasse,Free agent,Weekly rosters
+2022,NA,6,Drop,Dolphins,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,6,Drop,Elijah Moore,Rob Miller,Free agent,Weekly rosters
+2022,NA,6,Drop,Evan Engram,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,6,Drop,Hunter Henry,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,6,Drop,Kadarius Toney,Dylan Dupre,Free agent,Weekly rosters
+2022,NA,6,Drop,Khalil Herbert,David Loomis,Free agent,Weekly rosters
+2022,NA,6,Drop,Marcus Mariota,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,6,Drop,Marquez Valdes-Scantling,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,6,Drop,Nyheim Hines,Adam Chasse,Free agent,Weekly rosters
+2022,NA,6,Drop,Rashaad Penny,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,6,Drop,Robbie Anderson,David Loomis,Free agent,Weekly rosters
+2022,NA,6,Drop,Robert Woods,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,6,Drop,Saints,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,6,Drop,Trevor Lawrence,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,6,Drop,Tyler Allgeier,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,6,Drop,Tyler Conklin,Adam Chasse,Free agent,Weekly rosters
+2022,NA,6,Drop,Younghoe Koo,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,6,Trade,A.J. Brown,Dylan Dupre,Justin Acquarulo,Weekly rosters
+2022,NA,6,Trade,Allen Lazard,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,6,Trade,Alvin Kamara,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,6,Trade,Amon-Ra St. Brown,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,6,Trade,Austin Ekeler,Dylan Dupre,David Loomis,Weekly rosters
+2022,NA,6,Trade,DJ Moore,Dylan Dupre,Adam Chasse,Weekly rosters
+2022,NA,6,Trade,Damien Harris,David Loomis,Dylan Dupre,Weekly rosters
+2022,NA,6,Trade,David Njoku,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2022,NA,6,Trade,DeVonta Smith,Cole Graver,Rob Miller,Weekly rosters
+2022,NA,6,Trade,Derrick Henry,David Loomis,Dylan Dupre,Weekly rosters
+2022,NA,6,Trade,Drake London,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,6,Trade,Gabe Davis,Cole Graver,Rob Miller,Weekly rosters
+2022,NA,6,Trade,J.K. Dobbins,Dylan Dupre,David Loomis,Weekly rosters
+2022,NA,6,Trade,Jakobi Meyers,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,6,Trade,Josh Jacobs,Dylan Dupre,Justin Acquarulo,Weekly rosters
+2022,NA,6,Trade,Keenan Allen,Rob Miller,Cole Graver,Weekly rosters
+2022,NA,6,Trade,Patrick Mahomes,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,6,Trade,Stefon Diggs,Dylan Dupre,David Loomis,Weekly rosters
+2022,NA,6,Trade,Tee Higgins,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,6,Trade,Terry McLaurin,David Loomis,Dylan Dupre,Weekly rosters
+2022,NA,6,Trade,Tony Pollard,Adam Chasse,Dylan Dupre,Weekly rosters
+2022,NA,6,Trade,Travis Etienne Jr.,Dylan Dupre,Adam Chasse,Weekly rosters
+2022,NA,6,Trade,Tyreek Hill,David Loomis,Dylan Dupre,Weekly rosters
+2022,NA,7,Add,Alec Pierce,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,7,Add,Brandon Aiyuk,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,7,Add,Brett Maher,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,7,Add,Cade Otton,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,7,Add,Cardinals,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,7,Add,Chris Boswell,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,7,Add,Chuba Hubbard,Free agent,David Loomis,Weekly rosters
+2022,NA,7,Add,D'Onta Foreman,Free agent,Cole Graver,Weekly rosters
+2022,NA,7,Add,Dolphins,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,7,Add,Jets,Free agent,Adam Chasse,Weekly rosters
+2022,NA,7,Add,Kenyan Drake,Free agent,Rob Miller,Weekly rosters
+2022,NA,7,Add,Khalil Herbert,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,7,Add,Matt Ryan,Free agent,Rob Miller,Weekly rosters
+2022,NA,7,Add,Michael Gallup,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,7,Add,Nyheim Hines,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,7,Add,Odell Beckham Jr.,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,7,Add,Patriots,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,7,Add,Rachaad White,Free agent,Cole Graver,Weekly rosters
+2022,NA,7,Add,Robert Tonyan,Free agent,Cole Graver,Weekly rosters
+2022,NA,7,Add,Robert Woods,Free agent,David Loomis,Weekly rosters
+2022,NA,7,Add,Ryan Succop,Free agent,Cole Graver,Weekly rosters
+2022,NA,7,Drop,Cam Akers,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,7,Drop,Chase Edmonds,Cole Graver,Free agent,Weekly rosters
+2022,NA,7,Drop,Eagles,Adam Chasse,Free agent,Weekly rosters
+2022,NA,7,Drop,Greg Joseph,Cole Graver,Free agent,Weekly rosters
+2022,NA,7,Drop,Hayden Hurst,David Loomis,Free agent,Weekly rosters
+2022,NA,7,Drop,Isaiah McKenzie,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,7,Drop,J.K. Dobbins,David Loomis,Free agent,Weekly rosters
+2022,NA,7,Drop,Jaguars,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,7,Drop,Jarvis Landry,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,7,Drop,Jason Myers,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,7,Drop,Jerry Jeudy,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,7,Drop,Michael Carter,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,7,Drop,Mike Boone,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,7,Drop,Rams,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,7,Drop,Ravens,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,7,Drop,Rex Burkhead,Cole Graver,Free agent,Weekly rosters
+2022,NA,7,Drop,Rondale Moore,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,7,Drop,Russell Wilson,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,7,Drop,Taysom Hill,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,7,Drop,Tyler Bass,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,7,Drop,Tyler Boyd,Rob Miller,Free agent,Weekly rosters
+2022,NA,7,Drop,Zay Jones,Rob Miller,Free agent,Weekly rosters
+2022,NA,7,Trade,Aaron Jones,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,7,Trade,Alvin Kamara,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,7,Trade,CeeDee Lamb,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,7,Trade,Courtland Sutton,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,7,Trade,Darren Waller,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,7,Trade,Zach Ertz,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,8,Add,Commanders,Free agent,Adam Chasse,Weekly rosters
+2022,NA,8,Add,Daniel Jones,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,8,Add,Darnell Mooney,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,8,Add,Eagles,Free agent,Cole Graver,Weekly rosters
+2022,NA,8,Add,Falcons,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,8,Add,Greg Dulcich,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,8,Add,Greg Zuerlein,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,8,Add,Gus Edwards,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,8,Add,Hayden Hurst,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,8,Add,James Cook,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,8,Add,Jason Myers,Free agent,Adam Chasse,Weekly rosters
+2022,NA,8,Add,Jerry Jeudy,Free agent,Cole Graver,Weekly rosters
+2022,NA,8,Add,Kadarius Toney,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,8,Add,Latavius Murray,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,8,Add,Michael Carter,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,8,Add,Mike Gesicki,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,8,Add,Parris Campbell,Free agent,Cole Graver,Weekly rosters
+2022,NA,8,Add,Tyler Allgeier,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,8,Add,Tyler Boyd,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,8,Add,Tyquan Thornton,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,8,Add,Van Jefferson,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,8,Add,Wan'Dale Robinson,Free agent,Adam Chasse,Weekly rosters
+2022,NA,8,Drop,Alec Pierce,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,8,Drop,Allen Robinson II,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,8,Drop,Bengals,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,8,Drop,Brandon McManus,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,8,Drop,Breece Hall,Adam Chasse,Free agent,Weekly rosters
+2022,NA,8,Drop,Buccaneers,Cole Graver,Free agent,Weekly rosters
+2022,NA,8,Drop,Cade Otton,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,8,Drop,Cardinals,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,8,Drop,Chris Boswell,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,8,Drop,Deon Jackson,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,8,Drop,Dolphins,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,8,Drop,Drake London,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,8,Drop,Elijah Mitchell,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,8,Drop,Evan McPherson,Adam Chasse,Free agent,Weekly rosters
+2022,NA,8,Drop,J.D. McKissic,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,8,Drop,Jahan Dotson,Adam Chasse,Free agent,Weekly rosters
+2022,NA,8,Drop,Matt Ryan,Rob Miller,Free agent,Weekly rosters
+2022,NA,8,Drop,Michael Gallup,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,8,Drop,Odell Beckham Jr.,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,8,Drop,Romeo Doubs,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,8,Drop,Russell Gage,Dylan Dupre,Free agent,Weekly rosters
+2022,NA,8,Trade,A.J. Brown,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2022,NA,8,Trade,AJ Dillon,Ethan Piazza,Cole Graver,Weekly rosters
+2022,NA,8,Trade,Aaron Jones,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,8,Trade,Alexander Mattison,Justin Acquarulo,Adam Chasse,Weekly rosters
+2022,NA,8,Trade,Alvin Kamara,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,8,Trade,Amari Cooper,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,8,Trade,Brandin Cooks,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,8,Trade,Brandon Aiyuk,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2022,NA,8,Trade,Brian Robinson Jr.,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,8,Trade,CeeDee Lamb,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,8,Trade,Courtland Sutton,Anthony Perrotti,Ethan Piazza,Weekly rosters
+2022,NA,8,Trade,Curtis Samuel,Cole Graver,Ethan Piazza,Weekly rosters
+2022,NA,8,Trade,DK Metcalf,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2022,NA,8,Trade,Dak Prescott,Ethan Piazza,Aidan Shamas,Weekly rosters
+2022,NA,8,Trade,Darrell Henderson Jr.,Cole Graver,Ethan Piazza,Weekly rosters
+2022,NA,8,Trade,Darren Waller,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,8,Trade,Diontae Johnson,Ethan Piazza,Aidan Shamas,Weekly rosters
+2022,NA,8,Trade,George Pickens,Justin Acquarulo,Adam Chasse,Weekly rosters
+2022,NA,8,Trade,Jakobi Meyers,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,8,Trade,Jets,Adam Chasse,Dylan Sachs,Weekly rosters
+2022,NA,8,Trade,Justin Jefferson,Ethan Piazza,Cole Graver,Weekly rosters
+2022,NA,8,Trade,Kareem Hunt,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,8,Trade,Khalil Herbert,Aidan Shamas,Ethan Piazza,Weekly rosters
+2022,NA,8,Trade,Kyle Pitts,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2022,NA,8,Trade,Leonard Fournette,Cole Graver,Ethan Piazza,Weekly rosters
+2022,NA,8,Trade,Michael Pittman Jr.,Cole Graver,Ethan Piazza,Weekly rosters
+2022,NA,8,Trade,Nyheim Hines,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,8,Trade,Patriots,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,8,Trade,Terry McLaurin,Dylan Dupre,Justin Acquarulo,Weekly rosters
+2022,NA,8,Trade,Tua Tagovailoa,Adam Chasse,Justin Acquarulo,Weekly rosters
+2022,NA,8,Trade,Zach Ertz,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,9,Add,Bengals,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,9,Add,Buccaneers,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,9,Add,Cam Akers,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,9,Add,Chiefs,Free agent,Rob Miller,Weekly rosters
+2022,NA,9,Add,Corey Davis,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,9,Add,Deon Jackson,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,9,Add,Dolphins,Free agent,David Loomis,Weekly rosters
+2022,NA,9,Add,Drake London,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,9,Add,Evan Engram,Free agent,Dylan Dupre,Weekly rosters
+2022,NA,9,Add,Evan McPherson,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,9,Add,Isaiah Likely,Free agent,Cole Graver,Weekly rosters
+2022,NA,9,Add,Isiah Pacheco,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,9,Add,Joshua Palmer,Free agent,Cole Graver,Weekly rosters
+2022,NA,9,Add,Justin Fields,Free agent,Cole Graver,Weekly rosters
+2022,NA,9,Add,Kyren Williams,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,9,Add,Michael Badgley,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,9,Add,Romeo Doubs,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,9,Add,Rondale Moore,Free agent,Dylan Dupre,Weekly rosters
+2022,NA,9,Add,Seahawks,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,9,Add,Taysom Hill,Free agent,Rob Miller,Weekly rosters
+2022,NA,9,Add,Trevor Lawrence,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,9,Add,Tyler Conklin,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,9,Add,Vikings,Free agent,Adam Chasse,Weekly rosters
+2022,NA,9,Add,Younghoe Koo,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,9,Drop,Brett Maher,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,9,Drop,Broncos,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,9,Drop,Browns,David Loomis,Free agent,Weekly rosters
+2022,NA,9,Drop,Commanders,Adam Chasse,Free agent,Weekly rosters
+2022,NA,9,Drop,Cowboys,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,9,Drop,Damien Harris,Dylan Dupre,Free agent,Weekly rosters
+2022,NA,9,Drop,Daniel Jones,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,9,Drop,Falcons,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,9,Drop,Greg Zuerlein,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,9,Drop,Gus Edwards,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,9,Drop,James Cook,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,9,Drop,Jared Goff,Cole Graver,Free agent,Weekly rosters
+2022,NA,9,Drop,Jeff Wilson Jr.,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,9,Drop,Jets,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,9,Drop,Mike Gesicki,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,9,Drop,Nyheim Hines,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,9,Drop,Parris Campbell,Cole Graver,Free agent,Weekly rosters
+2022,NA,9,Drop,Robert Tonyan,Cole Graver,Free agent,Weekly rosters
+2022,NA,9,Drop,Tyler Allgeier,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,9,Drop,Tyquan Thornton,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,9,Drop,Van Jefferson,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,9,Trade,Alvin Kamara,Aidan Shamas,Dylan Sachs,Weekly rosters
+2022,NA,9,Trade,Amari Cooper,Aidan Shamas,Dylan Sachs,Weekly rosters
+2022,NA,9,Trade,Dalvin Cook,Dylan Sachs,Aidan Shamas,Weekly rosters
+2022,NA,9,Trade,Jakobi Meyers,Aidan Shamas,Dylan Sachs,Weekly rosters
+2022,NA,9,Trade,Latavius Murray,Aidan Shamas,Dylan Sachs,Weekly rosters
+2022,NA,9,Trade,Mike Evans,Dylan Sachs,Aidan Shamas,Weekly rosters
+2022,NA,9,Trade,Miles Sanders,Dylan Sachs,Aidan Shamas,Weekly rosters
+2022,NA,10,Add,Allen Robinson II,Free agent,David Loomis,Weekly rosters
+2022,NA,10,Add,Brett Maher,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,10,Add,Broncos,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,10,Add,Cade York,Free agent,Rob Miller,Weekly rosters
+2022,NA,10,Add,Cairo Santos,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,10,Add,Cardinals,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,10,Add,Cowboys,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,10,Add,Daniel Jones,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,10,Add,Deshaun Watson,Free agent,Adam Chasse,Weekly rosters
+2022,NA,10,Add,Falcons,Free agent,Adam Chasse,Weekly rosters
+2022,NA,10,Add,Giants,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,10,Add,Jahan Dotson,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,10,Add,Jeff Wilson Jr.,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,10,Add,Jerick McKinnon,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,10,Add,Robert Tonyan,Free agent,Cole Graver,Weekly rosters
+2022,NA,10,Add,Saints,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,10,Add,Terrace Marshall Jr.,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,10,Add,Tyler Bass,Free agent,David Loomis,Weekly rosters
+2022,NA,10,Drop,49ers,Rob Miller,Free agent,Weekly rosters
+2022,NA,10,Drop,Bengals,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,10,Drop,Brian Robinson Jr.,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,10,Drop,Buccaneers,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,10,Drop,Corey Davis,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,10,Drop,Eno Benjamin,Adam Chasse,Free agent,Weekly rosters
+2022,NA,10,Drop,Evan McPherson,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,10,Drop,Hunter Renfrow,David Loomis,Free agent,Weekly rosters
+2022,NA,10,Drop,Isaiah Likely,Cole Graver,Free agent,Weekly rosters
+2022,NA,10,Drop,Isiah Pacheco,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,10,Drop,Kyren Williams,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,10,Drop,Latavius Murray,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,10,Drop,Matt Prater,Dylan Dupre,Free agent,Weekly rosters
+2022,NA,10,Drop,Michael Badgley,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,10,Drop,Romeo Doubs,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,10,Drop,Seahawks,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,10,Drop,Vikings,Adam Chasse,Free agent,Weekly rosters
+2022,NA,10,Drop,Wan'Dale Robinson,Adam Chasse,Free agent,Weekly rosters
+2022,NA,10,Drop,Younghoe Koo,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,10,Trade,Aaron Jones,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,10,Trade,Chuba Hubbard,David Loomis,Dylan Sachs,Weekly rosters
+2022,NA,10,Trade,DK Metcalf,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,10,Trade,Dak Prescott,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,10,Trade,Dalvin Cook,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,10,Trade,Diontae Johnson,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,10,Trade,Geno Smith,Aidan Shamas,Ethan Piazza,Weekly rosters
+2022,NA,10,Trade,Gerald Everett,Ethan Piazza,Aidan Shamas,Weekly rosters
+2022,NA,10,Trade,Greg Dulcich,Aidan Shamas,Ethan Piazza,Weekly rosters
+2022,NA,10,Trade,Jerry Jeudy,Cole Graver,Dylan Dupre,Weekly rosters
+2022,NA,10,Trade,Joe Burrow,Cole Graver,Dylan Dupre,Weekly rosters
+2022,NA,10,Trade,Josh Jacobs,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2022,NA,10,Trade,Joshua Palmer,Cole Graver,Dylan Dupre,Weekly rosters
+2022,NA,10,Trade,Kenneth Walker III,Dylan Dupre,Cole Graver,Weekly rosters
+2022,NA,10,Trade,Marquise Brown,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,10,Trade,Mecole Hardman,Ethan Piazza,Aidan Shamas,Weekly rosters
+2022,NA,10,Trade,Miles Sanders,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2022,NA,10,Trade,Najee Harris,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2022,NA,10,Trade,Pat Freiermuth,Dylan Dupre,Cole Graver,Weekly rosters
+2022,NA,10,Trade,Patrick Mahomes,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,10,Trade,Tom Brady,Ethan Piazza,Cole Graver,Weekly rosters
+2022,NA,11,Add,49ers,Free agent,David Loomis,Weekly rosters
+2022,NA,11,Add,Bengals,Free agent,Dylan Dupre,Weekly rosters
+2022,NA,11,Add,Christian Watson,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,11,Add,Cole Kmet,Free agent,David Loomis,Weekly rosters
+2022,NA,11,Add,Commanders,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,11,Add,Dawson Knox,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,11,Add,Elijah Mitchell,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,11,Add,Foster Moreau,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,11,Add,Jets,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,11,Add,Marcus Mariota,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,11,Add,Matthew Wright,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,11,Add,Ravens,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,11,Add,Robbie Gould,Free agent,Adam Chasse,Weekly rosters
+2022,NA,11,Add,Younghoe Koo,Free agent,Cole Graver,Weekly rosters
+2022,NA,11,Drop,Brett Maher,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,11,Drop,Cam Akers,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,11,Drop,Cardinals,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,11,Drop,Colts,Dylan Dupre,Free agent,Weekly rosters
+2022,NA,11,Drop,Cowboys,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,11,Drop,Deon Jackson,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,11,Drop,Jason Myers,Adam Chasse,Free agent,Weekly rosters
+2022,NA,11,Drop,Mecole Hardman,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,11,Drop,Robert Tonyan,Cole Graver,Free agent,Weekly rosters
+2022,NA,11,Drop,Robert Woods,David Loomis,Free agent,Weekly rosters
+2022,NA,11,Drop,Terrace Marshall Jr.,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,11,Drop,Titans,David Loomis,Free agent,Weekly rosters
+2022,NA,11,Drop,Trevor Lawrence,Ethan Piazza,Free agent,Weekly rosters
+2022,NA,11,Drop,Tyler Conklin,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,11,Drop,Zach Ertz,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,11,Trade,Chris Olave,David Loomis,Aidan Shamas,Weekly rosters
+2022,NA,11,Trade,DK Metcalf,Aidan Shamas,David Loomis,Weekly rosters
+2022,NA,11,Trade,David Montgomery,David Loomis,Aidan Shamas,Weekly rosters
+2022,NA,11,Trade,Devin Duvernay,David Loomis,Aidan Shamas,Weekly rosters
+2022,NA,11,Trade,Jeff Wilson Jr.,Aidan Shamas,David Loomis,Weekly rosters
+2022,NA,11,Trade,Jerick McKinnon,Aidan Shamas,David Loomis,Weekly rosters
+2022,NA,11,Trade,Raheem Mostert,David Loomis,Aidan Shamas,Weekly rosters
+2022,NA,11,Trade,Tyler Boyd,Aidan Shamas,David Loomis,Weekly rosters
+2022,NA,12,Add,Brett Maher,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,12,Add,Brian Robinson Jr.,Free agent,Ethan Piazza,Weekly rosters
+2022,NA,12,Add,Cade Otton,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,12,Add,Colts,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,12,Add,Cowboys,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,12,Add,Darius Slayton,Free agent,Rob Miller,Weekly rosters
+2022,NA,12,Add,Donovan Peoples-Jones,Free agent,David Loomis,Weekly rosters
+2022,NA,12,Add,Eddy Pineiro,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,12,Add,Isiah Pacheco,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,12,Add,Jason Myers,Free agent,Adam Chasse,Weekly rosters
+2022,NA,12,Add,Jimmy Garoppolo,Free agent,Cole Graver,Weekly rosters
+2022,NA,12,Add,Latavius Murray,Free agent,Adam Chasse,Weekly rosters
+2022,NA,12,Add,Parris Campbell,Free agent,Cole Graver,Weekly rosters
+2022,NA,12,Add,Samaje Perine,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,12,Add,Vikings,Free agent,Adam Chasse,Weekly rosters
+2022,NA,12,Add,Zay Jones,Free agent,David Loomis,Weekly rosters
+2022,NA,12,Drop,AJ Dillon,Cole Graver,Free agent,Weekly rosters
+2022,NA,12,Drop,Aaron Rodgers,Dylan Dupre,Free agent,Weekly rosters
+2022,NA,12,Drop,Cairo Santos,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,12,Drop,Elijah Mitchell,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,12,Drop,Falcons,Adam Chasse,Free agent,Weekly rosters
+2022,NA,12,Drop,Giants,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,12,Drop,Jahan Dotson,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,12,Drop,Jerry Jeudy,Dylan Dupre,Free agent,Weekly rosters
+2022,NA,12,Drop,Jets,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,12,Drop,Kyle Pitts,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,12,Drop,Matthew Wright,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,12,Drop,Melvin Gordon III,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,12,Drop,Nick Folk,Rob Miller,Free agent,Weekly rosters
+2022,NA,12,Drop,Robbie Gould,Adam Chasse,Free agent,Weekly rosters
+2022,NA,12,Drop,Saints,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,12,Trade,CeeDee Lamb,Justin Acquarulo,Cole Graver,Weekly rosters
+2022,NA,12,Trade,Chris Godwin,Cole Graver,Justin Acquarulo,Weekly rosters
+2022,NA,12,Trade,DK Metcalf,David Loomis,Dylan Dupre,Weekly rosters
+2022,NA,12,Trade,Dameon Pierce,Cole Graver,Justin Acquarulo,Weekly rosters
+2022,NA,12,Trade,Diontae Johnson,Justin Acquarulo,Cole Graver,Weekly rosters
+2022,NA,12,Trade,Jeff Wilson Jr.,David Loomis,Dylan Dupre,Weekly rosters
+2022,NA,12,Trade,Joe Burrow,Dylan Dupre,David Loomis,Weekly rosters
+2022,NA,12,Trade,Pat Freiermuth,Cole Graver,Justin Acquarulo,Weekly rosters
+2022,NA,12,Trade,T.J. Hockenson,David Loomis,Dylan Dupre,Weekly rosters
+2022,NA,12,Trade,Tyler Boyd,David Loomis,Dylan Dupre,Weekly rosters
+2022,NA,12,Trade,Tyreek Hill,Dylan Dupre,David Loomis,Weekly rosters
+2022,NA,13,Add,Aaron Rodgers,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,13,Add,Browns,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,13,Add,Corey Davis,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,13,Add,Greg Zuerlein,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,13,Add,Gus Edwards,Free agent,Aidan Shamas,Weekly rosters
+2022,NA,13,Add,JaMycal Hasty,Free agent,Cole Graver,Weekly rosters
+2022,NA,13,Add,Jameson Williams,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,13,Add,Jerry Jeudy,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,13,Add,Kyren Williams,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,13,Add,Seahawks,Free agent,Adam Chasse,Weekly rosters
+2022,NA,13,Add,Steelers,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,13,Add,Trevor Lawrence,Free agent,Cole Graver,Weekly rosters
+2022,NA,13,Add,Treylon Burks,Free agent,Cole Graver,Weekly rosters
+2022,NA,13,Add,Van Jefferson,Free agent,David Loomis,Weekly rosters
+2022,NA,13,Add,Zonovan Knight,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,13,Drop,Allen Robinson II,David Loomis,Free agent,Weekly rosters
+2022,NA,13,Drop,Brandin Cooks,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,13,Drop,Cade Otton,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,13,Drop,Chuba Hubbard,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,13,Drop,Derek Carr,David Loomis,Free agent,Weekly rosters
+2022,NA,13,Drop,Devin Duvernay,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,13,Drop,Eddy Pineiro,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,13,Drop,James Robinson,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,13,Drop,Jimmy Garoppolo,Cole Graver,Free agent,Weekly rosters
+2022,NA,13,Drop,Kadarius Toney,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,13,Drop,Kareem Hunt,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,13,Drop,Michael Thomas,Rob Miller,Free agent,Weekly rosters
+2022,NA,13,Drop,Patriots,Justin Acquarulo,Free agent,Weekly rosters
+2022,NA,13,Drop,Rashod Bateman,Rob Miller,Free agent,Weekly rosters
+2022,NA,13,Drop,Samaje Perine,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,13,Drop,Tom Brady,Cole Graver,Free agent,Weekly rosters
+2022,NA,13,Drop,Vikings,Adam Chasse,Free agent,Weekly rosters
+2022,NA,13,Trade,Aaron Jones,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,13,Trade,Amon-Ra St. Brown,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,13,Trade,D'Andre Swift,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,13,Trade,Dallas Goedert,Adam Chasse,Cole Graver,Weekly rosters
+2022,NA,13,Trade,Daniel Jones,Dylan Sachs,Rob Miller,Weekly rosters
+2022,NA,13,Trade,Foster Moreau,Justin Acquarulo,David Loomis,Weekly rosters
+2022,NA,13,Trade,Gerald Everett,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,13,Trade,Josh Allen,Adam Chasse,Cole Graver,Weekly rosters
+2022,NA,13,Trade,Josh Jacobs,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,13,Trade,Justin Fields,Cole Graver,Adam Chasse,Weekly rosters
+2022,NA,13,Trade,Kenneth Walker III,Cole Graver,Adam Chasse,Weekly rosters
+2022,NA,13,Trade,Marquise Brown,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,13,Trade,Najee Harris,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2022,NA,13,Trade,Rachaad White,Cole Graver,Adam Chasse,Weekly rosters
+2022,NA,13,Trade,Tee Higgins,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2022,NA,13,Trade,Travis Etienne Jr.,Adam Chasse,Cole Graver,Weekly rosters
+2022,NA,14,Add,Cam Akers,Free agent,Adam Chasse,Weekly rosters
+2022,NA,14,Add,Chris Boswell,Free agent,Cole Graver,Weekly rosters
+2022,NA,14,Add,Derek Carr,Free agent,Dylan Dupre,Weekly rosters
+2022,NA,14,Add,James Cook,Free agent,Adam Chasse,Weekly rosters
+2022,NA,14,Add,Matt Breida,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,14,Add,Michael Badgley,Free agent,Anthony Perrotti,Weekly rosters
+2022,NA,14,Add,Nick Folk,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,14,Add,Patriots,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,14,Add,Raiders,Free agent,Justin Acquarulo,Weekly rosters
+2022,NA,14,Drop,Browns,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,14,Drop,Greg Zuerlein,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,14,Drop,Gus Edwards,Aidan Shamas,Free agent,Weekly rosters
+2022,NA,14,Drop,Jamaal Williams,Adam Chasse,Free agent,Weekly rosters
+2022,NA,14,Drop,Kyren Williams,Anthony Perrotti,Free agent,Weekly rosters
+2022,NA,14,Drop,Matthew Stafford,Dylan Dupre,Free agent,Weekly rosters
+2022,NA,14,Drop,Ryan Succop,Cole Graver,Free agent,Weekly rosters
+2022,NA,14,Trade,Latavius Murray,Adam Chasse,Aidan Shamas,Weekly rosters
+2022,NA,15,Add,Cowboys,Free agent,Cole Graver,Weekly rosters
+2022,NA,15,Add,Greg Zuerlein,Free agent,David Loomis,Weekly rosters
+2022,NA,15,Add,J.K. Dobbins,Free agent,Cole Graver,Weekly rosters
+2022,NA,15,Add,Packers,Free agent,Dylan Dupre,Weekly rosters
+2022,NA,15,Add,Panthers,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,15,Add,Saints,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,15,Add,Tyler Huntley,Free agent,Dylan Sachs,Weekly rosters
+2022,NA,15,Drop,Bengals,Dylan Dupre,Free agent,Weekly rosters
+2022,NA,15,Drop,Colts,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,15,Drop,Foster Moreau,David Loomis,Free agent,Weekly rosters
+2022,NA,15,Drop,JaMycal Hasty,Cole Graver,Free agent,Weekly rosters
+2022,NA,15,Drop,Kyler Murray,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,15,Drop,Parris Campbell,Cole Graver,Free agent,Weekly rosters
+2022,NA,15,Drop,Tyler Higbee,Dylan Sachs,Free agent,Weekly rosters
+2022,NA,16,Add,Titans,Free agent,Cole Graver,Weekly rosters
+2022,NA,16,Drop,Cowboys,Cole Graver,Free agent,Weekly rosters
+2022,NA,16,Drop,Younghoe Koo,Cole Graver,Free agent,Weekly rosters
+2022,NA,17,Add,Breece Hall,Free agent,Adam Chasse,Weekly rosters
+2022,NA,17,Add,Cowboys,Free agent,Cole Graver,Weekly rosters
+2022,NA,17,Add,Evan McPherson,Free agent,Cole Graver,Weekly rosters
+2022,NA,17,Add,Michael Gallup,Free agent,Rob Miller,Weekly rosters
+2022,NA,17,Add,Ryan Succop,Free agent,Cole Graver,Weekly rosters
+2022,NA,17,Add,Tyler Higbee,Free agent,Cole Graver,Weekly rosters
+2022,NA,17,Drop,AJ Dillon,Adam Chasse,Free agent,Weekly rosters
+2022,NA,17,Drop,Chris Boswell,Cole Graver,Free agent,Weekly rosters
+2022,NA,17,Drop,J.K. Dobbins,Cole Graver,Free agent,Weekly rosters
+2022,NA,17,Drop,Rachaad White,Adam Chasse,Free agent,Weekly rosters
+2022,NA,17,Drop,Titans,Cole Graver,Free agent,Weekly rosters
+2022,NA,17,Drop,Treylon Burks,Cole Graver,Free agent,Weekly rosters
+2023,NA,2,Add,Giants,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,2,Add,Joshua Kelley,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,2,Add,Justice Hill,Free agent,Rob Miller,Weekly rosters
+2023,NA,2,Add,Kenneth Gainwell,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,2,Add,Kyren Williams,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,2,Add,Puka Nacua,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,2,Add,Tutu Atwell,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,2,Add,Tyler Allgeier,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,2,Drop,Aaron Rodgers,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,2,Drop,Adam Thielen,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,2,Drop,Evan Hull,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,2,Drop,J.K. Dobbins,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,2,Drop,Jaguars,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,2,Drop,Kareem Hunt,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,2,Drop,Ravens,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,3,Add,Brandon Aubrey,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,3,Add,Brock Purdy,Free agent,David Loomis,Weekly rosters
+2023,NA,3,Add,Cameron Dicker,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,3,Add,Chiefs,Free agent,Ethan Piazza,Weekly rosters
+2023,NA,3,Add,Gus Edwards,Free agent,David Loomis,Weekly rosters
+2023,NA,3,Add,Hunter Henry,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,3,Add,Jaguars,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,3,Add,Jake Moody,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,3,Add,Jaylen Warren,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,3,Add,Jerome Ford,Free agent,Nate Chieffo,Weekly rosters
+2023,NA,3,Add,Josh Reynolds,Free agent,Rob Miller,Weekly rosters
+2023,NA,3,Add,Kareem Hunt,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,3,Add,Kendrick Bourne,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,3,Add,Matt Breida,Free agent,David Loomis,Weekly rosters
+2023,NA,3,Add,Nico Collins,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,3,Add,Ravens,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,3,Add,Russell Wilson,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,3,Add,Sam LaPorta,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,3,Add,Zach Ertz,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,3,Add,Zack Moss,Free agent,Nate Chieffo,Weekly rosters
+2023,NA,3,Drop,Allen Lazard,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,3,Drop,Brandon McManus,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,3,Drop,DJ Chark Jr.,David Loomis,Free agent,Weekly rosters
+2023,NA,3,Drop,Darnell Mooney,David Loomis,Free agent,Weekly rosters
+2023,NA,3,Drop,David Njoku,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,3,Drop,Diontae Johnson,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,3,Drop,Giants,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,3,Drop,Graham Gano,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,3,Drop,Jason Myers,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,3,Drop,Kadarius Toney,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,3,Drop,Kyler Murray,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,3,Drop,Nick Chubb,Nate Chieffo,Free agent,Weekly rosters
+2023,NA,3,Drop,Quentin Johnston,Nate Chieffo,Free agent,Weekly rosters
+2023,NA,3,Drop,Samaje Perine,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,3,Drop,Treylon Burks,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,3,Drop,Tyler Higbee,David Loomis,Free agent,Weekly rosters
+2023,NA,3,Drop,Zach Charbonnet,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,3,Trade,Alexander Mattison,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2023,NA,3,Trade,Brian Robinson Jr.,Aidan Shamas,Ethan Piazza,Weekly rosters
+2023,NA,3,Trade,Calvin Ridley,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2023,NA,3,Trade,Dalvin Cook,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2023,NA,3,Trade,Ja'Marr Chase,Ethan Piazza,Aidan Shamas,Weekly rosters
+2023,NA,3,Trade,Jahan Dotson,Rob Miller,Anthony Perrotti,Weekly rosters
+2023,NA,3,Trade,Jahmyr Gibbs,Ethan Piazza,Aidan Shamas,Weekly rosters
+2023,NA,3,Trade,Josh Jacobs,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2023,NA,3,Trade,Puka Nacua,Aidan Shamas,Ethan Piazza,Weekly rosters
+2023,NA,3,Trade,Stefon Diggs,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2023,NA,3,Trade,Tony Pollard,Aidan Shamas,Ethan Piazza,Weekly rosters
+2023,NA,3,Trade,Tyler Allgeier,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2023,NA,4,Add,Adam Thielen,Free agent,Ethan Piazza,Weekly rosters
+2023,NA,4,Add,Bengals,Free agent,David Loomis,Weekly rosters
+2023,NA,4,Add,De'Von Achane,Free agent,Ethan Piazza,Weekly rosters
+2023,NA,4,Add,Ezekiel Elliott,Free agent,David Loomis,Weekly rosters
+2023,NA,4,Add,Jordan Love,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,4,Add,Joshua Palmer,Free agent,Adam Chasse,Weekly rosters
+2023,NA,4,Add,Roschon Johnson,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,4,Add,Saints,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,4,Add,Seahawks,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,4,Add,Tank Dell,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,4,Drop,Antonio Gibson,Rob Miller,Free agent,Weekly rosters
+2023,NA,4,Drop,Commanders,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,4,Drop,Dalvin Cook,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,4,Drop,Dolphins,David Loomis,Free agent,Weekly rosters
+2023,NA,4,Drop,Gus Edwards,David Loomis,Free agent,Weekly rosters
+2023,NA,4,Drop,Jaguars,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,4,Drop,Joshua Kelley,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,4,Drop,JuJu Smith-Schuster,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,4,Drop,Kareem Hunt,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,4,Drop,Mike Williams,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,4,Drop,Odell Beckham Jr.,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,4,Drop,Ravens,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,4,Trade,Alexander Mattison,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2023,NA,4,Trade,Bijan Robinson,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2023,NA,4,Trade,Christian Watson,Adam Chasse,Justin Acquarulo,Weekly rosters
+2023,NA,4,Trade,Garrett Wilson,Ethan Piazza,Justin Acquarulo,Weekly rosters
+2023,NA,4,Trade,Jahmyr Gibbs,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2023,NA,4,Trade,Javonte Williams,Justin Acquarulo,David Loomis,Weekly rosters
+2023,NA,4,Trade,Justin Jefferson,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2023,NA,4,Trade,Khalil Herbert,Anthony Perrotti,Adam Chasse,Weekly rosters
+2023,NA,4,Trade,Najee Harris,David Loomis,Justin Acquarulo,Weekly rosters
+2023,NA,4,Trade,Nico Collins,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2023,NA,4,Trade,Stefon Diggs,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2023,NA,4,Trade,Tutu Atwell,Justin Acquarulo,Ethan Piazza,Weekly rosters
+2023,NA,5,Add,Allen Lazard,Free agent,David Loomis,Weekly rosters
+2023,NA,5,Add,Ameer Abdullah,Free agent,Nate Chieffo,Weekly rosters
+2023,NA,5,Add,Commanders,Free agent,Ethan Piazza,Weekly rosters
+2023,NA,5,Add,Dolphins,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,5,Add,Harrison Butker,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,5,Add,Jake Ferguson,Free agent,Ethan Piazza,Weekly rosters
+2023,NA,5,Add,Jameson Williams,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,5,Add,Jayden Reed,Free agent,David Loomis,Weekly rosters
+2023,NA,5,Add,Jonnu Smith,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,5,Add,Joshua Dobbs,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,5,Add,Lions,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,5,Add,Matt Prater,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,5,Add,Ravens,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,5,Add,Romeo Doubs,Free agent,Adam Chasse,Weekly rosters
+2023,NA,5,Drop,Cameron Dicker,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,5,Drop,Chase Claypool,Dylan Dupre,Free agent,Weekly rosters
+2023,NA,5,Drop,Chiefs,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,5,Drop,Daniel Jones,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,5,Drop,Elijah Moore,David Loomis,Free agent,Weekly rosters
+2023,NA,5,Drop,Ezekiel Elliott,David Loomis,Free agent,Weekly rosters
+2023,NA,5,Drop,Falcons,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,5,Drop,Jake Moody,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,5,Drop,Jaxon Smith-Njigba,Nate Chieffo,Free agent,Weekly rosters
+2023,NA,5,Drop,Kendrick Bourne,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,5,Drop,Seahawks,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,5,Drop,Skyy Moore,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,5,Drop,Tyler Conklin,Adam Chasse,Free agent,Weekly rosters
+2023,NA,5,Trade,Alexander Mattison,Aidan Shamas,Dylan Sachs,Weekly rosters
+2023,NA,5,Trade,Chris Olave,Dylan Sachs,Aidan Shamas,Weekly rosters
+2023,NA,5,Trade,Christian McCaffrey,Dylan Dupre,David Loomis,Weekly rosters
+2023,NA,5,Trade,Christian Watson,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2023,NA,5,Trade,Dallas Goedert,Ethan Piazza,David Loomis,Weekly rosters
+2023,NA,5,Trade,Davante Adams,David Loomis,Justin Acquarulo,Weekly rosters
+2023,NA,5,Trade,Deebo Samuel,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2023,NA,5,Trade,Jahmyr Gibbs,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2023,NA,5,Trade,Jonathan Taylor,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2023,NA,5,Trade,Marquise Brown,Dylan Dupre,David Loomis,Weekly rosters
+2023,NA,5,Trade,Matt Breida,David Loomis,Aidan Shamas,Weekly rosters
+2023,NA,5,Trade,Miles Sanders,Dylan Sachs,Aidan Shamas,Weekly rosters
+2023,NA,5,Trade,Rhamondre Stevenson,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2023,NA,5,Trade,Saquon Barkley,Dylan Sachs,Aidan Shamas,Weekly rosters
+2023,NA,5,Trade,Stefon Diggs,Aidan Shamas,Dylan Sachs,Weekly rosters
+2023,NA,5,Trade,Tyler Allgeier,Aidan Shamas,Dylan Sachs,Weekly rosters
+2023,NA,6,Add,Brett Maher,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,6,Add,Chiefs,Free agent,David Loomis,Weekly rosters
+2023,NA,6,Add,Chuba Hubbard,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,6,Add,D'Onta Foreman,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,6,Add,Emari Demercado,Free agent,David Loomis,Weekly rosters
+2023,NA,6,Add,Falcons,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,6,Add,Gus Edwards,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,6,Add,Jaleel McLaughlin,Free agent,Nate Chieffo,Weekly rosters
+2023,NA,6,Add,Josh Downs,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,6,Add,Logan Thomas,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,6,Add,Matthew Stafford,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,6,Add,Tyjae Spears,Free agent,Nate Chieffo,Weekly rosters
+2023,NA,6,Add,Vikings,Free agent,Dylan Dupre,Weekly rosters
+2023,NA,6,Drop,Allen Lazard,David Loomis,Free agent,Weekly rosters
+2023,NA,6,Drop,Ameer Abdullah,Nate Chieffo,Free agent,Weekly rosters
+2023,NA,6,Drop,Bengals,David Loomis,Free agent,Weekly rosters
+2023,NA,6,Drop,Greg Dulcich,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,6,Drop,Jahan Dotson,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,6,Drop,Jameson Williams,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,6,Drop,Jaylen Warren,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,6,Drop,Joshua Dobbs,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,6,Drop,Kenneth Gainwell,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,6,Drop,Lions,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,6,Drop,Marquez Valdes-Scantling,Nate Chieffo,Free agent,Weekly rosters
+2023,NA,6,Drop,Matt Breida,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,6,Drop,Matt Prater,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,6,Drop,Steelers,Dylan Dupre,Free agent,Weekly rosters
+2023,NA,6,Trade,Aaron Jones,Nate Chieffo,Aidan Shamas,Weekly rosters
+2023,NA,6,Trade,Anthony Richardson,Nate Chieffo,Aidan Shamas,Weekly rosters
+2023,NA,6,Trade,Chris Godwin,Anthony Perrotti,Adam Chasse,Weekly rosters
+2023,NA,6,Trade,Drake London,Adam Chasse,Nate Chieffo,Weekly rosters
+2023,NA,6,Trade,Isiah Pacheco,Nate Chieffo,Anthony Perrotti,Weekly rosters
+2023,NA,6,Trade,Justin Jefferson,Anthony Perrotti,Nate Chieffo,Weekly rosters
+2023,NA,6,Trade,Kenneth Walker III,Aidan Shamas,Nate Chieffo,Weekly rosters
+2023,NA,6,Trade,Kirk Cousins,Adam Chasse,Nate Chieffo,Weekly rosters
+2023,NA,6,Trade,Lamar Jackson,Nate Chieffo,Aidan Shamas,Weekly rosters
+2023,NA,6,Trade,Mike Evans,Nate Chieffo,Anthony Perrotti,Weekly rosters
+2023,NA,6,Trade,Russell Wilson,Aidan Shamas,Adam Chasse,Weekly rosters
+2023,NA,6,Trade,Zack Moss,Nate Chieffo,Aidan Shamas,Weekly rosters
+2023,NA,7,Add,Baker Mayfield,Free agent,Dylan Dupre,Weekly rosters
+2023,NA,7,Add,Buccaneers,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,7,Add,Curtis Samuel,Free agent,David Loomis,Weekly rosters
+2023,NA,7,Add,Diontae Johnson,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,7,Add,Giants,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,7,Add,Jake Moody,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,7,Add,Jason Myers,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,7,Add,Jason Sanders,Free agent,Nate Chieffo,Weekly rosters
+2023,NA,7,Add,Jaylen Warren,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,7,Add,Kareem Hunt,Free agent,David Loomis,Weekly rosters
+2023,NA,7,Add,Kyler Murray,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,7,Add,Luke Musgrave,Free agent,Ethan Piazza,Weekly rosters
+2023,NA,7,Add,Rams,Free agent,David Loomis,Weekly rosters
+2023,NA,7,Add,Zach Evans,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,7,Drop,Chiefs,David Loomis,Free agent,Weekly rosters
+2023,NA,7,Drop,Dolphins,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,7,Drop,Emari Demercado,David Loomis,Free agent,Weekly rosters
+2023,NA,7,Drop,Falcons,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,7,Drop,Hunter Henry,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,7,Drop,Jayden Reed,David Loomis,Free agent,Weekly rosters
+2023,NA,7,Drop,Jerick McKinnon,David Loomis,Free agent,Weekly rosters
+2023,NA,7,Drop,Matthew Stafford,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,7,Drop,Michael Gallup,Dylan Dupre,Free agent,Weekly rosters
+2023,NA,7,Drop,Pat Freiermuth,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,7,Drop,Roschon Johnson,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,7,Drop,Saints,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,7,Drop,Zach Ertz,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,7,Trade,Aaron Jones,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2023,NA,7,Trade,Bijan Robinson,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2023,NA,7,Trade,Chris Olave,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2023,NA,7,Trade,Christian Kirk,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2023,NA,7,Trade,D'Onta Foreman,Anthony Perrotti,David Loomis,Weekly rosters
+2023,NA,7,Trade,Davante Adams,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2023,NA,7,Trade,David Montgomery,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2023,NA,7,Trade,Garrett Wilson,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2023,NA,7,Trade,Jaleel McLaughlin,Nate Chieffo,Aidan Shamas,Weekly rosters
+2023,NA,7,Trade,Mike Evans,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2023,NA,7,Trade,Zack Moss,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2023,NA,8,Add,C.J. Stroud,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,8,Add,Chiefs,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,8,Add,Dalton Kincaid,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,8,Add,Darrell Henderson Jr.,Free agent,Adam Chasse,Weekly rosters
+2023,NA,8,Add,David Njoku,Free agent,Nate Chieffo,Weekly rosters
+2023,NA,8,Add,Derek Carr,Free agent,David Loomis,Weekly rosters
+2023,NA,8,Add,Dolphins,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,8,Add,Emari Demercado,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,8,Add,Falcons,Free agent,David Loomis,Weekly rosters
+2023,NA,8,Add,Jaguars,Free agent,Ethan Piazza,Weekly rosters
+2023,NA,8,Add,Jets,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,8,Add,Ka'imi Fairbairn,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,8,Add,Rashee Rice,Free agent,Dylan Dupre,Weekly rosters
+2023,NA,8,Add,Royce Freeman,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,8,Add,Seahawks,Free agent,Adam Chasse,Weekly rosters
+2023,NA,8,Add,Zach Charbonnet,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,8,Drop,Brett Maher,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,8,Drop,Buccaneers,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,8,Drop,Commanders,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,8,Drop,Geno Smith,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,8,Drop,Jake Moody,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,8,Drop,Jaleel McLaughlin,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,8,Drop,Jamaal Williams,Adam Chasse,Free agent,Weekly rosters
+2023,NA,8,Drop,Jonnu Smith,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,8,Drop,Jordan Love,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,8,Drop,Logan Thomas,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,8,Drop,Patriots,Adam Chasse,Free agent,Weekly rosters
+2023,NA,8,Drop,Rams,David Loomis,Free agent,Weekly rosters
+2023,NA,8,Drop,Rondale Moore,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,8,Drop,Russell Wilson,Adam Chasse,Free agent,Weekly rosters
+2023,NA,8,Drop,Tank Dell,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,8,Drop,Trevor Lawrence,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,8,Trade,Chris Olave,Justin Acquarulo,Dylan Sachs,Weekly rosters
+2023,NA,8,Trade,Christian Kirk,Anthony Perrotti,David Loomis,Weekly rosters
+2023,NA,8,Trade,Christian Watson,Dylan Dupre,Justin Acquarulo,Weekly rosters
+2023,NA,8,Trade,Curtis Samuel,David Loomis,Anthony Perrotti,Weekly rosters
+2023,NA,8,Trade,DK Metcalf,Dylan Dupre,Dylan Sachs,Weekly rosters
+2023,NA,8,Trade,Derrick Henry,Dylan Sachs,Justin Acquarulo,Weekly rosters
+2023,NA,8,Trade,Isiah Pacheco,Anthony Perrotti,David Loomis,Weekly rosters
+2023,NA,8,Trade,Javonte Williams,David Loomis,Anthony Perrotti,Weekly rosters
+2023,NA,8,Trade,Jonathan Taylor,Dylan Dupre,Dylan Sachs,Weekly rosters
+2023,NA,8,Trade,Josh Allen,Dylan Sachs,Aidan Shamas,Weekly rosters
+2023,NA,8,Trade,Josh Jacobs,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2023,NA,8,Trade,Keenan Allen,David Loomis,Anthony Perrotti,Weekly rosters
+2023,NA,8,Trade,Lamar Jackson,Aidan Shamas,Dylan Sachs,Weekly rosters
+2023,NA,8,Trade,Michael Pittman Jr.,Dylan Sachs,Dylan Dupre,Weekly rosters
+2023,NA,8,Trade,Michael Thomas,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2023,NA,8,Trade,Stefon Diggs,Dylan Sachs,Justin Acquarulo,Weekly rosters
+2023,NA,8,Trade,T.J. Hockenson,Justin Acquarulo,Dylan Sachs,Weekly rosters
+2023,NA,9,Add,Cameron Dicker,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,9,Add,Jahan Dotson,Free agent,Adam Chasse,Weekly rosters
+2023,NA,9,Add,Leonard Fournette,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,9,Add,Logan Thomas,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,9,Add,Patriots,Free agent,Adam Chasse,Weekly rosters
+2023,NA,9,Add,Raiders,Free agent,Ethan Piazza,Weekly rosters
+2023,NA,9,Add,Saints,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,9,Add,Sam Howell,Free agent,David Loomis,Weekly rosters
+2023,NA,9,Add,Steelers,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,9,Add,Tank Dell,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,9,Add,Taysom Hill,Free agent,Rob Miller,Weekly rosters
+2023,NA,9,Add,Titans,Free agent,Nate Chieffo,Weekly rosters
+2023,NA,9,Add,Will Levis,Free agent,Adam Chasse,Weekly rosters
+2023,NA,9,Drop,Curtis Samuel,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,9,Drop,Derek Carr,David Loomis,Free agent,Weekly rosters
+2023,NA,9,Drop,Dolphins,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,9,Drop,Jason Sanders,Nate Chieffo,Free agent,Weekly rosters
+2023,NA,9,Drop,Jaylen Warren,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,9,Drop,Josh Reynolds,Rob Miller,Free agent,Weekly rosters
+2023,NA,9,Drop,Ka'imi Fairbairn,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,9,Drop,Kirk Cousins,Nate Chieffo,Free agent,Weekly rosters
+2023,NA,9,Drop,Luke Musgrave,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,9,Drop,Miles Sanders,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,9,Drop,Royce Freeman,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,9,Drop,Seahawks,Adam Chasse,Free agent,Weekly rosters
+2023,NA,9,Drop,Tyjae Spears,Nate Chieffo,Free agent,Weekly rosters
+2023,NA,9,Drop,Zach Charbonnet,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,9,Drop,Zach Evans,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,9,Drop,Zay Jones,Adam Chasse,Free agent,Weekly rosters
+2023,NA,9,Trade,Aaron Jones,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2023,NA,9,Trade,C.J. Stroud,Anthony Perrotti,Nate Chieffo,Weekly rosters
+2023,NA,9,Trade,Calvin Ridley,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2023,NA,9,Trade,Chris Godwin,Adam Chasse,Anthony Perrotti,Weekly rosters
+2023,NA,9,Trade,Christian Watson,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2023,NA,9,Trade,Cooper Kupp,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2023,NA,9,Trade,DJ Moore,Anthony Perrotti,Nate Chieffo,Weekly rosters
+2023,NA,9,Trade,David Montgomery,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2023,NA,9,Trade,DeAndre Hopkins,Anthony Perrotti,Nate Chieffo,Weekly rosters
+2023,NA,9,Trade,Deshaun Watson,David Loomis,Anthony Perrotti,Weekly rosters
+2023,NA,9,Trade,Gus Edwards,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2023,NA,9,Trade,Jake Elliott,Anthony Perrotti,Adam Chasse,Weekly rosters
+2023,NA,9,Trade,Javonte Williams,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2023,NA,9,Trade,Jerry Jeudy,Nate Chieffo,Anthony Perrotti,Weekly rosters
+2023,NA,9,Trade,Joshua Palmer,Adam Chasse,David Loomis,Weekly rosters
+2023,NA,9,Trade,Justin Fields,Dylan Dupre,Anthony Perrotti,Weekly rosters
+2023,NA,9,Trade,Keenan Allen,Anthony Perrotti,Nate Chieffo,Weekly rosters
+2023,NA,9,Trade,Kyren Williams,Anthony Perrotti,Nate Chieffo,Weekly rosters
+2023,NA,9,Trade,Nico Collins,Anthony Perrotti,Adam Chasse,Weekly rosters
+2023,NA,9,Trade,Tyreek Hill,Nate Chieffo,Justin Acquarulo,Weekly rosters
+2023,NA,9,Trade,Younghoe Koo,Adam Chasse,Anthony Perrotti,Weekly rosters
+2023,NA,10,Add,Bears,Free agent,David Loomis,Weekly rosters
+2023,NA,10,Add,Brandon McManus,Free agent,Adam Chasse,Weekly rosters
+2023,NA,10,Add,Colts,Free agent,Rob Miller,Weekly rosters
+2023,NA,10,Add,Curtis Samuel,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,10,Add,DeMario Douglas,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,10,Add,Devin Singletary,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,10,Add,Irv Smith Jr.,Free agent,Adam Chasse,Weekly rosters
+2023,NA,10,Add,Jaxon Smith-Njigba,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,10,Add,Jaylen Warren,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,10,Add,Latavius Murray,Free agent,Dylan Dupre,Weekly rosters
+2023,NA,10,Add,Nick Folk,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,10,Add,Noah Brown,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,10,Add,Robert Woods,Free agent,Adam Chasse,Weekly rosters
+2023,NA,10,Add,Russell Wilson,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,10,Add,Seahawks,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,10,Add,Trevor Lawrence,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,10,Add,Trey McBride,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,10,Drop,Brandin Cooks,Adam Chasse,Free agent,Weekly rosters
+2023,NA,10,Drop,Browns,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,10,Drop,Cam Akers,Dylan Dupre,Free agent,Weekly rosters
+2023,NA,10,Drop,Deshaun Watson,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,10,Drop,Eagles,Rob Miller,Free agent,Weekly rosters
+2023,NA,10,Drop,Falcons,David Loomis,Free agent,Weekly rosters
+2023,NA,10,Drop,Giants,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,10,Drop,Jason Myers,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,10,Drop,Jeff Wilson Jr.,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,10,Drop,Leonard Fournette,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,10,Drop,Nico Collins,Adam Chasse,Free agent,Weekly rosters
+2023,NA,10,Drop,Patriots,Adam Chasse,Free agent,Weekly rosters
+2023,NA,10,Drop,Rashee Rice,Dylan Dupre,Free agent,Weekly rosters
+2023,NA,10,Trade,Bijan Robinson,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2023,NA,10,Trade,Bills,Aidan Shamas,Adam Chasse,Weekly rosters
+2023,NA,10,Trade,Emari Demercado,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2023,NA,10,Trade,Josh Jacobs,Dylan Dupre,Justin Acquarulo,Weekly rosters
+2023,NA,11,Add,Antonio Gibson,Free agent,Dylan Dupre,Weekly rosters
+2023,NA,11,Add,Browns,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,11,Add,Commanders,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,11,Add,Dustin Hopkins,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,11,Add,Eagles,Free agent,Rob Miller,Weekly rosters
+2023,NA,11,Add,Giants,Free agent,David Loomis,Weekly rosters
+2023,NA,11,Add,Joshua Dobbs,Free agent,Adam Chasse,Weekly rosters
+2023,NA,11,Add,Nate Adkins,Free agent,Adam Chasse,Weekly rosters
+2023,NA,11,Add,Nico Collins,Free agent,Adam Chasse,Weekly rosters
+2023,NA,11,Add,Rashee Rice,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,11,Add,Rashid Shaheed,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,11,Add,Riley Patterson,Free agent,David Loomis,Weekly rosters
+2023,NA,11,Add,Ty Chandler,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,11,Add,Tyjae Spears,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,11,Drop,Bears,David Loomis,Free agent,Weekly rosters
+2023,NA,11,Drop,Brandon McManus,Adam Chasse,Free agent,Weekly rosters
+2023,NA,11,Drop,Colts,Rob Miller,Free agent,Weekly rosters
+2023,NA,11,Drop,D'Onta Foreman,David Loomis,Free agent,Weekly rosters
+2023,NA,11,Drop,Emari Demercado,Dylan Dupre,Free agent,Weekly rosters
+2023,NA,11,Drop,Irv Smith Jr.,Adam Chasse,Free agent,Weekly rosters
+2023,NA,11,Drop,Joshua Palmer,David Loomis,Free agent,Weekly rosters
+2023,NA,11,Drop,Nick Folk,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,11,Drop,Raiders,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,11,Drop,Robert Woods,Adam Chasse,Free agent,Weekly rosters
+2023,NA,11,Drop,Saints,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,11,Drop,Seahawks,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,11,Drop,Will Levis,Adam Chasse,Free agent,Weekly rosters
+2023,NA,11,Drop,Younghoe Koo,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,11,Drop,Zack Moss,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,11,Trade,Aaron Jones,Aidan Shamas,Ethan Piazza,Weekly rosters
+2023,NA,11,Trade,Gus Edwards,Anthony Perrotti,Dylan Sachs,Weekly rosters
+2023,NA,11,Trade,Jaxon Smith-Njigba,Anthony Perrotti,Adam Chasse,Weekly rosters
+2023,NA,11,Trade,Logan Thomas,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2023,NA,11,Trade,Mike Evans,Aidan Shamas,Ethan Piazza,Weekly rosters
+2023,NA,11,Trade,Travis Etienne Jr.,Ethan Piazza,Aidan Shamas,Weekly rosters
+2023,NA,12,Add,Dolphins,Free agent,Ethan Piazza,Weekly rosters
+2023,NA,12,Add,Patriots,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,12,Add,Zach Charbonnet,Free agent,Adam Chasse,Weekly rosters
+2023,NA,12,Drop,Commanders,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,12,Drop,Darrell Henderson Jr.,Adam Chasse,Free agent,Weekly rosters
+2023,NA,12,Drop,Jaguars,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,12,Drop,Joe Burrow,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,12,Drop,Nate Adkins,Adam Chasse,Free agent,Weekly rosters
+2023,NA,12,Trade,Davante Adams,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2023,NA,12,Trade,Javonte Williams,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2023,NA,12,Trade,Logan Thomas,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2023,NA,12,Trade,Saquon Barkley,Aidan Shamas,Justin Acquarulo,Weekly rosters
+2023,NA,12,Trade,Stefon Diggs,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2023,NA,12,Trade,Trey McBride,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2023,NA,13,Add,Brandin Cooks,Free agent,David Loomis,Weekly rosters
+2023,NA,13,Add,Buccaneers,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,13,Add,Chargers,Free agent,Adam Chasse,Weekly rosters
+2023,NA,13,Add,Falcons,Free agent,Dylan Dupre,Weekly rosters
+2023,NA,13,Add,Graham Gano,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,13,Add,Jake Moody,Free agent,Ethan Piazza,Weekly rosters
+2023,NA,13,Add,Jason Sanders,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,13,Add,Jayden Reed,Free agent,Adam Chasse,Weekly rosters
+2023,NA,13,Add,Matt Breida,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,13,Add,Nick Folk,Free agent,Dylan Dupre,Weekly rosters
+2023,NA,13,Add,Parris Campbell,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,13,Add,Pat Freiermuth,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,13,Add,Raiders,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,13,Add,Tommy DeVito,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,13,Add,Wan'Dale Robinson,Free agent,Dylan Sachs,Weekly rosters
+2023,NA,13,Add,Zack Moss,Free agent,David Loomis,Weekly rosters
+2023,NA,13,Drop,Cole Kmet,Dylan Dupre,Free agent,Weekly rosters
+2023,NA,13,Drop,Damien Harris,Dylan Dupre,Free agent,Weekly rosters
+2023,NA,13,Drop,Dustin Hopkins,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,13,Drop,Giants,David Loomis,Free agent,Weekly rosters
+2023,NA,13,Drop,Jets,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,13,Drop,Joshua Dobbs,Adam Chasse,Free agent,Weekly rosters
+2023,NA,13,Drop,Justice Hill,Rob Miller,Free agent,Weekly rosters
+2023,NA,13,Drop,Kareem Hunt,David Loomis,Free agent,Weekly rosters
+2023,NA,13,Drop,Khalil Herbert,Adam Chasse,Free agent,Weekly rosters
+2023,NA,13,Drop,Logan Thomas,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,13,Drop,Patriots,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,13,Drop,Ravens,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,13,Drop,Riley Patterson,David Loomis,Free agent,Weekly rosters
+2023,NA,13,Drop,Tutu Atwell,Ethan Piazza,Free agent,Weekly rosters
+2023,NA,13,Drop,Ty Chandler,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,13,Drop,Tyler Allgeier,Dylan Sachs,Free agent,Weekly rosters
+2023,NA,13,Drop,Vikings,Dylan Dupre,Free agent,Weekly rosters
+2023,NA,13,Trade,Browns,Anthony Perrotti,David Loomis,Weekly rosters
+2023,NA,13,Trade,Harrison Butker,Dylan Sachs,Rob Miller,Weekly rosters
+2023,NA,14,Add,Clyde Edwards-Helaire,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,14,Add,Dustin Hopkins,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,14,Add,Ezekiel Elliott,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,14,Add,Isaiah Likely,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,14,Add,Jerick McKinnon,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,14,Add,Keaton Mitchell,Free agent,Dylan Dupre,Weekly rosters
+2023,NA,14,Add,Packers,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,14,Add,Ravens,Free agent,Anthony Perrotti,Weekly rosters
+2023,NA,14,Add,Saints,Free agent,Adam Chasse,Weekly rosters
+2023,NA,14,Add,Texans,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,14,Drop,Buccaneers,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,14,Drop,Chargers,Adam Chasse,Free agent,Weekly rosters
+2023,NA,14,Drop,Cowboys,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,14,Drop,DeMario Douglas,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,14,Drop,Jason Sanders,Anthony Perrotti,Free agent,Weekly rosters
+2023,NA,14,Drop,Mark Andrews,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,14,Drop,Noah Brown,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,15,Add,Jason Myers,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,15,Add,Jordan Love,Free agent,Rob Miller,Weekly rosters
+2023,NA,15,Add,Kyler Murray,Free agent,Nate Chieffo,Weekly rosters
+2023,NA,15,Add,Lucas Havrisik,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,15,Add,Matthew Stafford,Free agent,Rob Miller,Weekly rosters
+2023,NA,15,Add,Noah Brown,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,15,Add,Odell Beckham Jr.,Free agent,David Loomis,Weekly rosters
+2023,NA,15,Add,Rams,Free agent,Justin Acquarulo,Weekly rosters
+2023,NA,15,Add,Tyler Lockett,Free agent,David Loomis,Weekly rosters
+2023,NA,15,Drop,Cameron Dicker,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,15,Drop,Christian Kirk,David Loomis,Free agent,Weekly rosters
+2023,NA,15,Drop,Jerick McKinnon,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,15,Drop,Justin Herbert,Rob Miller,Free agent,Weekly rosters
+2023,NA,15,Drop,Kyler Murray,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,15,Drop,Packers,Justin Acquarulo,Free agent,Weekly rosters
+2023,NA,15,Drop,Taysom Hill,Rob Miller,Free agent,Weekly rosters
+2023,NA,15,Drop,Titans,Nate Chieffo,Free agent,Weekly rosters
+2023,NA,16,Add,Broncos,Free agent,David Loomis,Weekly rosters
+2023,NA,16,Drop,Browns,David Loomis,Free agent,Weekly rosters
+2023,NA,16,Drop,Marquise Brown,David Loomis,Free agent,Weekly rosters
+2023,NA,17,Add,Antonio Brown,Free agent,Adam Chasse,Weekly rosters
+2023,NA,17,Add,Browns,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,17,Add,Colts,Free agent,David Loomis,Weekly rosters
+2023,NA,17,Add,Ty Chandler,Free agent,David Loomis,Weekly rosters
+2023,NA,17,Add,Zamir White,Free agent,Aidan Shamas,Weekly rosters
+2023,NA,17,Drop,Broncos,David Loomis,Free agent,Weekly rosters
+2023,NA,17,Drop,Isaiah Likely,Aidan Shamas,Free agent,Weekly rosters
+2023,NA,17,Drop,Jets,Adam Chasse,Free agent,Weekly rosters
+2023,NA,17,Drop,Sam Howell,David Loomis,Free agent,Weekly rosters
+2023,NA,17,Drop,Steelers,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,2,Add,Allen Lazard,Free agent,Adam Chasse,Weekly rosters
+2024,NA,2,Add,Braelon Allen,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,2,Add,Bucky Irving,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,2,Add,Chargers,Free agent,David Loomis,Weekly rosters
+2024,NA,2,Add,Colby Parkinson,Free agent,Mike Bonfiglio,Weekly rosters
+2024,NA,2,Add,Geno Smith,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,2,Add,Greg Dortch,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,2,Add,Hayden Hurst,Free agent,Ethan Piazza,Weekly rosters
+2024,NA,2,Add,Isaiah Likely,Free agent,Dylan Sachs,Weekly rosters
+2024,NA,2,Add,Jaguars,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,2,Add,Jets,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,2,Add,Joshua Karty,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,2,Add,Justin Fields,Free agent,Ethan Piazza,Weekly rosters
+2024,NA,2,Add,Juwan Johnson,Free agent,Adam Chasse,Weekly rosters
+2024,NA,2,Add,Matthew Stafford,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,2,Add,Ravens,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,2,Add,Wan'Dale Robinson,Free agent,Adam Chasse,Weekly rosters
+2024,NA,2,Drop,Adonai Mitchell,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,2,Drop,Baker Mayfield,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,2,Drop,Bengals,David Loomis,Free agent,Weekly rosters
+2024,NA,2,Drop,Bills,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,2,Drop,Bo Nix,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,2,Drop,Daniel Bellinger,Adam Chasse,Free agent,Weekly rosters
+2024,NA,2,Drop,Deshaun Watson,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,2,Drop,Dolphins,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,2,Drop,Gus Edwards,David Loomis,Free agent,Weekly rosters
+2024,NA,2,Drop,Hollywood Brown,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,2,Drop,Jahan Dotson,Adam Chasse,Free agent,Weekly rosters
+2024,NA,2,Drop,Jaleel McLaughlin,Nate Chieffo,Free agent,Weekly rosters
+2024,NA,2,Drop,Jalen Tolbert,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,2,Drop,Kendre Miller,Dylan Sachs,Free agent,Weekly rosters
+2024,NA,2,Drop,Kendrick Bourne,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,2,Drop,Marvin Mims Jr.,Mike Bonfiglio,Free agent,Weekly rosters
+2024,NA,2,Drop,Seahawks,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,2,Drop,Tyler Bass,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,2,Trade,Amari Cooper,Aidan Shamas,David Loomis,Weekly rosters
+2024,NA,2,Trade,Courtland Sutton,David Loomis,Aidan Shamas,Weekly rosters
+2024,NA,2,Trade,Jordan Addison,Adam Chasse,David Loomis,Weekly rosters
+2024,NA,3,Add,Alec Pierce,Free agent,David Loomis,Weekly rosters
+2024,NA,3,Add,Alexander Mattison,Free agent,David Loomis,Weekly rosters
+2024,NA,3,Add,Baker Mayfield,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,3,Add,Blake Grupe,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,3,Add,Brenton Strange,Free agent,Dylan Dupre,Weekly rosters
+2024,NA,3,Add,Buccaneers,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,3,Add,Cam Akers,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,3,Add,Carson Steele,Free agent,Ethan Piazza,Weekly rosters
+2024,NA,3,Add,D'Onta Foreman,Free agent,David Loomis,Weekly rosters
+2024,NA,3,Add,Derek Carr,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,3,Add,Mike Gesicki,Free agent,Rob Miller,Weekly rosters
+2024,NA,3,Add,Samaje Perine,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,3,Add,Seahawks,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,3,Add,Texans,Free agent,Adam Chasse,Weekly rosters
+2024,NA,3,Add,Tyler Johnson,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,3,Drop,Cole Kmet,Rob Miller,Free agent,Weekly rosters
+2024,NA,3,Drop,Dalvin Cook,David Loomis,Free agent,Weekly rosters
+2024,NA,3,Drop,Evan Engram,Dylan Dupre,Free agent,Weekly rosters
+2024,NA,3,Drop,Falcons,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,3,Drop,Jaguars,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,3,Drop,Jordan Love,Nate Chieffo,Free agent,Weekly rosters
+2024,NA,3,Drop,Joshua Karty,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,3,Drop,Joshua Palmer,David Loomis,Free agent,Weekly rosters
+2024,NA,3,Drop,Justin Herbert,David Loomis,Free agent,Weekly rosters
+2024,NA,3,Drop,Luke McCaffrey,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,3,Drop,Matthew Stafford,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,3,Drop,Ty Chandler,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,3,Drop,Wan'Dale Robinson,Adam Chasse,Free agent,Weekly rosters
+2024,NA,3,Trade,Davante Adams,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2024,NA,3,Trade,Ezekiel Elliott,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2024,NA,3,Trade,Jaylen Waddle,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2024,NA,3,Trade,Josh Jacobs,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2024,NA,3,Trade,Kyren Williams,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2024,NA,4,Add,Andrei Iosivas,Free agent,Adam Chasse,Weekly rosters
+2024,NA,4,Add,Austin Seibert,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,4,Add,Cole Kmet,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,4,Add,Daniel Jones,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,4,Add,Dolphins,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,4,Add,Eagles,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,4,Add,Emanuel Wilson,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,4,Add,Evan Engram,Free agent,David Loomis,Weekly rosters
+2024,NA,4,Add,Hunter Henry,Free agent,Mike Bonfiglio,Weekly rosters
+2024,NA,4,Add,Jauan Jennings,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,4,Add,Jordan Love,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,4,Add,Josh Downs,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,4,Add,Kareem Hunt,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,4,Add,Matt Prater,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,4,Add,Noah Fant,Free agent,Dylan Dupre,Weekly rosters
+2024,NA,4,Add,Raiders,Free agent,David Loomis,Weekly rosters
+2024,NA,4,Add,Sam Darnold,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,4,Add,Zach Ertz,Free agent,Adam Chasse,Weekly rosters
+2024,NA,4,Drop,Alec Pierce,David Loomis,Free agent,Weekly rosters
+2024,NA,4,Drop,Blake Grupe,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,4,Drop,Brenton Strange,Dylan Dupre,Free agent,Weekly rosters
+2024,NA,4,Drop,Buccaneers,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,4,Drop,Chargers,David Loomis,Free agent,Weekly rosters
+2024,NA,4,Drop,Colby Parkinson,Mike Bonfiglio,Free agent,Weekly rosters
+2024,NA,4,Drop,Cowboys,Adam Chasse,Free agent,Weekly rosters
+2024,NA,4,Drop,D'Onta Foreman,David Loomis,Free agent,Weekly rosters
+2024,NA,4,Drop,Dalton Schultz,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,4,Drop,Derek Carr,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,4,Drop,Ezekiel Elliott,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,4,Drop,Greg Dortch,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,4,Drop,Ja'Lynn Polk,Adam Chasse,Free agent,Weekly rosters
+2024,NA,4,Drop,Juwan Johnson,Adam Chasse,Free agent,Weekly rosters
+2024,NA,4,Drop,Samaje Perine,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,4,Drop,Seahawks,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,4,Drop,Trevor Lawrence,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,4,Drop,Younghoe Koo,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,4,Trade,Anthony Richardson,Aidan Strebel,Anthony Perrotti,Weekly rosters
+2024,NA,4,Trade,Braelon Allen,Anthony Perrotti,Adam Chasse,Weekly rosters
+2024,NA,4,Trade,Dak Prescott,Anthony Perrotti,Aidan Strebel,Weekly rosters
+2024,NA,4,Trade,Jaylen Waddle,Anthony Perrotti,Adam Chasse,Weekly rosters
+2024,NA,4,Trade,Keenan Allen,Adam Chasse,Anthony Perrotti,Weekly rosters
+2024,NA,4,Trade,Ladd McConkey,Anthony Perrotti,David Loomis,Weekly rosters
+2024,NA,5,Add,Andy Dalton,Free agent,Adam Chasse,Weekly rosters
+2024,NA,5,Add,Brayden Narveson,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,5,Add,Broncos,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,5,Add,Chiefs,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,5,Add,Chris Boswell,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,5,Add,Colby Parkinson,Free agent,David Loomis,Weekly rosters
+2024,NA,5,Add,Commanders,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,5,Add,Jalen Brooks,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,5,Add,Jordan Whittington,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,5,Add,Justice Hill,Free agent,Mike Bonfiglio,Weekly rosters
+2024,NA,5,Add,Matt Gay,Free agent,Dylan Sachs,Weekly rosters
+2024,NA,5,Add,Packers,Free agent,Rob Miller,Weekly rosters
+2024,NA,5,Add,Patriots,Free agent,Adam Chasse,Weekly rosters
+2024,NA,5,Add,Seahawks,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,5,Add,Trey Sermon,Free agent,David Loomis,Weekly rosters
+2024,NA,5,Add,Tucker Kraft,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,5,Add,Tutu Atwell,Free agent,Adam Chasse,Weekly rosters
+2024,NA,5,Add,Wan'Dale Robinson,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,5,Drop,Aaron Rodgers,Adam Chasse,Free agent,Weekly rosters
+2024,NA,5,Drop,Bears,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,5,Drop,Demarcus Robinson,David Loomis,Free agent,Weekly rosters
+2024,NA,5,Drop,Eagles,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,5,Drop,Emanuel Wilson,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,5,Drop,Evan Engram,David Loomis,Free agent,Weekly rosters
+2024,NA,5,Drop,Gabe Davis,Adam Chasse,Free agent,Weekly rosters
+2024,NA,5,Drop,Hayden Hurst,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,5,Drop,Jets,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,5,Drop,Lions,Dylan Dupre,Free agent,Weekly rosters
+2024,NA,5,Drop,MarShawn Lloyd,Dylan Sachs,Free agent,Weekly rosters
+2024,NA,5,Drop,Matt Prater,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,5,Drop,Michael Wilson,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,5,Drop,Saints,Rob Miller,Free agent,Weekly rosters
+2024,NA,5,Drop,Texans,Adam Chasse,Free agent,Weekly rosters
+2024,NA,5,Drop,Tyler Johnson,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,5,Trade,Austin Seibert,Anthony Perrotti,Ethan Piazza,Weekly rosters
+2024,NA,5,Trade,Cam Akers,Justin Acquarulo,Ethan Piazza,Weekly rosters
+2024,NA,5,Trade,Dolphins,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2024,NA,6,Add,Aaron Rodgers,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,6,Add,Bills,Free agent,David Loomis,Weekly rosters
+2024,NA,6,Add,Buccaneers,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,6,Add,Cade Otton,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,6,Add,Chargers,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,6,Add,Chase McLaughlin,Free agent,Adam Chasse,Weekly rosters
+2024,NA,6,Add,Colts,Free agent,Mike Bonfiglio,Weekly rosters
+2024,NA,6,Add,Eagles,Free agent,Dylan Dupre,Weekly rosters
+2024,NA,6,Add,Evan Engram,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,6,Add,Jaleel McLaughlin,Free agent,Ethan Piazza,Weekly rosters
+2024,NA,6,Add,Jalen Tolbert,Free agent,David Loomis,Weekly rosters
+2024,NA,6,Add,Ray-Ray McCloud III,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,6,Add,Roschon Johnson,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,6,Add,Tank Bigsby,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,6,Add,Texans,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,6,Add,Ty Chandler,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,6,Add,Tyrone Tracy Jr.,Free agent,Ethan Piazza,Weekly rosters
+2024,NA,6,Add,Younghoe Koo,Free agent,Rob Miller,Weekly rosters
+2024,NA,6,Drop,Adam Thielen,Nate Chieffo,Free agent,Weekly rosters
+2024,NA,6,Drop,Andy Dalton,Adam Chasse,Free agent,Weekly rosters
+2024,NA,6,Drop,Cam Akers,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,6,Drop,Carson Steele,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,6,Drop,Chiefs,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,6,Drop,Christian Watson,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,6,Drop,Colby Parkinson,David Loomis,Free agent,Weekly rosters
+2024,NA,6,Drop,Cole Kmet,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,6,Drop,Commanders,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,6,Drop,Daniel Jones,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,6,Drop,Dolphins,Dylan Dupre,Free agent,Weekly rosters
+2024,NA,6,Drop,Harrison Butker,Rob Miller,Free agent,Weekly rosters
+2024,NA,6,Drop,Jalen Brooks,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,6,Drop,Jordan Whittington,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,6,Drop,Raiders,David Loomis,Free agent,Weekly rosters
+2024,NA,6,Drop,Ravens,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,6,Drop,Seahawks,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,6,Drop,Vikings,Mike Bonfiglio,Free agent,Weekly rosters
+2024,NA,6,Trade,Breece Hall,Anthony Perrotti,David Loomis,Weekly rosters
+2024,NA,6,Trade,Chuba Hubbard,Anthony Perrotti,David Loomis,Weekly rosters
+2024,NA,6,Trade,Garrett Wilson,David Loomis,Anthony Perrotti,Weekly rosters
+2024,NA,6,Trade,Jahmyr Gibbs,David Loomis,Anthony Perrotti,Weekly rosters
+2024,NA,6,Trade,Jerome Ford,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2024,NA,6,Trade,Jordan Love,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2024,NA,6,Trade,Kareem Hunt,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2024,NA,6,Trade,Mike Evans,Anthony Perrotti,David Loomis,Weekly rosters
+2024,NA,6,Trade,Najee Harris,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2024,NA,6,Trade,Trey Sermon,David Loomis,Aidan Shamas,Weekly rosters
+2024,NA,7,Add,Bengals,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,7,Add,Bo Nix,Free agent,Dylan Dupre,Weekly rosters
+2024,NA,7,Add,D'Ernest Johnson,Free agent,David Loomis,Weekly rosters
+2024,NA,7,Add,Dalton Schultz,Free agent,Ethan Piazza,Weekly rosters
+2024,NA,7,Add,DeMario Douglas,Free agent,David Loomis,Weekly rosters
+2024,NA,7,Add,Drake Maye,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,7,Add,Jets,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,7,Add,JuJu Smith-Schuster,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,7,Add,Rams,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,7,Add,Tre Tucker,Free agent,David Loomis,Weekly rosters
+2024,NA,7,Add,Trevor Lawrence,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,7,Add,Wil Lutz,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,7,Add,Will Reichard,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,7,Drop,Aaron Rodgers,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,7,Drop,Brandin Cooks,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,7,Drop,Brayden Narveson,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,7,Drop,Buccaneers,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,7,Drop,Chargers,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,7,Drop,Curtis Samuel,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,7,Drop,Dontayvion Wicks,Dylan Dupre,Free agent,Weekly rosters
+2024,NA,7,Drop,Jake Elliott,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,7,Drop,Jaleel McLaughlin,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,7,Drop,Jalen Tolbert,David Loomis,Free agent,Weekly rosters
+2024,NA,7,Drop,Khalil Shakir,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,7,Drop,Pat Freiermuth,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,7,Drop,Raheem Mostert,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,7,Drop,Rashid Shaheed,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,7,Drop,Ray-Ray McCloud III,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,7,Drop,Texans,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,7,Trade,Amari Cooper,David Loomis,Ethan Piazza,Weekly rosters
+2024,NA,7,Trade,Davante Adams,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2024,NA,7,Trade,Drake London,Ethan Piazza,David Loomis,Weekly rosters
+2024,NA,7,Trade,Garrett Wilson,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2024,NA,7,Trade,Keon Coleman,David Loomis,Ethan Piazza,Weekly rosters
+2024,NA,7,Trade,Kyren Williams,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2024,NA,7,Trade,Najee Harris,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2024,NA,7,Trade,Rhamondre Stevenson,David Loomis,Ethan Piazza,Weekly rosters
+2024,NA,7,Trade,Sam Darnold,Aidan Strebel,Anthony Perrotti,Weekly rosters
+2024,NA,7,Trade,Saquon Barkley,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2024,NA,7,Trade,Trey Sermon,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2024,NA,7,Trade,Zack Moss,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2024,NA,8,Add,Aaron Rodgers,Free agent,Adam Chasse,Weekly rosters
+2024,NA,8,Add,Brandon McManus,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,8,Add,Cedric Tillman,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,8,Add,Chargers,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,8,Add,Chiefs,Free agent,Adam Chasse,Weekly rosters
+2024,NA,8,Add,Cole Kmet,Free agent,Rob Miller,Weekly rosters
+2024,NA,8,Add,JaMycal Hasty,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,8,Add,Jalen McMillan,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,8,Add,Jalen Tolbert,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,8,Add,Jonnu Smith,Free agent,David Loomis,Weekly rosters
+2024,NA,8,Add,Justin Herbert,Free agent,David Loomis,Weekly rosters
+2024,NA,8,Add,Khalil Shakir,Free agent,David Loomis,Weekly rosters
+2024,NA,8,Add,Raheem Mostert,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,8,Add,Ravens,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,8,Add,Ray Davis,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,8,Add,Ricky Pearsall,Free agent,Adam Chasse,Weekly rosters
+2024,NA,8,Add,Sterling Shepard,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,8,Add,Vikings,Free agent,David Loomis,Weekly rosters
+2024,NA,8,Drop,Andrei Iosivas,Adam Chasse,Free agent,Weekly rosters
+2024,NA,8,Drop,Bengals,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,8,Drop,Bills,David Loomis,Free agent,Weekly rosters
+2024,NA,8,Drop,Brandon Aiyuk,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,8,Drop,D'Ernest Johnson,David Loomis,Free agent,Weekly rosters
+2024,NA,8,Drop,DeMario Douglas,David Loomis,Free agent,Weekly rosters
+2024,NA,8,Drop,Jake Moody,Adam Chasse,Free agent,Weekly rosters
+2024,NA,8,Drop,Jerome Ford,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,8,Drop,Mike Gesicki,Rob Miller,Free agent,Weekly rosters
+2024,NA,8,Drop,Patriots,Adam Chasse,Free agent,Weekly rosters
+2024,NA,8,Drop,Rams,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,8,Drop,Rashee Rice,Nate Chieffo,Free agent,Weekly rosters
+2024,NA,8,Drop,Roschon Johnson,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,8,Drop,Tre Tucker,David Loomis,Free agent,Weekly rosters
+2024,NA,8,Drop,Trevor Lawrence,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,8,Drop,Trey Sermon,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,8,Drop,Will Reichard,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,8,Trade,Jets,Aidan Strebel,Anthony Perrotti,Weekly rosters
+2024,NA,9,Add,Adam Thielen,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,9,Add,Bengals,Free agent,Ethan Piazza,Weekly rosters
+2024,NA,9,Add,Christian Watson,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,9,Add,Commanders,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,9,Add,Darius Slayton,Free agent,David Loomis,Weekly rosters
+2024,NA,9,Add,Ezekiel Elliott,Free agent,Adam Chasse,Weekly rosters
+2024,NA,9,Add,Gabe Davis,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,9,Add,Harrison Butker,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,9,Add,Jake Elliott,Free agent,Dylan Dupre,Weekly rosters
+2024,NA,9,Add,Michael Wilson,Free agent,David Loomis,Weekly rosters
+2024,NA,9,Add,Saints,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,9,Add,Texans,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,9,Add,Titans,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,9,Drop,Anthony Richardson,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,9,Drop,Blake Corum,Dylan Dupre,Free agent,Weekly rosters
+2024,NA,9,Drop,Christian Kirk,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,9,Drop,Devin Singletary,Dylan Dupre,Free agent,Weekly rosters
+2024,NA,9,Drop,JaMycal Hasty,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,9,Drop,Jauan Jennings,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,9,Drop,Jets,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,9,Drop,Jonnu Smith,David Loomis,Free agent,Weekly rosters
+2024,NA,9,Drop,JuJu Smith-Schuster,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,9,Drop,Justin Fields,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,9,Drop,Ravens,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,9,Drop,Ray Davis,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,9,Drop,Stefon Diggs,Mike Bonfiglio,Free agent,Weekly rosters
+2024,NA,9,Drop,Sterling Shepard,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,9,Drop,Trey Benson,Dylan Dupre,Free agent,Weekly rosters
+2024,NA,9,Drop,Tua Tagovailoa,Mike Bonfiglio,Free agent,Weekly rosters
+2024,NA,9,Drop,Tutu Atwell,Adam Chasse,Free agent,Weekly rosters
+2024,NA,9,Drop,Tyjae Spears,Dylan Sachs,Free agent,Weekly rosters
+2024,NA,9,Drop,Wil Lutz,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,9,Trade,Breece Hall,David Loomis,Aidan Shamas,Weekly rosters
+2024,NA,9,Trade,CeeDee Lamb,Mike Bonfiglio,Rob Miller,Weekly rosters
+2024,NA,9,Trade,Chargers,Aidan Strebel,Dylan Sachs,Weekly rosters
+2024,NA,9,Trade,Cooper Kupp,Aidan Shamas,David Loomis,Weekly rosters
+2024,NA,9,Trade,DJ Moore,David Loomis,Aidan Shamas,Weekly rosters
+2024,NA,9,Trade,Darnell Mooney,Rob Miller,Mike Bonfiglio,Weekly rosters
+2024,NA,9,Trade,DeVonta Smith,David Loomis,Justin Acquarulo,Weekly rosters
+2024,NA,9,Trade,Joe Mixon,Aidan Shamas,David Loomis,Weekly rosters
+2024,NA,9,Trade,Jonathan Taylor,Dylan Dupre,Aidan Shamas,Weekly rosters
+2024,NA,9,Trade,Kareem Hunt,Aidan Shamas,Dylan Dupre,Weekly rosters
+2024,NA,9,Trade,Ladd McConkey,David Loomis,Aidan Shamas,Weekly rosters
+2024,NA,9,Trade,Rachaad White,Rob Miller,Mike Bonfiglio,Weekly rosters
+2024,NA,9,Trade,Rashod Bateman,Rob Miller,Mike Bonfiglio,Weekly rosters
+2024,NA,9,Trade,Rome Odunze,Mike Bonfiglio,Anthony Perrotti,Weekly rosters
+2024,NA,9,Trade,Tucker Kraft,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2024,NA,9,Trade,Tyler Lockett,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2024,NA,9,Trade,Wan'Dale Robinson,Aidan Shamas,David Loomis,Weekly rosters
+2024,NA,10,Add,Alec Pierce,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,10,Add,Bears,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,10,Add,Bills,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,10,Add,Daniel Jones,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,10,Add,DeMario Douglas,Free agent,Ethan Piazza,Weekly rosters
+2024,NA,10,Add,Falcons,Free agent,David Loomis,Weekly rosters
+2024,NA,10,Add,Giants,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,10,Add,Jake Moody,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,10,Add,Jalen Coker,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,10,Add,Jauan Jennings,Free agent,Adam Chasse,Weekly rosters
+2024,NA,10,Add,Jonnu Smith,Free agent,Dylan Dupre,Weekly rosters
+2024,NA,10,Add,Khalil Herbert,Free agent,Rob Miller,Weekly rosters
+2024,NA,10,Add,Mike Gesicki,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,10,Add,Noah Brown,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,10,Add,Ravens,Free agent,Rob Miller,Weekly rosters
+2024,NA,10,Add,Russell Wilson,Free agent,Ethan Piazza,Weekly rosters
+2024,NA,10,Add,Theo Johnson,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,10,Add,Tyler Bass,Free agent,Ethan Piazza,Weekly rosters
+2024,NA,10,Drop,Austin Seibert,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,10,Drop,Brandon McManus,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,10,Drop,Christian Watson,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,10,Drop,Cole Kmet,Rob Miller,Free agent,Weekly rosters
+2024,NA,10,Drop,Dak Prescott,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,10,Drop,Ezekiel Elliott,Adam Chasse,Free agent,Weekly rosters
+2024,NA,10,Drop,Jalin Hyatt,Nate Chieffo,Free agent,Weekly rosters
+2024,NA,10,Drop,Noah Fant,Dylan Dupre,Free agent,Weekly rosters
+2024,NA,10,Drop,Packers,Rob Miller,Free agent,Weekly rosters
+2024,NA,10,Drop,Saints,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,10,Drop,Texans,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,10,Drop,Vikings,David Loomis,Free agent,Weekly rosters
+2024,NA,10,Drop,Zack Moss,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,10,Drop,Zamir White,Ethan Piazza,Free agent,Weekly rosters
+2024,NA,10,Trade,Taysom Hill,Nate Chieffo,Rob Miller,Weekly rosters
+2024,NA,11,Add,Anthony Richardson,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,11,Add,Audric Estime,Free agent,David Loomis,Weekly rosters
+2024,NA,11,Add,Christian Watson,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,11,Add,Dawson Knox,Free agent,Dylan Sachs,Weekly rosters
+2024,NA,11,Add,Dolphins,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,11,Add,Gus Edwards,Free agent,David Loomis,Weekly rosters
+2024,NA,11,Add,Kayshon Boutte,Free agent,Adam Chasse,Weekly rosters
+2024,NA,11,Add,Lions,Free agent,Mike Bonfiglio,Weekly rosters
+2024,NA,11,Add,Packers,Free agent,Dylan Sachs,Weekly rosters
+2024,NA,11,Add,Spencer Shrader,Free agent,Rob Miller,Weekly rosters
+2024,NA,11,Add,Texans,Free agent,Rob Miller,Weekly rosters
+2024,NA,11,Add,Vikings,Free agent,Adam Chasse,Weekly rosters
+2024,NA,11,Add,Will Dissly,Free agent,Rob Miller,Weekly rosters
+2024,NA,11,Add,Will Levis,Free agent,Adam Chasse,Weekly rosters
+2024,NA,11,Add,Zane Gonzalez,Free agent,Adam Chasse,Weekly rosters
+2024,NA,11,Drop,Aaron Rodgers,Adam Chasse,Free agent,Weekly rosters
+2024,NA,11,Drop,Adam Thielen,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,11,Drop,Antonio Gibson,Rob Miller,Free agent,Weekly rosters
+2024,NA,11,Drop,Chargers,Dylan Sachs,Free agent,Weekly rosters
+2024,NA,11,Drop,Chase McLaughlin,Adam Chasse,Free agent,Weekly rosters
+2024,NA,11,Drop,Chiefs,Adam Chasse,Free agent,Weekly rosters
+2024,NA,11,Drop,Colts,Mike Bonfiglio,Free agent,Weekly rosters
+2024,NA,11,Drop,Commanders,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,11,Drop,Daniel Jones,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,11,Drop,Darius Slayton,David Loomis,Free agent,Weekly rosters
+2024,NA,11,Drop,Harrison Butker,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,11,Drop,Isaiah Likely,Dylan Sachs,Free agent,Weekly rosters
+2024,NA,11,Drop,Jordan Mason,Adam Chasse,Free agent,Weekly rosters
+2024,NA,11,Drop,Michael Wilson,David Loomis,Free agent,Weekly rosters
+2024,NA,11,Drop,Ravens,Rob Miller,Free agent,Weekly rosters
+2024,NA,11,Drop,Ty Chandler,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,11,Drop,Wan'Dale Robinson,David Loomis,Free agent,Weekly rosters
+2024,NA,11,Trade,Brock Purdy,Rob Miller,Aidan Shamas,Weekly rosters
+2024,NA,11,Trade,CeeDee Lamb,Rob Miller,Aidan Shamas,Weekly rosters
+2024,NA,11,Trade,J.K. Dobbins,Rob Miller,Aidan Shamas,Weekly rosters
+2024,NA,11,Trade,Jaxon Smith-Njigba,Rob Miller,Aidan Shamas,Weekly rosters
+2024,NA,11,Trade,Jonathan Taylor,Aidan Shamas,Rob Miller,Weekly rosters
+2024,NA,11,Trade,Ladd McConkey,Aidan Shamas,Rob Miller,Weekly rosters
+2024,NA,11,Trade,Patrick Mahomes,Aidan Shamas,Rob Miller,Weekly rosters
+2024,NA,11,Trade,Tyreek Hill,Aidan Shamas,Rob Miller,Weekly rosters
+2024,NA,12,Add,Adam Thielen,Free agent,Dylan Sachs,Weekly rosters
+2024,NA,12,Add,Austin Seibert,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,12,Add,Buccaneers,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,12,Add,Chase McLaughlin,Free agent,Adam Chasse,Weekly rosters
+2024,NA,12,Add,Chiefs,Free agent,David Loomis,Weekly rosters
+2024,NA,12,Add,Commanders,Free agent,Dylan Sachs,Weekly rosters
+2024,NA,12,Add,Darius Slayton,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,12,Add,Devin Singletary,Free agent,Dylan Sachs,Weekly rosters
+2024,NA,12,Add,Elijah Moore,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,12,Add,Jameis Winston,Free agent,Mike Bonfiglio,Weekly rosters
+2024,NA,12,Add,Jason Sanders,Free agent,David Loomis,Weekly rosters
+2024,NA,12,Add,Luke Schoonmaker,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,12,Add,Tua Tagovailoa,Free agent,Adam Chasse,Weekly rosters
+2024,NA,12,Add,Wan'Dale Robinson,Free agent,Adam Chasse,Weekly rosters
+2024,NA,12,Drop,Bills,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,12,Drop,Chris Olave,Dylan Sachs,Free agent,Weekly rosters
+2024,NA,12,Drop,Falcons,David Loomis,Free agent,Weekly rosters
+2024,NA,12,Drop,Gus Edwards,David Loomis,Free agent,Weekly rosters
+2024,NA,12,Drop,Jake Moody,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,12,Drop,Jalen Coker,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,12,Drop,Kayshon Boutte,Adam Chasse,Free agent,Weekly rosters
+2024,NA,12,Drop,Kirk Cousins,Dylan Sachs,Free agent,Weekly rosters
+2024,NA,12,Drop,Matt Gay,Dylan Sachs,Free agent,Weekly rosters
+2024,NA,12,Drop,Packers,Dylan Sachs,Free agent,Weekly rosters
+2024,NA,12,Drop,Will Levis,Adam Chasse,Free agent,Weekly rosters
+2024,NA,12,Drop,Zach Charbonnet,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,12,Drop,Zane Gonzalez,Adam Chasse,Free agent,Weekly rosters
+2024,NA,12,Trade,Chuba Hubbard,David Loomis,Aidan Strebel,Weekly rosters
+2024,NA,12,Trade,David Montgomery,Aidan Strebel,Anthony Perrotti,Weekly rosters
+2024,NA,12,Trade,Deebo Samuel Sr.,Anthony Perrotti,David Loomis,Weekly rosters
+2024,NA,12,Trade,Jayden Daniels,David Loomis,Anthony Perrotti,Weekly rosters
+2024,NA,12,Trade,Jerry Jeudy,Aidan Strebel,David Loomis,Weekly rosters
+2024,NA,12,Trade,Jordan Addison,David Loomis,Aidan Strebel,Weekly rosters
+2024,NA,12,Trade,Justice Hill,Mike Bonfiglio,Aidan Shamas,Weekly rosters
+2024,NA,12,Trade,Khalil Shakir,David Loomis,Anthony Perrotti,Weekly rosters
+2024,NA,12,Trade,Mike Evans,David Loomis,Aidan Strebel,Weekly rosters
+2024,NA,12,Trade,Rome Odunze,Anthony Perrotti,David Loomis,Weekly rosters
+2024,NA,12,Trade,Romeo Doubs,Aidan Strebel,David Loomis,Weekly rosters
+2024,NA,12,Trade,Saquon Barkley,Anthony Perrotti,David Loomis,Weekly rosters
+2024,NA,12,Trade,Theo Johnson,Anthony Perrotti,Dylan Sachs,Weekly rosters
+2024,NA,13,Add,Adonai Mitchell,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,13,Add,Ameer Abdullah,Free agent,David Loomis,Weekly rosters
+2024,NA,13,Add,Colts,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,13,Add,Cowboys,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,13,Add,Gus Edwards,Free agent,David Loomis,Weekly rosters
+2024,NA,13,Add,John Parker Romo,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,13,Add,Tyjae Spears,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,13,Add,Zach Charbonnet,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,13,Add,Zane Gonzalez,Free agent,Rob Miller,Weekly rosters
+2024,NA,13,Drop,Alexander Mattison,David Loomis,Free agent,Weekly rosters
+2024,NA,13,Drop,Audric Estime,David Loomis,Free agent,Weekly rosters
+2024,NA,13,Drop,Austin Seibert,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,13,Drop,Bears,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,13,Drop,Darius Slayton,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,13,Drop,Diontae Johnson,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,13,Drop,Dolphins,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,13,Drop,Elijah Moore,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,13,Drop,Jalen McMillan,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,13,Drop,Spencer Shrader,Rob Miller,Free agent,Weekly rosters
+2024,NA,13,Trade,Brock Bowers,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2024,NA,13,Trade,Buccaneers,Anthony Perrotti,Aidan Strebel,Weekly rosters
+2024,NA,13,Trade,Bucky Irving,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2024,NA,13,Trade,DJ Moore,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2024,NA,13,Trade,Davante Adams,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2024,NA,13,Trade,Evan Engram,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2024,NA,13,Trade,George Pickens,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2024,NA,13,Trade,Josh Downs,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2024,NA,13,Trade,Kyle Pitts,Justin Acquarulo,Aidan Shamas,Weekly rosters
+2024,NA,14,Add,Alexander Mattison,Free agent,Rob Miller,Weekly rosters
+2024,NA,14,Add,Cardinals,Free agent,Rob Miller,Weekly rosters
+2024,NA,14,Add,Chad Ryland,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,14,Add,Chargers,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,14,Add,Dolphins,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,14,Add,Elijah Moore,Free agent,Dylan Sachs,Weekly rosters
+2024,NA,14,Add,Isaac Guerendo,Free agent,David Loomis,Weekly rosters
+2024,NA,14,Add,Isaiah Davis,Free agent,Rob Miller,Weekly rosters
+2024,NA,14,Add,Jaylen Wright,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,14,Add,Joshua Palmer,Free agent,Rob Miller,Weekly rosters
+2024,NA,14,Add,Kimani Vidal,Free agent,Adam Chasse,Weekly rosters
+2024,NA,14,Add,Matthew Wright,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,14,Add,Nick Folk,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,14,Add,Nick Westbrook-Ikhine,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,14,Add,Patrick Taylor Jr.,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,14,Add,Ray-Ray McCloud III,Free agent,David Loomis,Weekly rosters
+2024,NA,14,Add,Saints,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,14,Add,Sincere McCormick,Free agent,Rob Miller,Weekly rosters
+2024,NA,14,Add,Will Levis,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,14,Drop,Adonai Mitchell,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,14,Drop,Allen Lazard,Adam Chasse,Free agent,Weekly rosters
+2024,NA,14,Drop,Austin Ekeler,Nate Chieffo,Free agent,Weekly rosters
+2024,NA,14,Drop,Buccaneers,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,14,Drop,Cowboys,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,14,Drop,Evan McPherson,David Loomis,Free agent,Weekly rosters
+2024,NA,14,Drop,Geno Smith,Nate Chieffo,Free agent,Weekly rosters
+2024,NA,14,Drop,Giants,Nate Chieffo,Free agent,Weekly rosters
+2024,NA,14,Drop,John Parker Romo,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,14,Drop,Khalil Herbert,Rob Miller,Free agent,Weekly rosters
+2024,NA,14,Drop,Luke Schoonmaker,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,14,Drop,Mike Williams,Dylan Sachs,Free agent,Weekly rosters
+2024,NA,14,Drop,Taysom Hill,Rob Miller,Free agent,Weekly rosters
+2024,NA,14,Drop,Texans,Rob Miller,Free agent,Weekly rosters
+2024,NA,14,Drop,Tua Tagovailoa,Adam Chasse,Free agent,Weekly rosters
+2024,NA,14,Drop,Zane Gonzalez,Rob Miller,Free agent,Weekly rosters
+2024,NA,14,Trade,Ameer Abdullah,David Loomis,Aidan Shamas,Weekly rosters
+2024,NA,14,Trade,Will Dissly,Rob Miller,Adam Chasse,Weekly rosters
+2024,NA,15,Add,Jaleel McLaughlin,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,15,Add,Jets,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,15,Add,Packers,Free agent,Rob Miller,Weekly rosters
+2024,NA,15,Add,Will Reichard,Free agent,Nate Chieffo,Weekly rosters
+2024,NA,15,Drop,Cade Otton,Nate Chieffo,Free agent,Weekly rosters
+2024,NA,15,Drop,Cardinals,Rob Miller,Free agent,Weekly rosters
+2024,NA,15,Drop,Colts,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,15,Drop,Matthew Wright,Nate Chieffo,Free agent,Weekly rosters
+2024,NA,15,Drop,Saints,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,16,Add,Bills,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,16,Add,Chiefs,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,16,Add,Hollywood Brown,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,16,Add,Kendre Miller,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,16,Drop,Jets,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,16,Drop,Raheem Mostert,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,17,Add,Buccaneers,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,17,Add,Chargers,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,17,Add,Chig Okonkwo,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,17,Add,Colts,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,17,Add,Jalen Coker,Free agent,Aidan Shamas,Weekly rosters
+2024,NA,17,Add,Jordan Mims,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,17,Add,Kendre Miller,Free agent,Justin Acquarulo,Weekly rosters
+2024,NA,17,Add,Mike Boone,Free agent,Aidan Strebel,Weekly rosters
+2024,NA,17,Add,Raheem Blackshear,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,17,Add,Tyjae Spears,Free agent,Anthony Perrotti,Weekly rosters
+2024,NA,17,Drop,Allen Lazard,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,17,Drop,Anthony Richardson,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,17,Drop,Bills,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,17,Drop,Cade Otton,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,17,Drop,Chris Godwin,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,17,Drop,Chuba Hubbard,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,17,Drop,Craig Reynolds,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,17,Drop,Falcons,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,17,Drop,Gabe Davis,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,17,Drop,Hollywood Brown,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,17,Drop,Jalen Tolbert,Aidan Strebel,Free agent,Weekly rosters
+2024,NA,17,Drop,Kayshon Boutte,Anthony Perrotti,Free agent,Weekly rosters
+2024,NA,17,Drop,Kendre Miller,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,17,Drop,Mike Gesicki,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,17,Drop,Nick Westbrook-Ikhine,Justin Acquarulo,Free agent,Weekly rosters
+2024,NA,17,Drop,Titans,Aidan Shamas,Free agent,Weekly rosters
+2024,NA,17,Drop,Tony Pollard,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,2,Add,Bhayshul Tuten,Free agent,Adam Chasse,Weekly rosters
+2025,NA,2,Add,Calvin Austin III,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,2,Add,Harold Fannin Jr.,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,2,Add,Jonnu Smith,Free agent,Nate Chieffo,Weekly rosters
+2025,NA,2,Add,Jordan Love,Free agent,Rob Miller,Weekly rosters
+2025,NA,2,Add,JuJu Smith-Schuster,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,2,Add,Juwan Johnson,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,2,Add,Kayshon Boutte,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,2,Add,Kenneth Gainwell,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,2,Add,Michael Mayer,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,2,Add,Najee Harris,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,2,Add,Rams,Free agent,Dylan Sachs,Weekly rosters
+2025,NA,2,Drop,Braelon Allen,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,2,Drop,Cam Ward,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,2,Drop,Dalton Kincaid,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,2,Drop,Geno Smith,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,2,Drop,Jalen McMillan,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,2,Drop,Jaylin Noel,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,2,Drop,Luther Burden III,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,2,Drop,MarShawn Lloyd,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,2,Drop,Mitchell Tinsley,Nate Chieffo,Free agent,Weekly rosters
+2025,NA,2,Drop,Patriots,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,2,Drop,Ray-Ray McCloud III,Adam Chasse,Free agent,Weekly rosters
+2025,NA,2,Drop,Woody Marks,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,2,Trade,Tyler Allgeier,Rob Miller,Anthony Perrotti,Weekly rosters
+2025,NA,3,Add,Bengals,Free agent,Dylan Sachs,Weekly rosters
+2025,NA,3,Add,Blake Corum,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,3,Add,Buccaneers,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,3,Add,Cam Ward,Free agent,Rob Miller,Weekly rosters
+2025,NA,3,Add,Dalton Kincaid,Free agent,Adam Chasse,Weekly rosters
+2025,NA,3,Add,Daniel Jones,Free agent,Nate Chieffo,Weekly rosters
+2025,NA,3,Add,Elic Ayomanor,Free agent,Adam Chasse,Weekly rosters
+2025,NA,3,Add,Kyle Monangai,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,3,Add,Packers,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,3,Add,Russell Wilson,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,3,Add,Spencer Shrader,Free agent,Adam Chasse,Weekly rosters
+2025,NA,3,Add,Troy Franklin,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,3,Drop,Aaron Jones Sr.,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,3,Drop,Austin Ekeler,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,3,Drop,Cade Otton,Adam Chasse,Free agent,Weekly rosters
+2025,NA,3,Drop,Calvin Austin III,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,3,Drop,Cardinals,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,3,Drop,Chig Okonkwo,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,3,Drop,Jason Myers,Adam Chasse,Free agent,Weekly rosters
+2025,NA,3,Drop,JuJu Smith-Schuster,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,3,Drop,Kaleb Johnson,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,3,Drop,Lions,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,3,Drop,Tyler Bass,Adam Chasse,Free agent,Weekly rosters
+2025,NA,3,Trade,Drake London,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2025,NA,3,Trade,James Conner,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2025,NA,3,Trade,Javonte Williams,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2025,NA,3,Trade,Jerome Ford,Nate Chieffo,Aidan Strebel,Weekly rosters
+2025,NA,3,Trade,Mike Evans,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2025,NA,3,Trade,Travis Hunter,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2025,NA,3,Trade,Trey Benson,Justin Acquarulo,Anthony Perrotti,Weekly rosters
+2025,NA,4,Add,Calvin Austin III,Free agent,Adam Chasse,Weekly rosters
+2025,NA,4,Add,Christian Kirk,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,4,Add,Lions,Free agent,Dylan Sachs,Weekly rosters
+2025,NA,4,Add,Luther Burden III,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,4,Add,Tre Tucker,Free agent,David Loomis,Weekly rosters
+2025,NA,4,Add,Tyquan Thornton,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,4,Add,Woody Marks,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,4,Drop,Alec Pierce,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,4,Drop,Bengals,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,4,Drop,Brandin Cooks,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,4,Drop,Cam Ward,Rob Miller,Free agent,Weekly rosters
+2025,NA,4,Drop,Dont'e Thornton Jr.,Adam Chasse,Free agent,Weekly rosters
+2025,NA,4,Drop,Evan Engram,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,4,Drop,James Conner,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,4,Drop,Michael Mayer,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,4,Drop,Najee Harris,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,4,Drop,Russell Wilson,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,4,Drop,Theo Johnson,David Loomis,Free agent,Weekly rosters
+2025,NA,4,Trade,Alvin Kamara,Aidan Shamas,Anthony Perrotti,Weekly rosters
+2025,NA,4,Trade,Brian Thomas Jr.,Aidan Strebel,Anthony Perrotti,Weekly rosters
+2025,NA,4,Trade,Bucky Irving,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2025,NA,4,Trade,Cam Skattebo,Aidan Shamas,Aidan Strebel,Weekly rosters
+2025,NA,4,Trade,Dalton Kincaid,Adam Chasse,David Loomis,Weekly rosters
+2025,NA,4,Trade,Jaylen Waddle,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2025,NA,4,Trade,Justice Hill,David Loomis,Aidan Shamas,Weekly rosters
+2025,NA,4,Trade,Justin Jefferson,Adam Chasse,David Loomis,Weekly rosters
+2025,NA,4,Trade,Ladd McConkey,David Loomis,Adam Chasse,Weekly rosters
+2025,NA,4,Trade,Quinshon Judkins,Adam Chasse,David Loomis,Weekly rosters
+2025,NA,4,Trade,Saquon Barkley,David Loomis,Adam Chasse,Weekly rosters
+2025,NA,4,Trade,Travis Etienne Jr.,Anthony Perrotti,Aidan Shamas,Weekly rosters
+2025,NA,4,Trade,Xavier Worthy,David Loomis,Adam Chasse,Weekly rosters
+2025,NA,5,Add,Brenton Strange,Free agent,Mike Bonfiglio,Weekly rosters
+2025,NA,5,Add,Browns,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,5,Add,Bryce Young,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,5,Add,Cardinals,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,5,Add,Dalton Schultz,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,5,Add,Darius Slayton,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,5,Add,Darren Waller,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,5,Add,Emari Demercado,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,5,Add,Giants,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,5,Add,Jaxson Dart,Free agent,Rob Miller,Weekly rosters
+2025,NA,5,Add,Joshua Karty,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,5,Add,Kendre Miller,Free agent,Adam Chasse,Weekly rosters
+2025,NA,5,Add,Kendrick Bourne,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,5,Add,Mason Taylor,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,5,Add,Matt Prater,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,5,Add,Michael Carter,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,5,Add,Rico Dowdle,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,5,Drop,Blake Corum,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,5,Drop,Calvin Austin III,Adam Chasse,Free agent,Weekly rosters
+2025,NA,5,Drop,Cedric Tillman,Rob Miller,Free agent,Weekly rosters
+2025,NA,5,Drop,Justice Hill,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,5,Drop,Kyle Monangai,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,5,Drop,Luther Burden III,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,5,Drop,Malik Nabers,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,5,Drop,Packers,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,5,Drop,Tank Bigsby,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,5,Drop,Tyler Loop,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,5,Drop,Tyquan Thornton,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,5,Drop,Tyreek Hill,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,5,Drop,Xavier Legette,Mike Bonfiglio,Free agent,Weekly rosters
+2025,NA,6,Add,Aaron Jones Sr.,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,6,Add,Chargers,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,6,Add,Hassan Haskins,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,6,Add,Jaguars,Free agent,Rob Miller,Weekly rosters
+2025,NA,6,Add,Jason Myers,Free agent,Adam Chasse,Weekly rosters
+2025,NA,6,Add,Jaydon Blue,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,6,Add,Packers,Free agent,Nate Chieffo,Weekly rosters
+2025,NA,6,Add,Patriots,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,6,Add,Raiders,Free agent,Adam Chasse,Weekly rosters
+2025,NA,6,Add,Sterling Shepard,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,6,Add,Theo Johnson,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,6,Add,Titans,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,6,Add,Trevor Lawrence,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,6,Add,Tyler Loop,Free agent,Rob Miller,Weekly rosters
+2025,NA,6,Drop,Browns,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,6,Drop,Bryce Young,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,6,Drop,Buccaneers,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,6,Drop,Cardinals,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,6,Drop,Colston Loveland,Nate Chieffo,Free agent,Weekly rosters
+2025,NA,6,Drop,Dalton Schultz,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,6,Drop,Emari Demercado,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,6,Drop,Giants,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,6,Drop,Hollywood Brown,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,6,Drop,Jaxson Dart,Rob Miller,Free agent,Weekly rosters
+2025,NA,6,Drop,Matt Prater,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,6,Drop,Seahawks,Adam Chasse,Free agent,Weekly rosters
+2025,NA,6,Drop,Spencer Shrader,Adam Chasse,Free agent,Weekly rosters
+2025,NA,6,Drop,Tyler Allgeier,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,6,Trade,Alvin Kamara,Anthony Perrotti,Ethan Piazza,Weekly rosters
+2025,NA,6,Trade,Kendrick Bourne,Anthony Perrotti,Dylan Sachs,Weekly rosters
+2025,NA,6,Trade,Matthew Golden,Ethan Piazza,Anthony Perrotti,Weekly rosters
+2025,NA,6,Trade,RJ Harvey,Ethan Piazza,Anthony Perrotti,Weekly rosters
+2025,NA,6,Trade,Rico Dowdle,Anthony Perrotti,Justin Acquarulo,Weekly rosters
+2025,NA,7,Add,Aaron Rodgers,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,7,Add,Andy Borregales,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,7,Add,Bam Knight,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,7,Add,Bears,Free agent,David Loomis,Weekly rosters
+2025,NA,7,Add,Cade Otton,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,7,Add,Chiefs,Free agent,Adam Chasse,Weekly rosters
+2025,NA,7,Add,Jaxson Dart,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,7,Add,Kareem Hunt,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,7,Add,Kimani Vidal,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,7,Add,Michael Mayer,Free agent,David Loomis,Weekly rosters
+2025,NA,7,Add,Panthers,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,7,Add,Seahawks,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,7,Add,Tyler Allgeier,Free agent,Rob Miller,Weekly rosters
+2025,NA,7,Drop,Adam Thielen,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,7,Drop,Brian Robinson Jr.,David Loomis,Free agent,Weekly rosters
+2025,NA,7,Drop,Chargers,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,7,Drop,Eagles,David Loomis,Free agent,Weekly rosters
+2025,NA,7,Drop,Hassan Haskins,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,7,Drop,Jaydon Blue,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,7,Drop,Joshua Karty,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,7,Drop,Raiders,Adam Chasse,Free agent,Weekly rosters
+2025,NA,7,Drop,Theo Johnson,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,7,Drop,Titans,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,7,Drop,Travis Hunter,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,7,Drop,Trevor Lawrence,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,7,Drop,Troy Franklin,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,7,Drop,Tyler Loop,Rob Miller,Free agent,Weekly rosters
+2025,NA,7,Trade,Ashton Jeanty,Dylan Dupre,Justin Acquarulo,Weekly rosters
+2025,NA,7,Trade,Baker Mayfield,Dylan Dupre,Justin Acquarulo,Weekly rosters
+2025,NA,7,Trade,Bijan Robinson,Justin Acquarulo,Mike Bonfiglio,Weekly rosters
+2025,NA,7,Trade,Brian Thomas Jr.,Anthony Perrotti,Adam Chasse,Weekly rosters
+2025,NA,7,Trade,Chuba Hubbard,Adam Chasse,Anthony Perrotti,Weekly rosters
+2025,NA,7,Trade,Cooper Kupp,Justin Acquarulo,Mike Bonfiglio,Weekly rosters
+2025,NA,7,Trade,DK Metcalf,David Loomis,Justin Acquarulo,Weekly rosters
+2025,NA,7,Trade,Davante Adams,Mike Bonfiglio,Justin Acquarulo,Weekly rosters
+2025,NA,7,Trade,DeVonta Smith,Mike Bonfiglio,Justin Acquarulo,Weekly rosters
+2025,NA,7,Trade,Javonte Williams,Justin Acquarulo,Dylan Dupre,Weekly rosters
+2025,NA,7,Trade,Josh Jacobs,Mike Bonfiglio,Justin Acquarulo,Weekly rosters
+2025,NA,7,Trade,Kenneth Gainwell,Justin Acquarulo,Mike Bonfiglio,Weekly rosters
+2025,NA,7,Trade,Mike Evans,Justin Acquarulo,David Loomis,Weekly rosters
+2025,NA,7,Trade,Rico Dowdle,Justin Acquarulo,David Loomis,Weekly rosters
+2025,NA,7,Trade,Woody Marks,Anthony Perrotti,Adam Chasse,Weekly rosters
+2025,NA,7,Trade,Xavier Worthy,Adam Chasse,Anthony Perrotti,Weekly rosters
+2025,NA,8,Add,49ers,Free agent,Dylan Sachs,Weekly rosters
+2025,NA,8,Add,Bengals,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,8,Add,Buccaneers,Free agent,David Loomis,Weekly rosters
+2025,NA,8,Add,Dalton Schultz,Free agent,Adam Chasse,Weekly rosters
+2025,NA,8,Add,Eagles,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,8,Add,Falcons,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,8,Add,Hollywood Brown,Free agent,David Loomis,Weekly rosters
+2025,NA,8,Add,Jaylin Noel,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,8,Add,Joe Flacco,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,8,Add,Josh Reynolds,Free agent,Mike Bonfiglio,Weekly rosters
+2025,NA,8,Add,Justice Hill,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,8,Add,Kyle Monangai,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,8,Add,Matt Prater,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,8,Add,Matthew Wright,Free agent,David Loomis,Weekly rosters
+2025,NA,8,Add,Michael Badgley,Free agent,Adam Chasse,Weekly rosters
+2025,NA,8,Add,Oronde Gadsden,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,8,Add,Tez Johnson,Free agent,Adam Chasse,Weekly rosters
+2025,NA,8,Add,Theo Johnson,Free agent,David Loomis,Weekly rosters
+2025,NA,8,Add,Travis Hunter,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,8,Add,Wil Lutz,Free agent,Dylan Sachs,Weekly rosters
+2025,NA,8,Drop,Aaron Rodgers,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,8,Drop,Andy Borregales,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,8,Drop,Bears,David Loomis,Free agent,Weekly rosters
+2025,NA,8,Drop,Cam Little,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,8,Drop,Darius Slayton,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,8,Drop,Darren Waller,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,8,Drop,Elic Ayomanor,Adam Chasse,Free agent,Weekly rosters
+2025,NA,8,Drop,Jason Myers,Adam Chasse,Free agent,Weekly rosters
+2025,NA,8,Drop,Justin Fields,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,8,Drop,Kareem Hunt,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,8,Drop,Kendre Miller,Adam Chasse,Free agent,Weekly rosters
+2025,NA,8,Drop,Lions,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,8,Drop,Matt Gay,David Loomis,Free agent,Weekly rosters
+2025,NA,8,Drop,Michael Mayer,David Loomis,Free agent,Weekly rosters
+2025,NA,8,Drop,Michael Wilson,Mike Bonfiglio,Free agent,Weekly rosters
+2025,NA,8,Drop,Mike Evans,David Loomis,Free agent,Weekly rosters
+2025,NA,8,Drop,Panthers,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,8,Drop,Seahawks,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,8,Drop,Steelers,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,8,Drop,Tyrone Tracy Jr.,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,8,Trade,George Kittle,Ethan Piazza,Justin Acquarulo,Weekly rosters
+2025,NA,8,Trade,Jaxson Dart,Justin Acquarulo,Ethan Piazza,Weekly rosters
+2025,NA,8,Trade,Kyle Pitts Sr.,Justin Acquarulo,Ethan Piazza,Weekly rosters
+2025,NA,8,Trade,Sterling Shepard,Justin Acquarulo,Ethan Piazza,Weekly rosters
+2025,NA,8,Trade,TreVeyon Henderson,Ethan Piazza,Justin Acquarulo,Weekly rosters
+2025,NA,9,Add,Bears,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,9,Add,Cairo Santos,Free agent,Nate Chieffo,Weekly rosters
+2025,NA,9,Add,Chargers,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,9,Add,Eddy Pineiro,Free agent,David Loomis,Weekly rosters
+2025,NA,9,Add,Jacoby Brissett,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,9,Add,Jason Myers,Free agent,Adam Chasse,Weekly rosters
+2025,NA,9,Add,Lions,Free agent,David Loomis,Weekly rosters
+2025,NA,9,Add,Seahawks,Free agent,Adam Chasse,Weekly rosters
+2025,NA,9,Add,Tory Horton,Free agent,Dylan Sachs,Weekly rosters
+2025,NA,9,Add,Troy Franklin,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,9,Add,Tua Tagovailoa,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,9,Add,Tyler Loop,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,9,Add,Tyrone Tracy Jr.,Free agent,Adam Chasse,Weekly rosters
+2025,NA,9,Drop,49ers,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,9,Drop,Bengals,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,9,Drop,Buccaneers,David Loomis,Free agent,Weekly rosters
+2025,NA,9,Drop,Chiefs,Adam Chasse,Free agent,Weekly rosters
+2025,NA,9,Drop,Dalton Schultz,Adam Chasse,Free agent,Weekly rosters
+2025,NA,9,Drop,Dylan Sampson,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,9,Drop,Eagles,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,9,Drop,Falcons,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,9,Drop,Keon Coleman,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,9,Drop,Matt Prater,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,9,Drop,Matthew Wright,David Loomis,Free agent,Weekly rosters
+2025,NA,9,Drop,Michael Carter,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,9,Trade,Michael Badgley,Adam Chasse,Anthony Perrotti,Weekly rosters
+2025,NA,9,Trade,Texans,Nate Chieffo,Anthony Perrotti,Weekly rosters
+2025,NA,10,Add,Alec Pierce,Free agent,Rob Miller,Weekly rosters
+2025,NA,10,Add,Andy Borregales,Free agent,Rob Miller,Weekly rosters
+2025,NA,10,Add,Browns,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,10,Add,Darius Slayton,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,10,Add,Devin Singletary,Free agent,Adam Chasse,Weekly rosters
+2025,NA,10,Add,Luke Musgrave,Free agent,Mike Bonfiglio,Weekly rosters
+2025,NA,10,Add,Matt Prater,Free agent,Dylan Dupre,Weekly rosters
+2025,NA,10,Add,Panthers,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,10,Add,Ryan Fitzgerald,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,10,Add,Sam Darnold,Free agent,Rob Miller,Weekly rosters
+2025,NA,10,Add,Steelers,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,10,Drop,Bears,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,10,Drop,Brock Purdy,Rob Miller,Free agent,Weekly rosters
+2025,NA,10,Drop,Cam Skattebo,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,10,Drop,Chargers,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,10,Drop,Harrison Butker,Dylan Dupre,Free agent,Weekly rosters
+2025,NA,10,Drop,Jaylin Noel,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,10,Drop,Josh Reynolds,Mike Bonfiglio,Free agent,Weekly rosters
+2025,NA,10,Drop,Justice Hill,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,10,Drop,Ricky Pearsall,Rob Miller,Free agent,Weekly rosters
+2025,NA,10,Drop,Tua Tagovailoa,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,10,Drop,Tyler Allgeier,Rob Miller,Free agent,Weekly rosters
+2025,NA,10,Drop,Vikings,Rob Miller,Free agent,Weekly rosters
+2025,NA,10,Trade,D'Andre Swift,Adam Chasse,Rob Miller,Weekly rosters
+2025,NA,10,Trade,Omarion Hampton,Rob Miller,Adam Chasse,Weekly rosters
+2025,NA,10,Trade,Texans,Anthony Perrotti,Aidan Strebel,Weekly rosters
+2025,NA,10,Trade,Tyrone Tracy Jr.,Adam Chasse,Rob Miller,Weekly rosters
+2025,NA,10,Trade,Zach Charbonnet,Rob Miller,Anthony Perrotti,Weekly rosters
+2025,NA,11,Add,Blake Corum,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,11,Add,Calvin Austin III,Free agent,Dylan Sachs,Weekly rosters
+2025,NA,11,Add,Chargers,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,11,Add,Chiefs,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,11,Add,Cowboys,Free agent,Dylan Dupre,Weekly rosters
+2025,NA,11,Add,Dalton Schultz,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,11,Add,Emari Demercado,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,11,Add,Evan Engram,Free agent,Mike Bonfiglio,Weekly rosters
+2025,NA,11,Add,Falcons,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,11,Add,Harrison Mevis,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,11,Add,Kareem Hunt,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,11,Add,Kyle Williams,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,11,Add,Mack Hollins,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,11,Add,Sean Tucker,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,11,Drop,Bills,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,11,Drop,Brenton Strange,Mike Bonfiglio,Free agent,Weekly rosters
+2025,NA,11,Drop,Browns,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,11,Drop,Christian Kirk,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,11,Drop,Darnell Mooney,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,11,Drop,J.K. Dobbins,Adam Chasse,Free agent,Weekly rosters
+2025,NA,11,Drop,Jaxson Dart,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,11,Drop,Jerome Ford,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,11,Drop,Mason Taylor,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,11,Drop,Michael Badgley,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,11,Drop,Panthers,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,11,Drop,Ryan Fitzgerald,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,11,Drop,Steelers,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,11,Drop,Tory Horton,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,11,Drop,Travis Hunter,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,11,Trade,Bam Knight,Anthony Perrotti,Adam Chasse,Weekly rosters
+2025,NA,11,Trade,Harold Fannin Jr.,Anthony Perrotti,Dylan Sachs,Weekly rosters
+2025,NA,12,Add,49ers,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,12,Add,Brandon McManus,Free agent,Dylan Sachs,Weekly rosters
+2025,NA,12,Add,Brock Purdy,Free agent,David Loomis,Weekly rosters
+2025,NA,12,Add,Brock Wright,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,12,Add,Browns,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,12,Add,Christian Watson,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,12,Add,Emanuel Wilson,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,12,Add,Harrison Butker,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,12,Add,Jaxson Dart,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,12,Add,Michael Badgley,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,12,Add,Michael Wilson,Free agent,Dylan Sachs,Weekly rosters
+2025,NA,12,Add,Raiders,Free agent,Aidan Shamas,Weekly rosters
+2025,NA,12,Add,Ricky Pearsall,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,12,Add,Tyler Allgeier,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,12,Drop,Calvin Austin III,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,12,Drop,Calvin Ridley,Aidan Shamas,Free agent,Weekly rosters
+2025,NA,12,Drop,Chargers,Ethan Piazza,Free agent,Weekly rosters
+2025,NA,12,Drop,Chiefs,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,12,Drop,Chuba Hubbard,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,12,Drop,Eddy Pineiro,David Loomis,Free agent,Weekly rosters
+2025,NA,12,Drop,Emari Demercado,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,12,Drop,Joe Mixon,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,12,Drop,Kendrick Bourne,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,12,Drop,Kyle Williams,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,12,Drop,Matthew Golden,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,12,Drop,Sam LaPorta,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,12,Drop,Tre Tucker,David Loomis,Free agent,Weekly rosters
+2025,NA,12,Trade,Harrison Mevis,Anthony Perrotti,David Loomis,Weekly rosters
+2025,NA,12,Trade,Jacoby Brissett,Justin Acquarulo,Dylan Sachs,Weekly rosters
+2025,NA,13,Add,Brenton Strange,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,13,Add,Cam Little,Free agent,Rob Miller,Weekly rosters
+2025,NA,13,Add,Chargers,Free agent,David Loomis,Weekly rosters
+2025,NA,13,Add,Devin Neal,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,13,Add,Dolphins,Free agent,Ethan Piazza,Weekly rosters
+2025,NA,13,Add,Isaiah Hodgins,Free agent,Nate Chieffo,Weekly rosters
+2025,NA,13,Add,Luther Burden III,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,13,Add,Tre Tucker,Free agent,Rob Miller,Weekly rosters
+2025,NA,13,Drop,Andy Borregales,Rob Miller,Free agent,Weekly rosters
+2025,NA,13,Drop,Blake Corum,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,13,Drop,Brock Wright,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,13,Drop,Emanuel Wilson,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,13,Drop,Jaguars,Rob Miller,Free agent,Weekly rosters
+2025,NA,13,Drop,Kyler Murray,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,13,Drop,Lions,David Loomis,Free agent,Weekly rosters
+2025,NA,13,Drop,Michael Badgley,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,13,Drop,Ricky Pearsall,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,13,Drop,Wan'Dale Robinson,Nate Chieffo,Free agent,Weekly rosters
+2025,NA,13,Trade,Amon-Ra St. Brown,Nate Chieffo,Rob Miller,Weekly rosters
+2025,NA,13,Trade,Browns,Ethan Piazza,Rob Miller,Weekly rosters
+2025,NA,13,Trade,DK Metcalf,Justin Acquarulo,Aidan Strebel,Weekly rosters
+2025,NA,13,Trade,Dallas Goedert,Nate Chieffo,Rob Miller,Weekly rosters
+2025,NA,13,Trade,Joe Burrow,Nate Chieffo,Rob Miller,Weekly rosters
+2025,NA,13,Trade,Keenan Allen,Rob Miller,Nate Chieffo,Weekly rosters
+2025,NA,13,Trade,Kyle Monangai,Justin Acquarulo,Aidan Strebel,Weekly rosters
+2025,NA,13,Trade,Lamar Jackson,Aidan Strebel,Justin Acquarulo,Weekly rosters
+2025,NA,13,Trade,Mark Andrews,Rob Miller,Nate Chieffo,Weekly rosters
+2025,NA,13,Trade,Nico Collins,Rob Miller,Nate Chieffo,Weekly rosters
+2025,NA,13,Trade,Sam Darnold,Rob Miller,Nate Chieffo,Weekly rosters
+2025,NA,13,Trade,Tony Pollard,Nate Chieffo,Anthony Perrotti,Weekly rosters
+2025,NA,14,Add,Buccaneers,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,14,Add,Chris Rodriguez Jr.,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,14,Add,Chuba Hubbard,Free agent,Adam Chasse,Weekly rosters
+2025,NA,14,Add,Darren Waller,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,14,Add,Emanuel Wilson,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,14,Add,Mike Evans,Free agent,Adam Chasse,Weekly rosters
+2025,NA,14,Add,Titans,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,14,Add,Wan'Dale Robinson,Free agent,David Loomis,Weekly rosters
+2025,NA,14,Drop,Cade Otton,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,14,Drop,DeMario Douglas,David Loomis,Free agent,Weekly rosters
+2025,NA,14,Drop,Falcons,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,14,Drop,Jordan Addison,Adam Chasse,Free agent,Weekly rosters
+2025,NA,14,Drop,Marvin Mims Jr.,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,14,Drop,Tez Johnson,Adam Chasse,Free agent,Weekly rosters
+2025,NA,14,Trade,Brian Thomas Jr.,Adam Chasse,Justin Acquarulo,Weekly rosters
+2025,NA,14,Trade,Devin Neal,Anthony Perrotti,Aidan Strebel,Weekly rosters
+2025,NA,14,Trade,Texans,Aidan Strebel,Adam Chasse,Weekly rosters
+2025,NA,15,Add,Eagles,Free agent,Dylan Sachs,Weekly rosters
+2025,NA,15,Add,Jaguars,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,15,Add,John Metchie III,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,15,Add,Jordan Addison,Free agent,Anthony Perrotti,Weekly rosters
+2025,NA,15,Add,Trevor Lawrence,Free agent,Aidan Strebel,Weekly rosters
+2025,NA,15,Drop,Bhayshul Tuten,Adam Chasse,Free agent,Weekly rosters
+2025,NA,15,Drop,Kimani Vidal,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,15,Drop,Rhamondre Stevenson,Dylan Sachs,Free agent,Weekly rosters
+2025,NA,15,Drop,Titans,Aidan Strebel,Free agent,Weekly rosters
+2025,NA,15,Drop,Trey Benson,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,15,Drop,Troy Franklin,Anthony Perrotti,Free agent,Weekly rosters
+2025,NA,16,Add,Chiefs,Free agent,Rob Miller,Weekly rosters
+2025,NA,16,Add,Eddy Pineiro,Free agent,Dylan Dupre,Weekly rosters
+2025,NA,16,Add,Michael Carter,Free agent,Adam Chasse,Weekly rosters
+2025,NA,16,Add,Will Reichard,Free agent,Adam Chasse,Weekly rosters
+2025,NA,16,Drop,Bam Knight,Adam Chasse,Free agent,Weekly rosters
+2025,NA,16,Drop,Matt Prater,Dylan Dupre,Free agent,Weekly rosters
+2025,NA,16,Drop,Zach Ertz,Rob Miller,Free agent,Weekly rosters
+2025,NA,17,Add,Jake Tonges,Free agent,Justin Acquarulo,Weekly rosters
+2025,NA,17,Add,Lions,Free agent,Rob Miller,Weekly rosters
+2025,NA,17,Add,Rhamondre Stevenson,Free agent,Adam Chasse,Weekly rosters
+2025,NA,17,Drop,Chiefs,Rob Miller,Free agent,Weekly rosters
+2025,NA,17,Drop,Davante Adams,Justin Acquarulo,Free agent,Weekly rosters
+2025,NA,17,Drop,Will Reichard,Adam Chasse,Free agent,Weekly rosters
+2026,2026-08-04,NA,Drop,Rashod Bateman,Rob Miller,Free agent,ESPN feed
+2026,2026-08-04,NA,Drop,Ricky Pearsall,Rob Miller,Free agent,ESPN feed
+2026,2026-08-04,NA,Waiver add,Cyrus Allen,Waivers,Rob Miller,ESPN feed
+2026,2026-08-04,NA,Waiver add,Kyler Murray,Waivers,Rob Miller,ESPN feed
+2026,2026-08-05,NA,Add,Stefon Diggs,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-05,NA,Drop,Mike Washington Jr.,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-22,NA,Add,Dalton Schultz,Free agent,Rob Miller,ESPN feed
+2026,2026-08-22,NA,Drop,James Conner,Rob Miller,Free agent,ESPN feed
+2026,2026-08-24,NA,Add,Kayshon Boutte,Free agent,Ethan Piazza,ESPN feed
+2026,2026-08-24,NA,Add,Keenan Allen,Free agent,Adam Chasse,ESPN feed
+2026,2026-08-24,NA,Add,Mike Washington Jr.,Free agent,Adam Chasse,ESPN feed
+2026,2026-08-24,NA,Drop,Konata Mumpfield,Ethan Piazza,Free agent,ESPN feed
+2026,2026-08-24,NA,Drop,LeQuint Allen Jr.,Adam Chasse,Free agent,ESPN feed
+2026,2026-08-24,NA,Drop,Ulysses Bentley IV,Adam Chasse,Free agent,ESPN feed
+2026,2026-08-25,NA,Add,Braelon Allen,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-08-25,NA,Add,Devaughn Vele,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-08-25,NA,Add,Gunnar Helm,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-25,NA,Add,Jaguars D/ST,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-25,NA,Add,MarShawn Lloyd,Free agent,Aidan Shamas,ESPN feed
+2026,2026-08-25,NA,Drop,Chiefs D/ST,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-25,NA,Drop,Germie Bernard,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-08-25,NA,Drop,Oronde Gadsden,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-25,NA,Drop,Tyreek Hill,Aidan Shamas,Free agent,ESPN feed
+2026,2026-08-25,NA,Trade,Bhayshul Tuten,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-08-25,NA,Trade,Chris Olave,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-08-25,NA,Trade,Drake London,Anthony Perrotti,Aidan Shamas,ESPN feed
+2026,2026-08-25,NA,Trade,RJ Harvey,Anthony Perrotti,Aidan Shamas,ESPN feed
+2026,2026-08-27,NA,Add,Kendre Miller,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-27,NA,Drop,Stefon Diggs,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-28,NA,Add,Brenton Strange,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-28,NA,Add,Kaelon Black,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-28,NA,Drop,Gunnar Helm,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-28,NA,Drop,Kendre Miller,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-29,NA,Add,Chris Bell,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-29,NA,Add,Chris Brooks,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-29,NA,Add,Ray Davis,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-29,NA,Drop,Brenton Strange,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-29,NA,Drop,Chris Bell,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-29,NA,Drop,Devaughn Vele,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-08-29,NA,Drop,Ray Davis,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-29,NA,Waiver add,Stefon Diggs,Waivers,Justin Acquarulo,ESPN feed
+2026,2026-08-30,NA,Add,Malik Davis,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-31,NA,Add,Devaughn Vele,Free agent,Aidan Shamas,ESPN feed
+2026,2026-08-31,NA,Add,James Conner,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-31,NA,Add,Justice Hill,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-08-31,NA,Add,Kaleb Johnson,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-08-31,NA,Add,Pat Freiermuth,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-08-31,NA,Add,Titans D/ST,Free agent,Aidan Shamas,ESPN feed
+2026,2026-08-31,NA,Drop,Malik Davis,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-31,NA,Drop,Stefon Diggs,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-08-31,NA,Drop,Travis Hunter,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-08-31,NA,Dropped after trade,Antonio Williams,Dylan Sachs,Free agent,ESPN feed
+2026,2026-08-31,NA,Dropped after trade,Kaleb Johnson,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-08-31,NA,Trade,Ashton Jeanty,Anthony Perrotti,Justin Acquarulo,ESPN feed
+2026,2026-08-31,NA,Trade,Ashton Jeanty,Justin Acquarulo,Aidan Shamas,ESPN feed
+2026,2026-08-31,NA,Trade,Braelon Allen,Justin Acquarulo,Anthony Perrotti,ESPN feed
+2026,2026-08-31,NA,Trade,Chris Godwin Jr.,Anthony Perrotti,Aidan Shamas,ESPN feed
+2026,2026-08-31,NA,Trade,Courtland Sutton,Anthony Perrotti,Dylan Torre,ESPN feed
+2026,2026-08-31,NA,Trade,Deebo Samuel Sr.,Justin Acquarulo,Aidan Shamas,ESPN feed
+2026,2026-08-31,NA,Trade,Deebo Samuel Sr.,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-08-31,NA,Trade,Jadarian Price,Dylan Sachs,Aidan Shamas,ESPN feed
+2026,2026-08-31,NA,Trade,Jaxon Smith-Njigba,Aidan Shamas,Justin Acquarulo,ESPN feed
+2026,2026-08-31,NA,Trade,Jaylen Waddle,Justin Acquarulo,Aidan Shamas,ESPN feed
+2026,2026-08-31,NA,Trade,Josh Jacobs,Dylan Torre,Aidan Shamas,ESPN feed
+2026,2026-08-31,NA,Trade,Josh Jacobs,Aidan Shamas,Dylan Sachs,ESPN feed
+2026,2026-08-31,NA,Trade,Kenny Gainwell,Dylan Sachs,Aidan Shamas,ESPN feed
+2026,2026-08-31,NA,Trade,Kenny Gainwell,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-08-31,NA,Trade,MarShawn Lloyd,Aidan Shamas,Dylan Sachs,ESPN feed
+2026,2026-08-31,NA,Trade,Michael Wilson,Aidan Shamas,Justin Acquarulo,ESPN feed
+2026,2026-08-31,NA,Trade,Parker Washington,Dylan Torre,Anthony Perrotti,ESPN feed
+2026,2026-08-31,NA,Trade,Parker Washington,Anthony Perrotti,Justin Acquarulo,ESPN feed
+2026,2026-08-31,NA,Trade,RJ Harvey,Aidan Shamas,Justin Acquarulo,ESPN feed
+2026,2026-08-31,NA,Trade,Saquon Barkley,Justin Acquarulo,Anthony Perrotti,ESPN feed
+2026,2026-08-31,NA,Trade,Tank Bigsby,Aidan Shamas,Dylan Sachs,ESPN feed
+2026,2026-08-31,NA,Trade,Tony Pollard,Aidan Shamas,Dylan Torre,ESPN feed
+2026,2026-09-01,NA,Add,Caleb Douglas,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-01,NA,Add,Tyreek Hill,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-09-01,NA,Drop,Keaton Mitchell,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-01,NA,Drop,Pat Freiermuth,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-09-02,NA,Add,Kaleb Johnson,Free agent,David Loomis,ESPN feed
+2026,2026-09-02,NA,Add,Stefon Diggs,Free agent,David Loomis,ESPN feed
+2026,2026-09-02,NA,Drop,Tyrone Tracy Jr.,David Loomis,Free agent,ESPN feed
+2026,2026-09-02,NA,Drop,Xavier Legette,David Loomis,Free agent,ESPN feed
+2026,2026-09-02,NA,Trade,Chris Olave,Anthony Perrotti,Justin Acquarulo,ESPN feed
+2026,2026-09-02,NA,Trade,Jaxon Smith-Njigba,Justin Acquarulo,Anthony Perrotti,ESPN feed
+2026,2026-09-02,NA,Trade,Kaelon Black,Anthony Perrotti,Justin Acquarulo,ESPN feed
+2026,2026-09-02,NA,Trade,Luther Burden III,Justin Acquarulo,Anthony Perrotti,ESPN feed
+2026,2026-09-02,NA,Trade,RJ Harvey,Justin Acquarulo,Anthony Perrotti,ESPN feed
+2026,2026-09-02,NA,Trade,Saquon Barkley,Anthony Perrotti,Justin Acquarulo,ESPN feed
+2026,2026-09-03,NA,Add,George Holani,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-03,NA,Add,Roschon Johnson,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-03,NA,Drop,Deebo Samuel Sr.,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-03,NA,Drop,Roschon Johnson,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-05,NA,Add,Cairo Santos,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-05,NA,Drop,Evan McPherson,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-08,NA,Add,Jets D/ST,Free agent,Dylan Sachs,ESPN feed
+2026,2026-09-08,NA,Drop,Tank Bigsby,Dylan Sachs,Free agent,ESPN feed
+2026,2026-09-13,NA,Add,Keaton Mitchell,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-13,NA,Drop,Braelon Allen,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-16,NA,Add,49ers D/ST,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-16,NA,Add,Dontayvion Wicks,Free agent,David Loomis,ESPN feed
+2026,2026-09-16,NA,Drop,De'Zhaun Stribling,David Loomis,Free agent,ESPN feed
+2026,2026-09-16,NA,Drop,Jaguars D/ST,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-16,NA,Drop,Jalen McMillan,Dylan Sachs,Free agent,ESPN feed
+2026,2026-09-16,NA,Drop,Jordan Mason,Adam Chasse,Free agent,ESPN feed
+2026,2026-09-16,NA,Drop,Kaleb Johnson,David Loomis,Free agent,ESPN feed
+2026,2026-09-16,NA,Drop,Mike Washington Jr.,Adam Chasse,Free agent,ESPN feed
+2026,2026-09-16,NA,Drop,Titans D/ST,Aidan Shamas,Free agent,ESPN feed
+2026,2026-09-16,NA,Waiver add,Braelon Allen,Waivers,David Loomis,ESPN feed
+2026,2026-09-16,NA,Waiver add,Buccaneers D/ST,Waivers,Aidan Shamas,ESPN feed
+2026,2026-09-16,NA,Waiver add,Deebo Samuel Sr.,Waivers,Dylan Sachs,ESPN feed
+2026,2026-09-16,NA,Waiver add,Devin Singletary,Waivers,Adam Chasse,ESPN feed
+2026,2026-09-16,NA,Waiver add,Jonah Coleman,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-09-16,NA,Waiver add,Kalif Raymond,Waivers,Adam Chasse,ESPN feed
+2026,2026-09-16,NA,Waiver add,Mike Gesicki,Waivers,David Loomis,ESPN feed
+2026,2026-09-16,NA,Waiver add,Packers D/ST,Waivers,Rob Miller,ESPN feed
+2026,2026-09-17,NA,Add,Chris Brooks,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-17,NA,Add,Emmett Johnson,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-17,NA,Add,Jordan Mason,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-17,NA,Drop,Jonah Coleman,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-17,NA,Drop,Keaton Mitchell,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-19,NA,Drop,Chris Brooks,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-19,NA,Waiver add,Keaton Mitchell,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-09-20,NA,Add,Chase McLaughlin,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-20,NA,Drop,Cairo Santos,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-23,NA,Add,C.J. Stroud,Free agent,Nate Chieffo,ESPN feed
+2026,2026-09-23,NA,Add,Chiefs D/ST,Free agent,Aidan Shamas,ESPN feed
+2026,2026-09-23,NA,Add,Sam Darnold,Free agent,David Loomis,ESPN feed
+2026,2026-09-23,NA,Add,Samaje Perine,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-23,NA,Add,Tank Bigsby,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-23,NA,Drop,Buccaneers D/ST,Aidan Shamas,Free agent,ESPN feed
+2026,2026-09-23,NA,Drop,Caleb Douglas,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-23,NA,Drop,Chase McLaughlin,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-23,NA,Drop,Chris Godwin Jr.,Aidan Shamas,Free agent,ESPN feed
+2026,2026-09-23,NA,Drop,Dontayvion Wicks,David Loomis,Free agent,ESPN feed
+2026,2026-09-23,NA,Drop,Jaxson Dart,Aidan Shamas,Free agent,ESPN feed
+2026,2026-09-23,NA,Drop,Jerry Jeudy,Dylan Sachs,Free agent,ESPN feed
+2026,2026-09-23,NA,Drop,Jets D/ST,Dylan Sachs,Free agent,ESPN feed
+2026,2026-09-23,NA,Drop,Justice Hill,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-09-23,NA,Drop,Keaton Mitchell,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-23,NA,Dropped after trade,Rachaad White,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-09-23,NA,Trade,Chase Brown,Mike Bonfiglio,Anthony Perrotti,ESPN feed
+2026,2026-09-23,NA,Trade,D'Andre Swift,Anthony Perrotti,Mike Bonfiglio,ESPN feed
+2026,2026-09-23,NA,Trade,Woody Marks,Anthony Perrotti,Mike Bonfiglio,ESPN feed
+2026,2026-09-23,NA,Waiver add,Bryce Young,Waivers,Aidan Shamas,ESPN feed
+2026,2026-09-23,NA,Waiver add,Emanuel Wilson,Waivers,Dylan Sachs,ESPN feed
+2026,2026-09-23,NA,Waiver add,Giants D/ST,Waivers,Dylan Sachs,ESPN feed
+2026,2026-09-23,NA,Waiver add,Jonah Coleman,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-09-23,NA,Waiver add,Pat Freiermuth,Waivers,Justin Acquarulo,ESPN feed
+2026,2026-09-23,NA,Waiver add,Tyler Bass,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-09-23,NA,Waiver add,Vikings D/ST,Waivers,Aidan Shamas,ESPN feed
+2026,2026-09-24,NA,Add,Chris Godwin Jr.,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-24,NA,Add,Kirk Cousins,Free agent,Adam Chasse,ESPN feed
+2026,2026-09-24,NA,Add,Terrance Ferguson,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-09-24,NA,Drop,Baker Mayfield,Adam Chasse,Free agent,ESPN feed
+2026,2026-09-24,NA,Drop,Jakobi Meyers,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-24,NA,Drop,Pat Freiermuth,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-09-25,NA,Drop,Jonah Coleman,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-25,NA,Waiver add,Rachaad White,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-09-26,NA,Trade,D'Andre Swift,Mike Bonfiglio,Justin Acquarulo,ESPN feed
+2026,2026-09-26,NA,Trade,DK Metcalf,Mike Bonfiglio,Justin Acquarulo,ESPN feed
+2026,2026-09-26,NA,Trade,George Pickens,Justin Acquarulo,Mike Bonfiglio,ESPN feed
+2026,2026-09-26,NA,Trade,Michael Wilson,Justin Acquarulo,Mike Bonfiglio,ESPN feed
+2026,2026-09-26,NA,Trade,Puka Nacua,Mike Bonfiglio,Justin Acquarulo,ESPN feed
+2026,2026-09-26,NA,Trade,Saquon Barkley,Justin Acquarulo,Mike Bonfiglio,ESPN feed
+2026,2026-09-27,NA,Add,Daniel Carlson,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-27,NA,Add,Dontayvion Wicks,Free agent,Mike Bonfiglio,ESPN feed
+2026,2026-09-27,NA,Add,Panthers D/ST,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-09-27,NA,Add,Rashod Bateman,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-27,NA,Drop,Ja'Kobi Lane,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-09-27,NA,Drop,Samaje Perine,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-27,NA,Drop,Tyler Bass,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-09-30,NA,Add,Caleb Douglas,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-09-30,NA,Add,Commanders D/ST,Free agent,Mike Bonfiglio,ESPN feed
+2026,2026-09-30,NA,Add,Zach Charbonnet,Free agent,Mike Bonfiglio,ESPN feed
+2026,2026-09-30,NA,Drop,Chiefs D/ST,Aidan Shamas,Free agent,ESPN feed
+2026,2026-09-30,NA,Drop,Devin Singletary,Adam Chasse,Free agent,ESPN feed
+2026,2026-09-30,NA,Drop,Jadarian Price,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-09-30,NA,Drop,Ka'imi Fairbairn,Aidan Shamas,Free agent,ESPN feed
+2026,2026-09-30,NA,Drop,Lions D/ST,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-09-30,NA,Drop,Makai Lemon,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-09-30,NA,Drop,Patriots D/ST,Dylan Sachs,Free agent,ESPN feed
+2026,2026-09-30,NA,Trade,Drake London,Aidan Shamas,Mike Bonfiglio,ESPN feed
+2026,2026-09-30,NA,Trade,Garrett Wilson,Mike Bonfiglio,Aidan Shamas,ESPN feed
+2026,2026-09-30,NA,Trade,George Pickens,Mike Bonfiglio,Aidan Shamas,ESPN feed
+2026,2026-09-30,NA,Trade,Jadarian Price,Aidan Shamas,Mike Bonfiglio,ESPN feed
+2026,2026-09-30,NA,Waiver add,Bills D/ST,Waivers,Dylan Sachs,ESPN feed
+2026,2026-09-30,NA,Waiver add,Jakobi Meyers,Waivers,Aidan Shamas,ESPN feed
+2026,2026-09-30,NA,Waiver add,Kendre Miller,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-09-30,NA,Waiver add,Malik Washington,Waivers,Adam Chasse,ESPN feed
+2026,2026-09-30,NA,Waiver add,Ollie Gordon II,Waivers,Mike Bonfiglio,ESPN feed
+2026,2026-09-30,NA,Waiver add,Pat Freiermuth,Waivers,Justin Acquarulo,ESPN feed
+2026,2026-09-30,NA,Waiver add,Spencer Shrader,Waivers,Aidan Shamas,ESPN feed
+2026,2026-10-01,NA,Add,De'Zhaun Stribling,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-01,NA,Add,Isaiah Davis,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-10-01,NA,Add,Mack Hollins,Free agent,Rob Miller,ESPN feed
+2026,2026-10-01,NA,Add,Makai Lemon,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-01,NA,Add,Marcus Mariota,Free agent,Dylan Sachs,ESPN feed
+2026,2026-10-01,NA,Add,Will Reichard,Free agent,Adam Chasse,ESPN feed
+2026,2026-10-01,NA,Drop,Caleb Douglas,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-01,NA,Drop,De'Zhaun Stribling,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-01,NA,Drop,Jason Myers,Adam Chasse,Free agent,ESPN feed
+2026,2026-10-01,NA,Drop,MarShawn Lloyd,Dylan Sachs,Free agent,ESPN feed
+2026,2026-10-01,NA,Dropped after trade,Tank Bigsby,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-01,NA,Trade,Amon-Ra St. Brown,Nate Chieffo,Anthony Perrotti,ESPN feed
+2026,2026-10-01,NA,Trade,Ashton Jeanty,Aidan Shamas,Rob Miller,ESPN feed
+2026,2026-10-01,NA,Trade,DJ Moore,Nate Chieffo,Anthony Perrotti,ESPN feed
+2026,2026-10-01,NA,Trade,Dalton Schultz,Rob Miller,Aidan Shamas,ESPN feed
+2026,2026-10-01,NA,Trade,David Montgomery,Nate Chieffo,Anthony Perrotti,ESPN feed
+2026,2026-10-01,NA,Trade,James Cook III,Rob Miller,Aidan Shamas,ESPN feed
+2026,2026-10-01,NA,Trade,Jaxon Smith-Njigba,Anthony Perrotti,Nate Chieffo,ESPN feed
+2026,2026-10-01,NA,Trade,Luther Burden III,Anthony Perrotti,Nate Chieffo,ESPN feed
+2026,2026-10-01,NA,Trade,T.J. Hockenson,Aidan Shamas,Rob Miller,ESPN feed
+2026,2026-10-02,NA,Add,George Holani,Free agent,Dylan Dupre,ESPN feed
+2026,2026-10-02,NA,Add,Jauan Jennings,Free agent,Rob Miller,ESPN feed
+2026,2026-10-02,NA,Add,Ryan Flournoy,Free agent,Dylan Dupre,ESPN feed
+2026,2026-10-02,NA,Waiver add,Jadarian Price,Waivers,Rob Miller,ESPN feed
+2026,2026-10-03,NA,Add,Packers D/ST,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-03,NA,Drop,49ers D/ST,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-05,NA,Add,Joe Mixon,Free agent,Nate Chieffo,ESPN feed
+2026,2026-10-06,NA,Trade,Mark Andrews,Adam Chasse,Mike Bonfiglio,ESPN feed
+2026,2026-10-06,NA,Trade,Woody Marks,Mike Bonfiglio,Adam Chasse,ESPN feed
+2026,2026-10-07,NA,Add,Jaguars D/ST,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-10-07,NA,Add,Jets D/ST,Free agent,Mike Bonfiglio,ESPN feed
+2026,2026-10-07,NA,Add,MarShawn Lloyd,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-07,NA,Add,Matt Gay,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-10-07,NA,Add,Roman Wilson,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-07,NA,Drop,Bills D/ST,Dylan Sachs,Free agent,ESPN feed
+2026,2026-10-07,NA,Drop,Brian Robinson Jr.,Nate Chieffo,Free agent,ESPN feed
+2026,2026-10-07,NA,Drop,Chris Rodriguez Jr.,Dylan Dupre,Free agent,ESPN feed
+2026,2026-10-07,NA,Drop,Commanders D/ST,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-10-07,NA,Drop,Marvin Harrison Jr.,Dylan Dupre,Free agent,ESPN feed
+2026,2026-10-07,NA,Drop,Packers D/ST,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-07,NA,Drop,Pat Freiermuth,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-10-07,NA,Waiver add,Aaron Rodgers,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-10-07,NA,Waiver add,Bengals D/ST,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-10-07,NA,Waiver add,Brenton Strange,Waivers,Justin Acquarulo,ESPN feed
+2026,2026-10-07,NA,Waiver add,Cowboys D/ST,Waivers,Dylan Sachs,ESPN feed
+2026,2026-10-07,NA,Waiver add,Ka'imi Fairbairn,Waivers,Nate Chieffo,ESPN feed
+2026,2026-10-07,NA,Waiver add,Keon Coleman,Waivers,Dylan Dupre,ESPN feed
+2026,2026-10-07,NA,Waiver add,Will Shipley,Waivers,Dylan Dupre,ESPN feed
+2026,2026-10-08,NA,Add,Evan McPherson,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-08,NA,Add,Keaton Mitchell,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-08,NA,Add,Tyler Higbee,Free agent,Adam Chasse,ESPN feed
+2026,2026-10-08,NA,Drop,Daniel Carlson,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-08,NA,Drop,MarShawn Lloyd,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-08,NA,Drop,Roman Wilson,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-08,NA,Drop,Tyjae Spears,Ethan Piazza,Free agent,ESPN feed
+2026,2026-10-08,NA,Waiver add,Brian Robinson Jr.,Waivers,Ethan Piazza,ESPN feed
+2026,2026-10-08,NA,Waiver add,Chris Rodriguez Jr.,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-10-10,NA,Add,Jacoby Brissett,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-10,NA,Add,Marvin Harrison Jr.,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-10,NA,Add,Mike Washington Jr.,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-10,NA,Drop,Aaron Rodgers,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-10,NA,Drop,Emmett Johnson,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-10,NA,Drop,Makai Lemon,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-11,NA,Add,Falcons D/ST,Free agent,Adam Chasse,ESPN feed
+2026,2026-10-11,NA,Add,Roman Wilson,Free agent,Rob Miller,ESPN feed
+2026,2026-10-11,NA,Drop,Tyler Higbee,Adam Chasse,Free agent,ESPN feed
+2026,2026-10-14,NA,Add,49ers D/ST,Free agent,Adam Chasse,ESPN feed
+2026,2026-10-14,NA,Add,Aaron Rodgers,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-10-14,NA,Add,Dameon Pierce,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-14,NA,Add,Jason Myers,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-14,NA,Add,Michael Mayer,Free agent,Aidan Shamas,ESPN feed
+2026,2026-10-14,NA,Add,Nick Folk,Free agent,David Loomis,ESPN feed
+2026,2026-10-14,NA,Drop,Bengals D/ST,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Bo Nix,Adam Chasse,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Brian Thomas Jr.,David Loomis,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Dalton Schultz,Aidan Shamas,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Evan McPherson,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Falcons D/ST,Adam Chasse,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Harrison Mevis,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Kayshon Boutte,Ethan Piazza,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Marcus Mariota,Dylan Sachs,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Mike Washington Jr.,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Rico Dowdle,Dylan Dupre,Free agent,ESPN feed
+2026,2026-10-14,NA,Drop,Roman Wilson,Rob Miller,Free agent,ESPN feed
+2026,2026-10-14,NA,Waiver add,Chiefs D/ST,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-10-14,NA,Waiver add,Chris Boswell,Waivers,Adam Chasse,ESPN feed
+2026,2026-10-14,NA,Waiver add,Dominic Zvada,Waivers,Mike Bonfiglio,ESPN feed
+2026,2026-10-14,NA,Waiver add,Germie Bernard,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-10-14,NA,Waiver add,Jameis Winston,Waivers,Ethan Piazza,ESPN feed
+2026,2026-10-14,NA,Waiver add,MarShawn Lloyd,Waivers,Dylan Dupre,ESPN feed
+2026,2026-10-14,NA,Waiver add,Pat Freiermuth,Waivers,Rob Miller,ESPN feed
+2026,2026-10-14,NA,Waiver add,Patriots D/ST,Waivers,Dylan Sachs,ESPN feed
+2026,2026-10-15,NA,Add,DeMario Douglas,Free agent,Dylan Sachs,ESPN feed
+2026,2026-10-15,NA,Add,Makai Lemon,Free agent,Rob Miller,ESPN feed
+2026,2026-10-15,NA,Add,Panthers D/ST,Free agent,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Drop,Cowboys D/ST,Dylan Sachs,Free agent,ESPN feed
+2026,2026-10-15,NA,Drop,Michael Mayer,Aidan Shamas,Free agent,ESPN feed
+2026,2026-10-15,NA,Dropped after trade,Texans D/ST,Aidan Shamas,Free agent,ESPN feed
+2026,2026-10-15,NA,Trade,Adonai Mitchell,Aidan Shamas,Dylan Sachs,ESPN feed
+2026,2026-10-15,NA,Trade,Ashton Jeanty,Rob Miller,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Trade,Bryce Young,Aidan Shamas,Rob Miller,ESPN feed
+2026,2026-10-15,NA,Trade,Bucky Irving,Aidan Shamas,Rob Miller,ESPN feed
+2026,2026-10-15,NA,Trade,DeVonta Smith,Rob Miller,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Trade,Deebo Samuel Sr.,Dylan Sachs,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Trade,Germie Bernard,Anthony Perrotti,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Trade,Germie Bernard,Aidan Shamas,Dylan Sachs,ESPN feed
+2026,2026-10-15,NA,Trade,Ja'Marr Chase,Dylan Torre,Adam Chasse,ESPN feed
+2026,2026-10-15,NA,Trade,Ja'Marr Chase,Adam Chasse,Dylan Torre,ESPN feed
+2026,2026-10-15,NA,Trade,Jakobi Meyers,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-10-15,NA,Trade,James Cook III,Aidan Shamas,Dylan Sachs,ESPN feed
+2026,2026-10-15,NA,Trade,Jaylen Waddle,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-10-15,NA,Trade,Jeremiyah Love,Dylan Sachs,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Trade,Kyler Murray,Rob Miller,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Trade,Lamar Jackson,Anthony Perrotti,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Trade,Marvin Harrison Jr.,Anthony Perrotti,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Trade,Mike Evans,Adam Chasse,Dylan Torre,ESPN feed
+2026,2026-10-15,NA,Trade,Mike Evans,Dylan Torre,Adam Chasse,ESPN feed
+2026,2026-10-15,NA,Trade,Rhamondre Stevenson,Adam Chasse,Dylan Torre,ESPN feed
+2026,2026-10-15,NA,Trade,Rhamondre Stevenson,Dylan Torre,Adam Chasse,ESPN feed
+2026,2026-10-15,NA,Trade,T.J. Hockenson,Rob Miller,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Trade,Tetairoa McMillan,Dylan Sachs,Aidan Shamas,ESPN feed
+2026,2026-10-15,NA,Trade,Tetairoa McMillan,Aidan Shamas,Rob Miller,ESPN feed
+2026,2026-10-15,NA,Trade,Trevor Lawrence,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-10-15,NA,Trade,Tyler Allgeier,Dylan Torre,Adam Chasse,ESPN feed
+2026,2026-10-15,NA,Trade,Tyler Allgeier,Adam Chasse,Dylan Torre,ESPN feed
+2026,2026-10-15,NA,Trade,Woody Marks,Adam Chasse,Dylan Torre,ESPN feed
+2026,2026-10-15,NA,Trade,Woody Marks,Dylan Torre,Adam Chasse,ESPN feed
+2026,2026-10-16,NA,Add,Daniel Jones,Free agent,Aidan Shamas,ESPN feed
+2026,2026-10-16,NA,Add,Kendre Miller,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-10-16,NA,Add,Rachaad White,Free agent,Aidan Shamas,ESPN feed
+2026,2026-10-16,NA,Drop,Deebo Samuel Sr.,Aidan Shamas,Free agent,ESPN feed
+2026,2026-10-16,NA,Drop,Jacory Croskey-Merritt,Aidan Shamas,Free agent,ESPN feed
+2026,2026-10-16,NA,Drop,Jaguars D/ST,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-10-17,NA,Add,Pierre Strong Jr.,Free agent,Mike Bonfiglio,ESPN feed
+2026,2026-10-17,NA,Drop,Quentin Johnston,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-10-18,NA,Add,Jaleel McLaughlin,Free agent,Mike Bonfiglio,ESPN feed
+2026,2026-10-18,NA,Add,Najee Harris,Free agent,Rob Miller,ESPN feed
+2026,2026-10-18,NA,Drop,Keaton Mitchell,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-18,NA,Drop,Kyle Pitts Sr.,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-10-18,NA,Waiver add,Jacory Croskey-Merritt,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-10-21,NA,Add,Cowboys D/ST,Free agent,Ethan Piazza,ESPN feed
+2026,2026-10-21,NA,Add,Dylan Sampson,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-21,NA,Add,Emmett Johnson,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-21,NA,Add,Samaje Perine,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-10-21,NA,Add,Titans D/ST,Free agent,Dylan Torre,ESPN feed
+2026,2026-10-21,NA,Drop,Bo Nix,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-21,NA,Drop,Chris Boswell,Adam Chasse,Free agent,ESPN feed
+2026,2026-10-21,NA,Drop,Chris Rodriguez Jr.,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-21,NA,Drop,Eagles D/ST,Dylan Torre,Free agent,ESPN feed
+2026,2026-10-21,NA,Drop,Giants D/ST,Dylan Sachs,Free agent,ESPN feed
+2026,2026-10-21,NA,Drop,Jaleel McLaughlin,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-10-21,NA,Drop,Jalen Hurts,Rob Miller,Free agent,ESPN feed
+2026,2026-10-21,NA,Drop,Kalif Raymond,Adam Chasse,Free agent,ESPN feed
+2026,2026-10-21,NA,Drop,Kendre Miller,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-10-21,NA,Drop,Najee Harris,Rob Miller,Free agent,ESPN feed
+2026,2026-10-21,NA,Trade,49ers D/ST,Adam Chasse,Justin Acquarulo,ESPN feed
+2026,2026-10-21,NA,Trade,49ers D/ST,Justin Acquarulo,Adam Chasse,ESPN feed
+2026,2026-10-21,NA,Trade,Alec Pierce,Justin Acquarulo,Adam Chasse,ESPN feed
+2026,2026-10-21,NA,Trade,Brenton Strange,Justin Acquarulo,Adam Chasse,ESPN feed
+2026,2026-10-21,NA,Trade,Dak Prescott,Justin Acquarulo,Anthony Perrotti,ESPN feed
+2026,2026-10-21,NA,Trade,Ladd McConkey,Adam Chasse,Justin Acquarulo,ESPN feed
+2026,2026-10-21,NA,Trade,RJ Harvey,Anthony Perrotti,Justin Acquarulo,ESPN feed
+2026,2026-10-21,NA,Trade,Travis Etienne Jr.,Justin Acquarulo,Anthony Perrotti,ESPN feed
+2026,2026-10-21,NA,Trade,Trevor Lawrence,Anthony Perrotti,Justin Acquarulo,ESPN feed
+2026,2026-10-21,NA,Waiver add,Bo Nix,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-10-21,NA,Waiver add,Chad Ryland,Waivers,Dylan Torre,ESPN feed
+2026,2026-10-21,NA,Waiver add,Chase McLaughlin,Waivers,Rob Miller,ESPN feed
+2026,2026-10-21,NA,Waiver add,Chris Godwin Jr.,Waivers,Ethan Piazza,ESPN feed
+2026,2026-10-21,NA,Waiver add,J.J. McCarthy,Waivers,Adam Chasse,ESPN feed
+2026,2026-10-21,NA,Waiver add,Kyle Pitts Sr.,Waivers,Mike Bonfiglio,ESPN feed
+2026,2026-10-21,NA,Waiver add,Omar Cooper Jr.,Waivers,Adam Chasse,ESPN feed
+2026,2026-10-21,NA,Waiver add,Rico Dowdle,Waivers,Rob Miller,ESPN feed
+2026,2026-10-21,NA,Waiver add,Texans D/ST,Waivers,Dylan Sachs,ESPN feed
+2026,2026-10-22,NA,Add,Bo Nix,Free agent,Aidan Shamas,ESPN feed
+2026,2026-10-22,NA,Add,Roschon Johnson,Free agent,Aidan Shamas,ESPN feed
+2026,2026-10-22,NA,Drop,Bo Nix,Aidan Shamas,Free agent,ESPN feed
+2026,2026-10-22,NA,Drop,Daniel Jones,Aidan Shamas,Free agent,ESPN feed
+2026,2026-10-23,NA,Add,Christian Kirk,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-10-23,NA,Drop,Emanuel Wilson,Dylan Sachs,Free agent,ESPN feed
+2026,2026-10-23,NA,Waiver add,Kendre Miller,Waivers,Dylan Sachs,ESPN feed
+2026,2026-10-24,NA,Add,Emanuel Wilson,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-24,NA,Drop,Dylan Sampson,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-25,NA,Add,Ted Hurst III,Free agent,Ethan Piazza,ESPN feed
+2026,2026-10-28,NA,Add,Bengals D/ST,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-28,NA,Add,Chris Boswell,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-10-28,NA,Add,Tyler Bass,Free agent,David Loomis,ESPN feed
+2026,2026-10-28,NA,Add,Tyler Higbee,Free agent,David Loomis,ESPN feed
+2026,2026-10-28,NA,Drop,49ers D/ST,Adam Chasse,Free agent,ESPN feed
+2026,2026-10-28,NA,Drop,Chiefs D/ST,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-28,NA,Drop,Cowboys D/ST,Ethan Piazza,Free agent,ESPN feed
+2026,2026-10-28,NA,Drop,Jake Bates,David Loomis,Free agent,ESPN feed
+2026,2026-10-28,NA,Drop,Jake Ferguson,David Loomis,Free agent,ESPN feed
+2026,2026-10-28,NA,Drop,Matt Gay,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-10-28,NA,Drop,Panthers D/ST,Aidan Shamas,Free agent,ESPN feed
+2026,2026-10-28,NA,Drop,Ravens D/ST,Adam Chasse,Free agent,ESPN feed
+2026,2026-10-28,NA,Drop,Roschon Johnson,Aidan Shamas,Free agent,ESPN feed
+2026,2026-10-28,NA,Waiver add,Antonio Williams,Waivers,Adam Chasse,ESPN feed
+2026,2026-10-28,NA,Waiver add,Commanders D/ST,Waivers,Aidan Shamas,ESPN feed
+2026,2026-10-28,NA,Waiver add,Jaguars D/ST,Waivers,Adam Chasse,ESPN feed
+2026,2026-10-28,NA,Waiver add,Jonah Coleman,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-10-28,NA,Waiver add,Keaton Mitchell,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-10-28,NA,Waiver add,Mason Taylor,Waivers,Ethan Piazza,ESPN feed
+2026,2026-10-28,NA,Waiver add,Seth McGowan,Waivers,Aidan Shamas,ESPN feed
+2026,2026-10-29,NA,Add,Bears D/ST,Free agent,Dylan Torre,ESPN feed
+2026,2026-10-29,NA,Add,Caleb Douglas,Free agent,David Loomis,ESPN feed
+2026,2026-10-29,NA,Drop,Nick Folk,David Loomis,Free agent,ESPN feed
+2026,2026-10-29,NA,Drop,Titans D/ST,Dylan Torre,Free agent,ESPN feed
+2026,2026-10-30,NA,Add,Chig Okonkwo,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-30,NA,Add,Elijah Mitchell,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-10-30,NA,Add,Emanuel Wilson,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-10-30,NA,Add,Jason Sanders,Free agent,Mike Bonfiglio,ESPN feed
+2026,2026-10-30,NA,Add,Lions D/ST,Free agent,Mike Bonfiglio,ESPN feed
+2026,2026-10-30,NA,Add,Matt Gay,Free agent,Dylan Sachs,ESPN feed
+2026,2026-10-30,NA,Drop,Dominic Zvada,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-10-30,NA,Drop,Elijah Mitchell,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-10-30,NA,Drop,Jets D/ST,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-10-30,NA,Drop,Samaje Perine,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-10-30,NA,Drop,Texans D/ST,Dylan Sachs,Free agent,ESPN feed
+2026,2026-10-30,NA,Dropped after trade,Aaron Rodgers,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-10-30,NA,Trade,Bhayshul Tuten,Anthony Perrotti,Aidan Shamas,ESPN feed
+2026,2026-10-30,NA,Trade,Bhayshul Tuten,Aidan Shamas,Justin Acquarulo,ESPN feed
+2026,2026-10-30,NA,Trade,D'Andre Swift,Justin Acquarulo,Anthony Perrotti,ESPN feed
+2026,2026-10-30,NA,Trade,DK Metcalf,Justin Acquarulo,Anthony Perrotti,ESPN feed
+2026,2026-10-30,NA,Trade,Devaughn Vele,Aidan Shamas,Mike Bonfiglio,ESPN feed
+2026,2026-10-30,NA,Trade,Emanuel Wilson,Justin Acquarulo,Aidan Shamas,ESPN feed
+2026,2026-10-30,NA,Trade,Garrett Wilson,Aidan Shamas,Mike Bonfiglio,ESPN feed
+2026,2026-10-30,NA,Trade,Jaylen Waddle,Anthony Perrotti,Justin Acquarulo,ESPN feed
+2026,2026-10-30,NA,Trade,Jeremiyah Love,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-10-30,NA,Trade,Jonah Coleman,Anthony Perrotti,Aidan Shamas,ESPN feed
+2026,2026-10-30,NA,Trade,Jordan Mason,Anthony Perrotti,Justin Acquarulo,ESPN feed
+2026,2026-10-30,NA,Trade,Michael Wilson,Mike Bonfiglio,Aidan Shamas,ESPN feed
+2026,2026-10-30,NA,Trade,Puka Nacua,Justin Acquarulo,Aidan Shamas,ESPN feed
+2026,2026-10-30,NA,Trade,Rachaad White,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-10-30,NA,Trade,Saquon Barkley,Mike Bonfiglio,Aidan Shamas,ESPN feed
+2026,2026-10-30,NA,Trade,Tee Higgins,Anthony Perrotti,Justin Acquarulo,ESPN feed
+2026,2026-10-30,NA,Trade,Trey McBride,Aidan Shamas,Justin Acquarulo,ESPN feed
+2026,2026-11-01,NA,Add,Corey Kiner,Free agent,Dylan Dupre,ESPN feed
+2026,2026-11-02,NA,Add,Giants D/ST,Free agent,Aidan Shamas,ESPN feed
+2026,2026-11-02,NA,Drop,Emanuel Wilson,Aidan Shamas,Free agent,ESPN feed
+2026,2026-11-03,NA,Dropped after trade,Kenyon Sadiq,Mike Bonfiglio,Free agent,ESPN feed
+2026,2026-11-03,NA,Trade,Breece Hall,Dylan Torre,Justin Acquarulo,ESPN feed
+2026,2026-11-03,NA,Trade,Jalen Coker,Mike Bonfiglio,Dylan Dupre,ESPN feed
+2026,2026-11-03,NA,Trade,Jaylen Waddle,Justin Acquarulo,Dylan Torre,ESPN feed
+2026,2026-11-03,NA,Trade,Tyler Warren,Dylan Dupre,Mike Bonfiglio,ESPN feed
+2026,2026-11-04,NA,Add,Devin Singletary,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-11-04,NA,Add,Jake Bates,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-11-04,NA,Add,Saints D/ST,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-11-04,NA,Drop,Bengals D/ST,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-11-04,NA,Drop,Commanders D/ST,Aidan Shamas,Free agent,ESPN feed
+2026,2026-11-04,NA,Drop,Dallas Goedert,Justin Acquarulo,Free agent,ESPN feed
+2026,2026-11-04,NA,Drop,Kendre Miller,Dylan Sachs,Free agent,ESPN feed
+2026,2026-11-04,NA,Drop,Lamar Jackson,Aidan Shamas,Free agent,ESPN feed
+2026,2026-11-04,NA,Drop,Tyler Loop,Ethan Piazza,Free agent,ESPN feed
+2026,2026-11-04,NA,Dropped after trade,George Holani,Dylan Dupre,Free agent,ESPN feed
+2026,2026-11-04,NA,Trade,Brock Purdy,Dylan Dupre,Rob Miller,ESPN feed
+2026,2026-11-04,NA,Trade,Bryce Young,Rob Miller,Dylan Dupre,ESPN feed
+2026,2026-11-04,NA,Trade,Jadarian Price,Rob Miller,Dylan Dupre,ESPN feed
+2026,2026-11-04,NA,Waiver add,Deebo Samuel Sr.,Waivers,Dylan Sachs,ESPN feed
+2026,2026-11-04,NA,Waiver add,Dominic Zvada,Waivers,Ethan Piazza,ESPN feed
+2026,2026-11-04,NA,Waiver add,Elijah Mitchell,Waivers,Aidan Shamas,ESPN feed
+2026,2026-11-04,NA,Waiver add,Malik Willis,Waivers,Aidan Shamas,ESPN feed
+2026,2026-11-04,NA,Waiver add,Mike Washington Jr.,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-11-04,NA,Waiver add,Texans D/ST,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-11-05,NA,Add,Chris Rodriguez Jr.,Free agent,David Loomis,ESPN feed
+2026,2026-11-05,NA,Add,Dylan Sampson,Free agent,Anthony Perrotti,ESPN feed
+2026,2026-11-05,NA,Drop,Chig Okonkwo,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-11-05,NA,Drop,Sam Darnold,David Loomis,Free agent,ESPN feed
+2026,2026-11-06,NA,Add,Kendre Miller,Free agent,Rob Miller,ESPN feed
+2026,2026-11-06,NA,Add,Treylon Burks,Free agent,Dylan Sachs,ESPN feed
+2026,2026-11-06,NA,Drop,Dylan Sampson,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-11-06,NA,Drop,Eddy Pineiro,Dylan Sachs,Free agent,ESPN feed
+2026,2026-11-06,NA,Trade,Ashton Jeanty,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-11-06,NA,Trade,Chase Brown,Anthony Perrotti,Aidan Shamas,ESPN feed
+2026,2026-11-06,NA,Trade,DK Metcalf,Anthony Perrotti,Aidan Shamas,ESPN feed
+2026,2026-11-06,NA,Trade,DeVonta Smith,Aidan Shamas,Anthony Perrotti,ESPN feed
+2026,2026-11-06,NA,Waiver add,Dallas Goedert,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-11-08,NA,Add,Demarcus Robinson,Free agent,Aidan Shamas,ESPN feed
+2026,2026-11-08,NA,Add,Dylan Sampson,Free agent,Rob Miller,ESPN feed
+2026,2026-11-08,NA,Add,Kenny Gainwell,Free agent,Rob Miller,ESPN feed
+2026,2026-11-08,NA,Drop,Kendre Miller,Rob Miller,Free agent,ESPN feed
+2026,2026-11-08,NA,Drop,Kenny Gainwell,Rob Miller,Free agent,ESPN feed
+2026,2026-11-08,NA,Drop,Kyler Murray,Aidan Shamas,Free agent,ESPN feed
+2026,2026-11-11,NA,Add,Austin Ekeler,Free agent,Aidan Shamas,ESPN feed
+2026,2026-11-11,NA,Add,Bills D/ST,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-11-11,NA,Add,Chris Boswell,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-11-11,NA,Add,Konata Mumpfield,Free agent,Justin Acquarulo,ESPN feed
+2026,2026-11-11,NA,Add,Malachi Fields,Free agent,Ethan Piazza,ESPN feed
+2026,2026-11-11,NA,Add,Pat Bryant,Free agent,Aidan Shamas,ESPN feed
+2026,2026-11-11,NA,Drop,Bears D/ST,Dylan Torre,Free agent,ESPN feed
+2026,2026-11-11,NA,Drop,Demarcus Robinson,Aidan Shamas,Free agent,ESPN feed
+2026,2026-11-11,NA,Drop,Elijah Mitchell,Aidan Shamas,Free agent,ESPN feed
+2026,2026-11-11,NA,Drop,Giants D/ST,Aidan Shamas,Free agent,ESPN feed
+2026,2026-11-11,NA,Drop,Malik Willis,Aidan Shamas,Free agent,ESPN feed
+2026,2026-11-11,NA,Drop,Mason Taylor,Ethan Piazza,Free agent,ESPN feed
+2026,2026-11-11,NA,Dropped after trade,Calvin Ridley,Dylan Dupre,Free agent,ESPN feed
+2026,2026-11-11,NA,Trade,Adonai Mitchell,Dylan Sachs,Dylan Dupre,ESPN feed
+2026,2026-11-11,NA,Trade,Deebo Samuel Sr.,Dylan Sachs,Dylan Dupre,ESPN feed
+2026,2026-11-11,NA,Trade,Jadarian Price,Dylan Dupre,Dylan Sachs,ESPN feed
+2026,2026-11-11,NA,Waiver add,Audric Estime,Waivers,Dylan Sachs,ESPN feed
+2026,2026-11-11,NA,Waiver add,Drew Lock,Waivers,Aidan Shamas,ESPN feed
+2026,2026-11-11,NA,Waiver add,Packers D/ST,Waivers,Dylan Torre,ESPN feed
+2026,2026-11-11,NA,Waiver add,Ravens D/ST,Waivers,Aidan Shamas,ESPN feed
+2026,2026-11-11,NA,Waiver add,Tutu Atwell,Waivers,Aidan Shamas,ESPN feed
+2026,2026-11-12,NA,Add,Chiefs D/ST,Free agent,David Loomis,ESPN feed
+2026,2026-11-12,NA,Add,Chig Okonkwo,Free agent,Aidan Shamas,ESPN feed
+2026,2026-11-12,NA,Add,Darren Waller,Free agent,Aidan Shamas,ESPN feed
+2026,2026-11-12,NA,Drop,Emmett Johnson,Anthony Perrotti,Free agent,ESPN feed
+2026,2026-11-12,NA,Drop,Marvin Harrison Jr.,Aidan Shamas,Free agent,ESPN feed
+2026,2026-11-12,NA,Drop,Seth McGowan,Aidan Shamas,Free agent,ESPN feed
+2026,2026-11-12,NA,Drop,Treylon Burks,Dylan Sachs,Free agent,ESPN feed
+2026,2026-11-12,NA,Drop,Tyler Higbee,David Loomis,Free agent,ESPN feed
+2026,2026-11-12,NA,Waiver add,Giants D/ST,Waivers,Dylan Sachs,ESPN feed
+2026,2026-11-12,NA,Waiver add,Jordan Mason,Waivers,Anthony Perrotti,ESPN feed
+2026,2026-11-13,NA,Drop,Matt Gay,Dylan Sachs,Free agent,ESPN feed
+2026,2026-11-13,NA,Waiver add,Jake Bates,Waivers,Dylan Sachs,ESPN feed

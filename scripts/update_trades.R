@@ -66,9 +66,38 @@ if (new_rows < old_rows) {
   )
 }
 
+# The transaction log uses the same feed for this season. Other seasons
+# keep their rows from the production log, rebuilt from weekly rosters.
+txn_production <- file.path("data", "fantasy_transactions.csv")
+txn_candidate <- tempfile(fileext = ".csv")
+
+txn_env <- new.env()
+source("scripts/build_transaction_log.R", local = txn_env)
+
+txn_log <- txn_env$build_transaction_log(
+  2022:2026,
+  exact_json = setNames(list(raw_json), as.character(season))
+)
+write.csv(txn_log, txn_candidate, row.names = FALSE)
+
+new_txn_rows <- nrow(txn_log)
+old_txn_rows <- if (file.exists(txn_production)) nrow(read.csv(txn_production)) else 0
+
+message("Transaction rows: current file ", old_txn_rows, ", rebuilt ", new_txn_rows)
+
+if (new_txn_rows < old_txn_rows) {
+  stop(
+    "The rebuilt transaction log has fewer rows (", new_txn_rows, ") than the current file (",
+    old_txn_rows, "). Nothing was changed.",
+    call. = FALSE
+  )
+}
+
 if (dry_run) {
-  message("DRY_RUN is true. Validation passed; the CSV was not changed.")
+  message("DRY_RUN is true. Validation passed; the CSVs were not changed.")
 } else {
   file.copy(candidate_csv, production_csv, overwrite = TRUE)
   message("Updated ", production_csv, " with ", new_rows, " rows.")
+  file.copy(txn_candidate, txn_production, overwrite = TRUE)
+  message("Updated ", txn_production, " with ", new_txn_rows, " rows.")
 }

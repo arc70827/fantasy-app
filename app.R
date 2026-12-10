@@ -201,6 +201,29 @@ datatable_simple <- function(data, page_length = 5, selection = "none") {
   )
 }
 
+# Long lists the user scrolls through: page controls, page size choice,
+# and a search box. datatable_simple hides paging, so use this instead.
+datatable_browse <- function(data, page_length = 25) {
+  DT::datatable(
+    data,
+    rownames = FALSE,
+    selection = "none",
+    filter = "none",
+    extensions = "Responsive",
+    options = list(
+      pageLength = page_length,
+      lengthMenu = list(c(25, 50, 100, -1), c("25", "50", "100", "All")),
+      responsive = TRUE,
+      autoWidth = FALSE,
+      scrollX = FALSE,
+      dom = "lfrtip",
+      ordering = FALSE,
+      columnDefs = responsive_column_defs(data)
+    ),
+    class = "stripe compact nowrap"
+  )
+}
+
 datatable_player_performance <- function(data, page_length = 25) {
   DT::datatable(
     data,
@@ -3419,7 +3442,7 @@ server <- function(input, output, session) {
       arrange(desc(trade_date), desc(timestamp)) |>
       select(Date, Move, Player, From, To)
 
-    datatable_simple(trade_table_data, page_length = 25)
+    datatable_browse(trade_table_data, page_length = 25)
   })
 
   # ---- Transaction log ----
@@ -3488,7 +3511,7 @@ server <- function(input, output, session) {
         Source = source
       )
 
-    datatable_simple(txn_table_data, page_length = 25)
+    datatable_browse(txn_table_data, page_length = 25)
   })
 
   output$txn_stats <- renderUI({

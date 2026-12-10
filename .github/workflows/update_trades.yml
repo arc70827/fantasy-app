@@ -1,9 +1,9 @@
-name: Update trade data (non-main branches)
+name: Update trade data
 
-# Refreshes data/fantasy_trade_data.csv on the branch it runs from.
-# It only runs manually, and it refuses to run on main, so it never
-# changes main or deploys the public app. The main weekly updater
-# will get this step when the feature is promoted.
+# Refreshes data/fantasy_trade_data.csv and data/fantasy_transactions.csv
+# on main. It only runs manually. The weekly updater runs the same step
+# automatically. Commits made with GITHUB_TOKEN do not start the public
+# deploy, so the live app picks up new data at its next deploy.
 
 on:
   workflow_dispatch:
@@ -24,12 +24,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: trade-update-${{ github.ref_name }}
+  group: trade-update
   cancel-in-progress: false
 
 jobs:
   update:
-    if: github.ref_name != 'main'
     runs-on: ubuntu-latest
 
     steps:
@@ -49,6 +48,7 @@ jobs:
             any::jsonlite
             any::dplyr
             any::readr
+            any::tibble
           cache-version: 1
 
       - name: Update trade data
@@ -70,14 +70,12 @@ jobs:
             exit 0
           fi
 
-          if [ "${GITHUB_REF_NAME}" = "main" ]; then
-            echo "Refusing to commit to main." >&2
-            exit 1
-          fi
-
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add data/fantasy_trade_data.csv data/fantasy_transactions.csv
           git commit -m "Update trade data"
-          git push origin HEAD:"${GITHUB_REF_NAME}"
+
+          # The weekly updater may have pushed to main while this ran.
+          git pull --rebase origin main
+          git push origin HEAD:main
